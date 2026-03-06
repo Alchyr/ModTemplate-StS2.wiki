@@ -1,4 +1,4 @@
-1. Install C# IDE. Rider or Visual Studio are common options. Rider is recommended, as Godot requires a .sln file and Visual Studio is moving away from those, making it more difficult to generate a project that uses one. This tutorial will primarily explain in the context of Rider, and some features of the template will only work with Rider. You can find Rider [here](https://www.jetbrains.com/rider/).
+1. Install C# IDE. Rider or Visual Studio are common options. Rider is recommended, as Godot requires a .sln file and Visual Studio is moving away from those, making it more difficult to generate a project that uses one. This tutorial will primarily explain in the context of Rider, and some features of the template may only work with Rider. You can find Rider [here](https://www.jetbrains.com/rider/).
 
 2. Download latest [Megadot](https://megadot.megacrit.com/) or [Godot](https://godotengine.org/download/windows/) (should still compatible for compilation)
 
