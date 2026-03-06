@@ -3,7 +3,7 @@ As the game is frequently updated things are likely to change and break, so be a
 
 ***
 
-# Setup
+# [Setup](https://github.com/Alchyr/ModTemplate-StS2/wiki/Setup)
 
 ***
 
