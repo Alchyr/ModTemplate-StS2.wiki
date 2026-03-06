@@ -3,10 +3,15 @@ As the game is frequently updated things are likely to change and break, so be a
 
 ***
 
-# [Setup](https://github.com/Alchyr/ModTemplate-StS2/wiki/Setup)
+# Setup
+
+* [Initial Setup](https://github.com/Alchyr/ModTemplate-StS2/wiki/Setup)
+* [Decompiling] (page not created)
 
 ***
 
 # Adding Content
+
+* [Adding Cards](https://github.com/Alchyr/ModTemplate-StS2/wiki/Adding Cards)
 
 ***
