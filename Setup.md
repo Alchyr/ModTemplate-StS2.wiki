@@ -24,4 +24,9 @@ Right click the project and choose "Publish". In Rider, choose `Local folder`. P
 Usually you can just Build rather than Publish. This will only generate your code `.dll` and copy it over to the mods folder, but not the `.pck`, which is much faster.
 
 
+Notes:
+
+Issue with publishing may occur if dotnet on system is not setup properly; can be worked around with `DOTNET_ROOT=~/.dotnet` (valid path to wherever dotnet is) at start of GodotPublish command
+
+
 You can find a WIP character mod using BaseLib [here](https://github.com/Alchyr/Oddmelt)
