@@ -1,6 +1,6 @@
 1. Install C# IDE. Rider or Visual Studio are common options. Rider is recommended, as Godot requires a .sln file and Visual Studio is moving away from those, making it more difficult to generate a project that uses one. This tutorial will primarily explain in the context of Rider, and some features of the template may only work with Rider. You can find Rider [here](https://www.jetbrains.com/rider/).
 
-2. Download latest [Megadot](https://megadot.megacrit.com/) or [Godot](https://godotengine.org/download/windows/) (should still compatible for compilation)
+2. Download latest [Megadot](https://megadot.megacrit.com/) or [Godot](https://godotengine.org/download/archive/) of the same version
 
 3. Download entire template project and load as a template in Rider (From step 7  here https://www.jetbrains.com/help/rider/Install_custom_project_templates.html#create-custom-project-template), or install template from NuGet with `dotnet new install Alchyr.Sts2.Templates`. The github project will likely be slightly more up-to-date.
 
