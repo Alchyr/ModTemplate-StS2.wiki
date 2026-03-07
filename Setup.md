@@ -24,7 +24,9 @@ Usually you can just Build rather than Publish. This will only generate your cod
 
 Notes:
 
-Issue with publishing may occur if dotnet on system is not setup properly; can be worked around with `DOTNET_ROOT=~/.dotnet` (valid path to wherever dotnet is) at start of GodotPublish command
+Issue with publishing may occur if dotnet on system is not setup properly; can be worked around with `DOTNET_ROOT=~/.dotnet` (valid path to wherever dotnet is) at start of GodotPublish command.
+
+If you are not using any BaseLib classes, you can simply remove the package reference from the `csproj` file.
 
 
 You can find a WIP character mod using BaseLib [here](https://github.com/Alchyr/Oddmelt)
