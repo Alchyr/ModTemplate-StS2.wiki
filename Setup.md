@@ -2,7 +2,7 @@
 
 2. Download Dependencies
 - Download latest [Megadot](https://megadot.megacrit.com/) or [Godot](https://godotengine.org/download/archive/) of the same version.
-- Download [.NET 9.0](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
+- Install [.NET 9.0](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
 
 3. Download entire template project and load as a template in Rider (From step 7  here https://www.jetbrains.com/help/rider/Install_custom_project_templates.html#create-custom-project-template), or install template from NuGet with `dotnet new install Alchyr.Sts2.Templates`. The github project will likely be slightly more up-to-date.
 
