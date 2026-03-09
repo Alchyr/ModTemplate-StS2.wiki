@@ -4,7 +4,7 @@
 - Download latest [Megadot](https://megadot.megacrit.com/) or [Godot](https://godotengine.org/download/archive/) of the same version.
 - Install [.NET 9.0](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
 
-3. Download entire template project and load as a template in Rider (From step 7  here https://www.jetbrains.com/help/rider/Install_custom_project_templates.html#create-custom-project-template), or install template from NuGet with `dotnet new install Alchyr.Sts2.Templates`. The github project will likely be slightly more up-to-date.
+3. Install template from NuGet with `dotnet new install Alchyr.Sts2.Templates`, or download project from Github. The Github project will likely be slightly more up-to-date. If you download the project, add it as a template in Rider by starting from step 7 [here](https://www.jetbrains.com/help/rider/Install_custom_project_templates.html#create-custom-project-template).
 
 4. Create new solution using template. The format should be `.sln`. TEMPORARY: Your project name must come alphabetically after `BaseLib` for mod loading order. This should change in the future.
    
