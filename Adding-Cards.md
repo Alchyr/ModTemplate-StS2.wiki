@@ -83,4 +83,6 @@ Your card should now have no errors.
 
 ## Functionality
 
-TODO
+TODO - 
+
+A tutorial for a basic card will be added eventually, but regardless you are recommended to decompile basegame cards to see how they implement their effects.
