@@ -21,7 +21,7 @@ and press F4 to open it in Rider.
 ## Publish/Build:
 Right click the project and choose "Publish". In Rider, choose `Local folder`. Publish options can be left as default. This project is set up for Publish to compile your code and the Godot .pck to the Slay the Spire 2 mods folder which is where they need to be for the game to detect them.
 
-Usually you can just Build rather than Publish. This will only generate your code `.dll` and copy it over to the mods folder, but not the `.pck`, which is much faster.
+Usually you can just Build rather than Publish. This will only generate your code `.dll` and copy it over to the mods folder, but not the `.pck`, which is much faster. You will need to Publish when modifying any resource files.
 
 
 Notes:
