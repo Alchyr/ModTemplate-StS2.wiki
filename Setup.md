@@ -6,7 +6,7 @@
 
 3. Install template from NuGet with `dotnet new install Alchyr.Sts2.Templates`, or download this project from Github. If you download the project, add it as a template in Rider by starting from step 7 [here](https://www.jetbrains.com/help/rider/Install_custom_project_templates.html#create-custom-project-template).
 
-4. Create new solution using one of the included template. 
+4. Create new solution using one of the included templates. 
 
 <img width="902" height="693" alt="image" src="https://github.com/user-attachments/assets/13fc965c-18bc-4ffd-9d7f-ed34dbc3b35d" />
    
