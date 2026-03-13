@@ -4,19 +4,41 @@
 - Download latest [Megadot](https://megadot.megacrit.com/) or [Godot](https://godotengine.org/download/archive/) of the same version.
 - Install [.NET 9.0](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
 
-3. Install template from NuGet with `dotnet new install Alchyr.Sts2.Templates`, or download project from Github. The Github project will likely be slightly more up-to-date. If you download the project, add it as a template in Rider by starting from step 7 [here](https://www.jetbrains.com/help/rider/Install_custom_project_templates.html#create-custom-project-template).
+3. Install template from NuGet with `dotnet new install Alchyr.Sts2.Templates`, or download this project from Github. If you download the project, add it as a template in Rider by starting from step 7 [here](https://www.jetbrains.com/help/rider/Install_custom_project_templates.html#create-custom-project-template).
 
-4. Create new solution using template. The format should be `.sln`. TEMPORARY: Your project name must come alphabetically after `BaseLib` for mod loading order. This should change in the future.
+4. Create new solution using one of the included template. 
+
+<img width="902" height="693" alt="image" src="https://github.com/user-attachments/assets/13fc965c-18bc-4ffd-9d7f-ed34dbc3b35d" />
    
-Make sure not to put any spaces in the project name, and enable `Put solution and project in same directory`. Expand "Advanced Settings" (in Rider) to adjust author and some other options.
+The project name should not contain any spaces. The format must be `.sln`. Enable `Put solution and project in same directory`. Expand "Advanced Settings" (in Rider) to adjust author and some other options.
 
-5. Update the filepaths at the top of the `.csproj` file. Select the project
+5. Update the filepaths at the top of the project (`.csproj`) file. Select the project
 
 <img width="251" height="92" alt="image" src="https://github.com/user-attachments/assets/e9fbc231-da1d-46a7-8f36-b6c5b4bb1369" />
 
 and press F4 to open it in Rider.
 
-6. You can change the mod's display name in `mod_manifest.json`. Do not modify `pck_name` unless you also rename the project and adjust `project.godot`.
+There are sections in the project file for each operating system. The lines you will need to edit are the ones labeled `GodotPath` and `SteamLibraryPath`. After adjusting them, press the `Build` button (Hammer on the top bar, or through Build menu on bottom left).
+
+<img width="231" height="104" alt="image" src="https://github.com/user-attachments/assets/55f4916e-7324-4152-b0fe-217d646b8404" />
+
+This will give you an error if you have set the file paths up incorrectly. Adjust them as necessary. If using the character template and you get an error related to localization, you have set them up correctly.
+
+6. You can change the mod's display name in the mod's manifest `.json`. The file will have the same name as the project. Do not modify the id; this determines the names of the files the game will attempt to load. The other values can be modified for the mod you are making. (TODO - Manifest json documentation)
+
+7. If you are using the character template, you will need to generate the localization for the character. Open the character class in `YourModCode/Character/YourMod.cs`. It should have an error like this.
+
+<img width="1099" height="132" alt="image" src="https://github.com/user-attachments/assets/1766bd33-d989-478b-a13d-ee55d76423b8" />
+
+Push alt+enter and choose "Generate localization"
+
+<img width="488" height="83" alt="image" src="https://github.com/user-attachments/assets/af612cea-8e18-4006-9b45-46e126a382a3" />
+
+This will generate a chunk of text above the class. Cut this text and paste it into `YourMod/localization/eng/characters.json`.
+
+Localization can be generated similarly for cards, relics, ancients, and other content. You can find the full list of supported types [here](https://github.com/Alchyr/StS2ModAnalyzers/blob/master/ModAnalyzers/ModAnalyzers/LocalizationAnalyzer.cs#L28).
+
+
 
 ## Publish/Build:
 Right click the project and choose "Publish". In Rider, choose `Local folder`. Publish options can be left as default. This project is set up for Publish to compile your code and the Godot .pck to the Slay the Spire 2 mods folder which is where they need to be for the game to detect them.
