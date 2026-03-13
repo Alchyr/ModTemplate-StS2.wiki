@@ -22,7 +22,7 @@ There are sections in the project file for each operating system. The lines you 
 
 <img width="231" height="104" alt="image" src="https://github.com/user-attachments/assets/55f4916e-7324-4152-b0fe-217d646b8404" />
 
-This will give you an error if you have set the file paths up incorrectly. Adjust them as necessary. If using the character template and you get an error related to localization, you have set them up correctly.
+This will give you an error if you have set the file paths up incorrectly. Adjust them as necessary. If using the character template and you get an error related to localization, you have set the file paths up correctly.
 
 6. You can change the mod's display name in the mod's manifest `.json`. The file will have the same name as the project. Do not modify the id; this determines the names of the files the game will attempt to load. The other values can be modified for the mod you are making. (TODO - Manifest json documentation)
 
