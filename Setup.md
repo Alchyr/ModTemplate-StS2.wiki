@@ -26,15 +26,13 @@ This will give you an error if you have set the file paths up incorrectly. Adjus
 
 6. You can change the mod's display name in the mod's manifest `.json`. The file will have the same name as the project. Do not modify the id; this determines the names of the files the game will attempt to load. The other values can be modified for the mod you are making. (TODO - Manifest json documentation)
 
-7. If you are using the character template, you will need to generate the localization for the character. Open the character class in `YourModCode/Character/YourMod.cs`. It should have an error like this.
+7. If you are using the character template, you will need to generate the localization for the character. Open the character class in `YourModCode/Character/YourMod.cs`. It should have two errors like this; one for "character" localization and one for "ancient" localization.
 
 <img width="1099" height="132" alt="image" src="https://github.com/user-attachments/assets/1766bd33-d989-478b-a13d-ee55d76423b8" />
 
-Push alt+enter and choose "Generate localization"
+For each one, push alt+enter and choose "Generate localization", then move the generated text to the appropriate file (`localization/eng/characters.json` and `localization/eng/ancients.json`).
 
 <img width="488" height="83" alt="image" src="https://github.com/user-attachments/assets/af612cea-8e18-4006-9b45-46e126a382a3" />
-
-This will generate a chunk of text above the class. Cut this text and paste it into `YourMod/localization/eng/characters.json`.
 
 Localization can be generated similarly for cards, relics, ancients, and other content. You can find the full list of supported types [here](https://github.com/Alchyr/StS2ModAnalyzers/blob/master/ModAnalyzers/ModAnalyzers/LocalizationAnalyzer.cs#L28).
 
