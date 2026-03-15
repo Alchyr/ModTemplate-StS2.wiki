@@ -18,6 +18,8 @@ Select an out-of-date dependency and click the arrow in a circle button to updat
 
 <img width="887" height="181" alt="image" src="https://github.com/user-attachments/assets/dfee751a-8b33-4f2b-ac51-8475a76737fc" />
 
+You're recommend to also keep the analyzer up-to-date.
+
 
 ***
 
