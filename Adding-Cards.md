@@ -4,11 +4,11 @@ This template includes a file template for cards.
 
 First, create a folder to put your cards in. Most commonly this is simply called `Cards`. If you want additional organization you can make folders for rarity and/or type.
 
-Right click the folder you created and choose `Add`. You should see the options for `Custom Card` and `Custom Card (Publicized)`.
+Right click the folder you created and choose `Add`. You should see the option for `Custom Card`.
 
 <img width="649" height="284" alt="image" src="https://github.com/user-attachments/assets/b0514495-0512-4e48-af8a-df72f4f0dac5" />
 
-If you enabled Publicization when creating your project from the template, use the Publicized version. Otherwise, use the normal one.
+If you enabled Publicization (only on empty mod template) when creating your project from the template, use the Publicized version.
 
 Enter a name and create the file.
 
@@ -21,7 +21,7 @@ The first one is cost. You can just type a number, which will replace `int`. Aft
 
 The next 3 entries will open a dropdown. Use the up/down arrow keys and then press TAB after selecting the desired option, or just double-click on them.
 
-You now have a card that has no effect and does not exist in any card pool.
+You now have a card that has no effect. If using the character template, it should be inheriting an abstract named for your mod and will automatically be added to that character's card pool. Otherwise, you'll need to add it to a specific pool yourself.
 
 ## Card Pool
 
@@ -33,11 +33,11 @@ If making an Ironclad card, it would look like this.
 
 <img width="427" height="52" alt="image" src="https://github.com/user-attachments/assets/fe0da62c-7953-4e75-b72b-127fcc3e8a85" />
 
-If you're making an entire character, create a abstract class inheriting CustomCardModel and mark that abstract class with the `[Pool]` attribute for your character's card pool ([Example](https://github.com/Alchyr/Oddmelt/blob/master/Cards/OddmeltCard.cs)). Then, edit the file template at Ctrl+Alt+S (Settings) -> Editor -> File Templates -> C#.
+The character and content mod templates will have an abstract class and file template already set up, but if you need to make your own, you can edit file templates at Ctrl+Alt+S (Settings) -> Editor -> File Templates -> C#.
 
 <img width="954" height="735" alt="image" src="https://github.com/user-attachments/assets/13023046-13d1-46db-9758-19336864213a" />
 
-Select the template you are using (Publicized or not) and replace `BaseLib.Abstracts.CustomCardModel` near the top with the full name of your class. Then, DO NOT click `Save` directly; click the dropdown arrow on the button and choose the `team-shared` option.
+Select the template you are using and replace `BaseLib.Abstracts.CustomCardModel` near the top with the full name of your abstract card class. Then, DO NOT click `Save` directly; click the dropdown arrow on the button and choose the `team-shared` option.
 
 <img width="261" height="161" alt="image" src="https://github.com/user-attachments/assets/411103ac-3d8b-4267-81f9-c63b9d9628b3" />
 
@@ -48,7 +48,7 @@ All localization will go in your `ModName` folder, which should contain `mod_ima
 
 <img width="182" height="52" alt="image" src="https://github.com/user-attachments/assets/07e2e397-83ba-42e9-b616-45571a0421f2" />
 
-Create a `localization/eng` folder. (You can use a different language, but you will have to identify their folder names. Decompilation is recommended for this.) Inside that folder, create a `cards.json` file. This will hold the localization for all your cards.
+If it doesn't exist, create a `localization/eng` folder. (You can use a different language, but you will have to identify their folder names. It will be an [ISO 639-2](https://www.loc.gov/standards/iso639-2/php/code_list.php) code.) Inside that folder, create a `cards.json` file. This will hold the localization for all your cards.
 
 <img width="195" height="220" alt="image" src="https://github.com/user-attachments/assets/c4d5b5cf-c091-45c9-9e28-2f514d1cb61e" />
 
@@ -74,7 +74,7 @@ Click the `Generate localization` option. This will generate some text above you
 
 <img width="441" height="149" alt="image" src="https://github.com/user-attachments/assets/0badc0f6-f8a8-405c-8024-753298a4f634" />
 
-Select it, cut it (ctrl+x), and paste it into `cards.json`.
+Select it, cut it (ctrl+x), paste it into `cards.json`, and save the file.
 
 <img width="379" height="66" alt="image" src="https://github.com/user-attachments/assets/65aace64-4eaa-415d-a549-43cf375c284a" />
 <img width="353" height="72" alt="image" src="https://github.com/user-attachments/assets/27ccd045-0144-4963-b816-ba8688648c38" />
