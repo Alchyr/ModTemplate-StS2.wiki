@@ -1,0 +1,65 @@
+Decompiling the game to look at its source code is an essential part of developings mods. Looking at how the game implements cards/powers/relics/etc. is often the best way to learn how to implement something similar. Examining the game's code is also a key step when writing patches, to determine an appropriate target for the patch. For more complex functionality, more thorough analysis of the base game's code may be required in order to understand how to maintain compatibility.
+
+Effectively using decompiled code requires understanding basic C# syntax and concepts. If you're struggling with that, taking a quick C# course may be beneficial (we often recommend Codeacademy for this).
+
+# Getting assets and text
+Slay the Spire 2 uses the Godot game engine, so if you're looking for base game assets and text, you will need to use [GDRE Tools](https://github.com/GDRETools/gdsdecomp/releases).
+* Download GDRE Tools from Github (on the [releases page](https://github.com/GDRETools/gdsdecomp/releases); the latest release should be fine; expand the Assets section and download the one that matches your operation system)
+* Extract GDRE Tools to a folder and run the .exe
+* From the RE Tools menu, select Recover Project
+* Open `SlayTheSpire2.pck` from the StS 2 install directory
+* Wait for it to process the project
+
+You can now browse through all the games assets. Text can be found under the `localization` folder. Other assets (images, scenes, sound, etc.) are distributed throughout various folders; the names are mostly sensible.
+
+If you want to reference things more easily in the future, consider extracting the pck's contents to a folder of your own.
+
+# Decompiling in Rider
+<img width="674" height="333" alt="image" src="https://github.com/user-attachments/assets/29993375-5540-4658-bf3d-638a9afc21c6" align="right" />
+The simplest and most convenient way to decompile the game is decompiling within Rider. Rider has multiple flexible ways to look through the base game's code, and all these methods can be used to quickly look at decompiled code for libraries like BaseLib too.
+
+* Ctrl+Click on a type/method/etc. to jump to the decompiled code for it (and keep Ctrl+Clicking through as you explore)
+* Press Shift 4 times to search by name (and adjust the options in the search window if you need more precision)
+
+When looking at decompiled code, you can use Rider functionality like Find Usages (in the right-click menu for types/methods/etc.) to see where things are used.
+
+# Decompiling with an external decompiler
+External decompilers can also be used to look at the game's code. The advantage of external decompilers is that they may provide more human-readable code, advanced search capabilities, or other functionality that Rider doesn't. 
+
+The game's code is in `sts2.dll`, which can be found by navigating to where Slay the Spire 2 is installed and then going to the `data_*` directory (e.g. `data_sts2_windows_x86_64`, will vary by platform).  `sts2.dll` will be in there (alongside many other dlls).
+
+External decompilers you can try out include:
+* ilspy (often the most human readable; has various forks, e.g. ilspy-vscode, avaloniailspy)
+* dnspy
+* dotPeek (basically the same as what Rider does; not much advantage over using Rider)
+
+# Oddities in decompiled code
+Decompiled code sometimes has oddities because it cannot recover the exact original code. For example, here is code you might see from `WeakPower` in a decompiler:
+```
+  public override IEnumerable<DynamicVar> CanonicalVars
+  {
+    [OriginalAttributes(MethodAttributes.Family)] get
+    {
+      return (IEnumerable<DynamicVar>) new \u003C\u003Ez__ReadOnlySingleElementList<DynamicVar>(new DynamicVar("DamageDecrease", 0.75M));
+    }
+  }
+```
+
+Here is how you'd typically write this code:
+```
+  public override IEnumerable<DynamicVar> CanonicalVars => [new("DamageDecrease", 0.75)];
+```
+
+What's different?
+* The decompiled code has `[OriginalAttributes(MethodAttributes.Family)]` to indicate that the Publicizer process (used by the template to allow mods to access non-public class members) changed this property to be public. The original code did not have this attribute.
+* The decompiled code uses more verbose syntax for the getter (`get` with two layers of `{{}}`). It's simpler to use `=>`.
+* The decompiled code has a cast to (IEnumerable<DynamicVar>). This is unnecessary.
+* The decompiled code has a compiler-generated type `\u003C\u003Ez__ReadOnlySingleElementList<DynamicVar>`. This is how the decompiler interprets the simple list syntax using `[]`.
+* The decompiled code does `new DynamicVar(...)`. It's simpler to do `new(...)`, taking advantage of .NET knowing which type the code wants even without the name.
+* The decompiled code writes `0.75M` to explicitly indicate that the value is of type `decimal`. This is unnecessary.
+
+There are other oddities you'll see in decompiled code; these are just some common ones taken from Rider's decompiler. The precise details will differ depending on which decompiler you use.
+
+## Other oddities and what they indicate
+* `HistoryCourse historyCourse = this;` at the start of a method: normal code uses `this` throughout methods, but the compiler gets confused by that for async methods
+* `// ISSUE: reference to compiler-generated method`: the decompiler wasn't able to process a lambda (inline function) properly (seems to be a Rider/dotPeek specific issue)
