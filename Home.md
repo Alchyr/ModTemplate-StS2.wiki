@@ -16,6 +16,8 @@ This guide in a work in progress; given how new StS 2 modding is, we're actively
 # Other Resources
 
 * [BaseLib documentation](https://alchyr.github.io/BaseLib-Wiki/)
+* [Harmony documentation](https://harmony.pardeike.net/articles/intro.html)
+* [Reading a stack trace](https://stackoverflow.com/questions/3988788/what-is-a-stack-trace-and-how-can-i-use-it-to-debug-my-application-errors)
 
 # Getting Help
 * The #sts2-modding channel on the [Slay the Spire Discord](https://discord.com/invite/SlayTheSpire) is the best place to ask for help
