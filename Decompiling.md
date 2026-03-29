@@ -1,22 +1,22 @@
-Decompiling the game to look at its source code is an essential part of developings mods. Looking at how the game implements cards/powers/relics/etc. is often the best way to learn how to implement something similar. Examining the game's code is also a key step when writing patches, to determine an appropriate target for the patch. For more complex functionality, more thorough analysis of the base game's code may be required in order to understand how to maintain compatibility.
+Decompiling the game to look at its source code is an essential part of developing mods. Checking how the game implements cards/powers/relics/etc. is often the best way to learn how to implement something similar. Decompilation is also needed when writing patches.
 
 Effectively using decompiled code requires understanding basic C# syntax and concepts. If you're struggling with that, taking a quick C# course may be beneficial (we often recommend Codeacademy for this).
 
 # Getting assets and text
-Slay the Spire 2 uses the Godot game engine, so if you're looking for base game assets and text, you will need to use [GDRE Tools](https://github.com/GDRETools/gdsdecomp/releases).
+Slay the Spire 2 uses the Godot game engine, so if you're looking for base game assets and text, you will need to use [GDRE Tools](https://github.com/GDRETools/gdsdecomp).
 * Download GDRE Tools from Github (on the [releases page](https://github.com/GDRETools/gdsdecomp/releases); the latest release should be fine; expand the Assets section and download the one that matches your operation system)
 * Extract GDRE Tools to a folder and run the .exe
 * From the RE Tools menu, select Recover Project
 * Open `SlayTheSpire2.pck` from the StS 2 install directory
 * Wait for it to process the project
 
-You can now browse through all the games assets. Text can be found under the `localization` folder. Other assets (images, scenes, sound, etc.) are distributed throughout various folders; the names are mostly sensible. The game's code is part of this too; it can be found under `src/Core` (but looking at it in a decompiler will be more convenient; see below).
+You can now browse through all the games assets. Text can be found under the `localization` folder. Other assets (images, scenes, sound, etc.) are distributed throughout various folders; the names are mostly sensible. The game's code is here too; it can be found under `src/Core` (but looking at it in a decompiler will be more convenient; see below).
 
 If you want to reference assets more easily in the future, consider extracting the pck's contents to a folder of your own.
 
 # Decompiling in Rider
 <img width="674" height="333" alt="image" src="https://github.com/user-attachments/assets/29993375-5540-4658-bf3d-638a9afc21c6" align="right" />
-The simplest and most convenient way to decompile the game is decompiling within Rider. Rider has multiple flexible ways to look through the base game's code, and all these methods can be used to quickly look at decompiled code for libraries like BaseLib too.
+The simplest and most convenient way to decompile the game is within Rider. Rider can flexibly look through the base game's code and libraries like BaseLib too.
 
 * Ctrl+Click on a type/method/etc. to jump to the decompiled code for it (and keep Ctrl+Clicking through as you explore)
 * Press Shift 4 times to search by name (and adjust the options in the search window if you need more precision)
