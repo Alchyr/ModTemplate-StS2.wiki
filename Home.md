@@ -1,14 +1,27 @@
-Heavily work in progress!
-As the game is frequently updated things are likely to change and break, so be aware of that when starting a mod.
+This page explains how to get started with modding Slay the Spire 2 by setting up a initial project. Slay the Spire 2 is written in C# using the [Godot game engine](https://godotengine.org/) and is highly moddable. The first steps under Setup below include what you need to install and where to start.
 
-***
+Be aware that Slay the Spire 2 is currently in Early Access. As the game is frequently updated things are likely to change in ways that break mods. Any mods created during this period will need to be updated after each breaking change in the main game, and modding as a whole may be somewhat unstable.
+
+This guide in a work in progress; given how new StS 2 modding is, we're actively working on making it easier to start modding.
 
 # Setup
 
 * [Initial Setup](https://github.com/Alchyr/ModTemplate-StS2/wiki/Setup)
 * [Decompiling](https://github.com/Alchyr/ModTemplate-StS2/wiki/Decompiling)
 
+# Adding Content
+
+* [Adding Cards](https://github.com/Alchyr/ModTemplate-StS2/wiki/Adding-Cards)
+
+# Other Resources
+
+* [BaseLib documentation](https://alchyr.github.io/BaseLib-Wiki/)
+
+# Getting Help
+* The #sts2-modding channel on the [Slay the Spire Discord](https://discord.com/invite/SlayTheSpire) is the best place to ask for help
+
 ***
+# Troubleshooting
 
 If you're missing BaseLib features, check your project's NuGet dependencies and see if you're missing an update (alt+shift+7 to open in Rider).
 
@@ -18,13 +31,4 @@ Select an out-of-date dependency and click the arrow in a circle button to updat
 
 <img width="887" height="181" alt="image" src="https://github.com/user-attachments/assets/dfee751a-8b33-4f2b-ac51-8475a76737fc" />
 
-You're recommend to also keep the analyzer up-to-date.
-
-
-***
-
-# Adding Content
-
-* [Adding Cards](https://github.com/Alchyr/ModTemplate-StS2/wiki/Adding-Cards)
-
-***
+You're recommended to also keep the analyzer up-to-date.
