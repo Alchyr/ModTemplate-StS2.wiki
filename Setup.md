@@ -1,3 +1,5 @@
+These steps will get you started with a project built on top of [BaseLib](https://github.com/Alchyr/BaseLib-StS2), a community-developed library that helps smooth the modding process.
+
 1. Install C# IDE. Rider or Visual Studio are common options. Rider is recommended, as Godot requires a .sln file and Visual Studio is moving away from those, making it more difficult to generate a project that uses one, and so this tutorial will primarily explain in the context of Rider. You can find Rider [here](https://www.jetbrains.com/rider/).
 
 2. Download Dependencies
