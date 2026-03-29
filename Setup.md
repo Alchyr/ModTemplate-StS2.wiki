@@ -1,18 +1,19 @@
 These steps will get you started with a project built on top of [BaseLib](https://github.com/Alchyr/BaseLib-StS2), a community-developed library that helps smooth the modding process.
 
-1. Install C# IDE. Rider or Visual Studio are common options. Rider is recommended, as Godot requires a .sln file and Visual Studio is moving away from those, making it more difficult to generate a project that uses one, and so this tutorial will primarily explain in the context of Rider. You can find Rider [here](https://www.jetbrains.com/rider/).
+1. Install a C# IDE. [Rider](https://www.jetbrains.com/rider/) or [Visual Studio](https://visualstudio.microsoft.com/) are common options. **Rider is recommended**, as Godot requires a .sln file and Visual Studio is moving away from those, making it more difficult to generate a project that uses one. This tutorial will primarily explain things in the context of Rider.
 
 2. Download Dependencies
 - Download latest [Megadot](https://megadot.megacrit.com/) or [Godot](https://godotengine.org/download/archive/) of the same version.
 - Install [.NET 9.0](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
 
-3. Install template from NuGet with `dotnet new install Alchyr.Sts2.Templates`, or download this project from Github. If you download the project, add it as a template in Rider by starting from step 7 [here](https://www.jetbrains.com/help/rider/Install_custom_project_templates.html#create-custom-project-template).
+3. In your IDE, open the terminal (`Alt+F12` in Rider) and run the command `dotnet new install Alchyr.Sts2.Templates` to install the template from NuGet (.NET's built-in package manager). If the option to open the terminal isn't there, create a new solution to get it to show up. You can also run this from any command line (as long as you've set up `dotnet` to be available).
+* Alternatively, you can download this project from Github and add it as it as a template in Rider by starting from step 7 [here](https://www.jetbrains.com/help/rider/Install_custom_project_templates.html#create-custom-project-template). 
 
-4. Create new solution using one of the included templates. 
+4. Go to File -> New Solution to create one with the included templates. 
 
 <img width="902" height="693" alt="image" src="https://github.com/user-attachments/assets/13fc965c-18bc-4ffd-9d7f-ed34dbc3b35d" />
    
-The project name should not contain any spaces. The format must be `.sln`. Enable `Put solution and project in same directory`. Expand "Advanced Settings" (in Rider) to adjust author and some other options.
+The project name should not contain any spaces. The format must be `.sln`. Enable `Put solution and project in same directory`. Expand "Advanced Settings" (in Rider) to adjust author and some other options. Also, it's usually a good idea to create a Git repository but it's up to you.
 
 5. Update the filepaths at the top of the project (`.csproj`) file. Select the project
 
