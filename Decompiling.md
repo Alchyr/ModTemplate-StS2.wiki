@@ -10,9 +10,9 @@ Slay the Spire 2 uses the Godot game engine, so if you're looking for base game 
 * Open `SlayTheSpire2.pck` from the StS 2 install directory
 * Wait for it to process the project
 
-You can now browse through all the games assets. Text can be found under the `localization` folder. Other assets (images, scenes, sound, etc.) are distributed throughout various folders; the names are mostly sensible.
+You can now browse through all the games assets. Text can be found under the `localization` folder. Other assets (images, scenes, sound, etc.) are distributed throughout various folders; the names are mostly sensible. The game's code is part of this too; it can be found under `src/Core` (but looking at it in a decompiler will be more convenient; see below).
 
-If you want to reference things more easily in the future, consider extracting the pck's contents to a folder of your own.
+If you want to reference assets more easily in the future, consider extracting the pck's contents to a folder of your own.
 
 # Decompiling in Rider
 <img width="674" height="333" alt="image" src="https://github.com/user-attachments/assets/29993375-5540-4658-bf3d-638a9afc21c6" align="right" />
@@ -53,12 +53,12 @@ Here is how you'd typically write this code:
 What's different?
 * The decompiled code has `[OriginalAttributes(MethodAttributes.Family)]` to indicate that the Publicizer process (used by the template to allow mods to access non-public class members) changed this property to be public. The original code did not have this attribute.
 * The decompiled code uses more verbose syntax for the getter (`get` with two layers of `{{}}`). It's simpler to use `=>`.
-* The decompiled code has a cast to (IEnumerable<DynamicVar>). This is unnecessary.
+* The decompiled code has a cast to `(IEnumerable<DynamicVar>)`. This is unnecessary.
 * The decompiled code has a compiler-generated type `\u003C\u003Ez__ReadOnlySingleElementList<DynamicVar>`. This is how the decompiler interprets the simple list syntax using `[]`.
 * The decompiled code does `new DynamicVar(...)`. It's simpler to do `new(...)`, taking advantage of .NET knowing which type the code wants even without the name.
 * The decompiled code writes `0.75M` to explicitly indicate that the value is of type `decimal`. This is unnecessary.
 
-There are other oddities you'll see in decompiled code; these are just some common ones taken from Rider's decompiler. The precise details will differ depending on which decompiler you use.
+There are other oddities you'll see in decompiled code; these are just some common ones taken from Rider's decompiler. The details will differ depending on which decompiler you use.
 
 ## Other oddities and what they indicate
 * `HistoryCourse historyCourse = this;` at the start of a method: normal code uses `this` throughout methods, but the compiler gets confused by that for async methods
