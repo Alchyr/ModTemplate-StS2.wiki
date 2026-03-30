@@ -10,21 +10,23 @@ BaseLib provides APIs for configuring mods, adding content, and doing many other
 If there's something you're looking to do that isn't covered on this wiki, check BaseLib. This guides here only cover a subset of what BaseLib does.
 
 # Learning how to make things
-Once you've set up your project, the next challenge is making the content you want. The guides for adding content cover some areas, but StS 2 has far too much to explain how to do everything. Creating a successful mod requires ongoing learning and adaptation.
+Once you've set up your project, the next challenge is making the content you want. Almost all content in the game exists as a `Model` (e.g. `CardModel`, `RelicModel`) and hooks into shared lifecycle actions like `OnPlay`. Most models have a BaseLib extension (e.g. `CustomCardModel`) with extra support; you generally want to extend these and override the relevant properties.
 
-If you're wondering how to implement a specific action (e.g. apply 3 Weak, heal when entering a room):
-* Think about what base game cards/relics/etc. do something similar
-  * One almost always exists; it may help to look through a list of cards/relics/etc. or search through the game's text files
-  * Think creatively about base game code that might be like what you want
-* Check the code the base game uses for it (see [Decompiling](https://github.com/Alchyr/ModTemplate-StS2/wiki/Decompiling)) and adapt that code for your own purposes
-* Alternatively, check if another mod has done something similar, or if BaseLib has built-in support for what you want to do
+To implement a specific action (e.g. apply 3 Weak, heal when entering a room):
+1. Think about what base game content does something similar; something almost always exists. 
+   1. It may help to look through a list of of the game's cards/relics/etc. or search through the game's text files.
+   1. Think creatively about base game code that might be like what you want
+2. Check the code the base game uses for it (see [Decompiling](https://github.com/Alchyr/ModTemplate-StS2/wiki/Decompiling)) and adapt that code for your own purposes.
+   1. Alternatively, check if another mod has done something similar, or if BaseLib has built-in support for what you want to do.
 
-If you're wondering how to implement a type of content (e.g. card, relic, ancient):
+If you're wondering how to implement a type of Model (e.g. card, relic, ancient):
 * Check for a guide on this wiki
-* Check if BaseLib has a Custom*Model class (e.g. CustomRelicModel) and look at its documentation
+* Check if BaseLib has a `Custom*Model` class (e.g. CustomRelicModel) and look at its documentation
   * Generally you want to make a class that extends the Custom*Model and override various properties
   * If you're using the Character mod template or the Content mod template, you should extend the classes named after your mod instead (for example, if your mod is called `FoobarMod` and you're making a card, you should extend `FoobarModCard`)
 * Check how the base game does it (see [Decompiling](https://github.com/Alchyr/ModTemplate-StS2/wiki/Decompiling))
+
+The guides for adding content cover some areas, but StS 2 has far too much to explain how to do everything. Creating a successful mod requires ongoing learning and adaptation.
 
 If you're trying to make something with Godot, the [Godot docs](https://docs.godotengine.org/en/stable/) or other Godot guides are a good place to go.
 
