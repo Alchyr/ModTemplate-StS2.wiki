@@ -17,6 +17,7 @@ This guide in a work in progress; given how new StS 2 modding is, we're actively
 
 * [BaseLib documentation](https://alchyr.github.io/BaseLib-Wiki/)
 * [Harmony documentation](https://harmony.pardeike.net/articles/intro.html)
+* [Godot getting started guide](https://docs.godotengine.org/en/stable/getting_started/step_by_step/index.html) (the GDScript stuff isn't as relevant but the overview of concepts is good)
 * [Reading a stack trace](https://stackoverflow.com/questions/3988788/what-is-a-stack-trace-and-how-can-i-use-it-to-debug-my-application-errors)
 
 # Getting Help
