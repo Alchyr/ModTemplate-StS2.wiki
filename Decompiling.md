@@ -33,6 +33,22 @@ External decompilers you can try out include:
 * dnspy
 * dotPeek (basically the same as what Rider does; not much advantage over using Rider)
 
+## Searching with a decompiler:
+
+Decompilers have powerful search and analysis tools to find and trace the route certain data and methods take. To search, once you have a decompiler installed and the game's assembly loaded:
+
+1. Open up the search function (example screenshot in ILSpy) 
+<img width="317" height="172" alt="image" src="https://github.com/user-attachments/assets/e5249d85-70c6-4428-8153-30f82c1a8a43" />
+
+2. Search for your desired object. Change your filter to `Type` for specific classes (eg. `StrengthPower`), `Method` for methods (eg. `OnPlay`) or `Member` for attributes within classes (eg. `Rarity`).
+<img width="653" height="271" alt="image" src="https://github.com/user-attachments/assets/0163d015-85f1-4a3b-8dd2-6028949cd803" />
+
+3. If you wish to find what uses a given search hit has, you can analyze it by right clicking on the search result and clicking `Analyze`.
+<img width="448" height="318" alt="image" src="https://github.com/user-attachments/assets/86acf06f-316f-46bb-a9c2-a95b6ec281a0" />
+
+4. From here you can find usages of your search result. This is especially handy when trying to find examples of a given power.
+<img width="510" height="203" alt="image" src="https://github.com/user-attachments/assets/362e205d-3f72-49e3-af64-55d02dce8c24" />
+
 # Oddities in decompiled code
 Decompiled code sometimes has oddities because it cannot recover the exact original code. For example, here is code you might see from `WeakPower` in a decompiler:
 ```
