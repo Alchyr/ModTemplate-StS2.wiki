@@ -23,6 +23,7 @@ If you're wondering how to implement a type of content (e.g. card, relic, ancien
 * Check for a guide on this wiki
 * Check if BaseLib has a Custom*Model class (e.g. CustomRelicModel) and look at its documentation
   * Generally you want to make a class that extends the Custom*Model and override various properties
+  * If you're using the Character mod template or the Content mod template, you should extend the classes named after your mod instead (for example, if your mod is called `FoobarMod` and you're making a card, you should extend `FoobarModCard`)
 * Check how the base game does it (see [Decompiling](https://github.com/Alchyr/ModTemplate-StS2/wiki/Decompiling))
 
 If you're trying to make something with Godot, the [Godot docs](https://docs.godotengine.org/en/stable/) or other Godot guides are a good place to go.
