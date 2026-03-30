@@ -1,0 +1,81 @@
+Developing a mod for Slay the Spire 2 requires knowledge of modding utilities, how to adapt existing code, and how mods work under the hood.
+
+This page covers a variety of topics, roughly ordered by how soon you need to know them when modding (understanding BaseLib is needed immediately, uploading your mod comes much later).
+
+# BaseLib
+[BaseLib](https://github.com/Alchyr/BaseLib-StS2) is a community-developed library that helps the modding process. This guide is built with the assumption that you are using BaseLib, and it's included in the [project templates](https://github.com/Alchyr/ModTemplate-StS2/wiki/Setup).
+
+BaseLib provides APIs for configuring mods, adding content, and doing many other common things mods want to do, plus a framework for avoiding conflicts between mods. Documentation for it can be found on the [BaseLib Wiki](https://alchyr.github.io/BaseLib-Wiki/). The [Features List](https://alchyr.github.io/BaseLib-Wiki/docs/Features.html) is a good place to start.
+
+If there's something you're looking to do that isn't covered on this wiki, check BaseLib. This guides here only cover a subset of what BaseLib does.
+
+# Learning how to make things
+Once you've set up your project, the next challenge is making the content you want. The guides for adding content cover some areas, but StS 2 has far too much to explain how to do everything. Creating a successful mod requires ongoing learning and adaptation.
+
+If you're wondering how to implement a specific action (e.g. apply 3 Weak, heal when entering a room):
+* Think about what base game cards/relics/etc. do something similar
+  * One almost always exists; it may help to look through a list of cards/relics/etc. or search through the game's text files
+  * Think creatively about base game code that might be like what you want
+* Check the code the base game uses for it (see [Decompiling](https://github.com/Alchyr/ModTemplate-StS2/wiki/Decompiling)) and adapt that code for your own purposes
+* Alternatively, check if another mod has done something similar, or if BaseLib has built-in support for what you want to do
+
+If you're wondering how to implement a type of content (e.g. card, relic, ancient):
+* Check for a guide on this wiki
+* Check if BaseLib has a Custom*Model class (e.g. CustomRelicModel) and look at its documentation
+  * Generally you want to make a class that extends the Custom*Model and override various properties
+* Check how the base game does it (see [Decompiling](https://github.com/Alchyr/ModTemplate-StS2/wiki/Decompiling))
+
+If you're trying to make something with Godot, the [Godot docs](https://docs.godotengine.org/en/stable/) or other Godot guides are a good place to go.
+
+# Turning mods on and off
+Mods can be turned on and off by going to Settings -> Mod Settings. If you disable all mods, you'll be back to playing unmodded. You can also play without mods by launching the game with the `-nomods` flag (with Steam, right-click the game, select Properties, and under General there's Launch Options).
+
+Note that you have separate save files for playing with and without mods. 
+
+# Mod files and where they go
+*These details may change once Steam Workshop support is added.*
+
+Currently, mods are loaded from the `mods` directory, which is either in your StS 2 install directory (Windows/Linux) or in `SlayTheSpire2.app/Contents/MacOS` (Mac). Mods built using the templates from this guide will automatically be copied to the right location. People installing mods manually will need to create the `mods` folder in the right place and then copy over mods.
+
+Each mod goes in its own directory named `ModName`, which should contain the following files:
+* ModName.json, the manifest, which declares basic information about the mod
+* ModName.dll, which contains code changes (mods that have no code changes may not have this)
+* ModName.pck, which contains text and assets (mods with no new text/assets may not have this)
+
+To send your mod to someone or upload it somewhere, send/upload this directory.
+
+## Mod manifest
+The manifest file provides basic metadata for each mod, created from the JSON file of the same name in your project. The template creates the file for you, but you'll need to fill things in (and update the version number when releasing new versions or if anything else changes).
+
+It has the following format:
+```
+{
+  "id": "ModName", //The ID, used to identify the mod and avoid conflicts with other mods
+  "name": "Test Mod", //The name of the mod, displayed in the mod list
+  "author": "me", //The author, also displayed
+  "description": "A test mod for this guide.", //A brief description, also displayed
+  "version": "v0.0.1", //Version number of the mod, also displayed
+  "has_pck": true, //Whether to load a pck for the mod
+  "has_dll": true, //Whether to load a DLL for the mod
+  "dependencies": ["BaseLib"], //List of mods that this mod depends on
+  "affects_gameplay": true //Whether the mod affects gameplay; purely cosmetic or informational mods should set this to false 
+}
+```
+
+# Version updates and the beta branch
+Currently, Slay the Spire 2 is in Early Access, with both a main branch (updated roughly every two weeks) and a beta branch (updated almost every week). These updates often break BaseLib and/or individual mods.
+
+BaseLib will be updated for beta branch changes (it may take a day or so); generally, the most recent version of BaseLib will target the beta branch, and may not work on the main branch (depending on what changes have been made to the game). If you're getting weird errors after the game is updated, this is most likely the cause.
+
+Individual mods may or may not need updates of their own. Generally, if a mod uses BaseLib's APIs, it will work fine once BaseLib is updated. If a mod has its own patches, it may break and need updates.
+
+Each update has a version number, but right now, there's no automatic way of checking what branch or version a mod supports.
+
+# Uploading and sharing your mod
+MegaCrit have stated that they will add Steam Workshop support (see the [March 2026 Neowsletter](https://www.megacrit.com/news/2026-3-13-neowsletter-issue-20/). Once Steam Workshop is in place, the modding community intends to use it as the main place for uploading mods.
+
+While we're waiting for that, you can let people know about your mod in the following places:
+* The [Repository of early StS2 mods](https://discord.com/channels/309399445785673728/1480486428843446383/1480486428843446383) on the StS Discord
+* The [Slay the Spire 2 section on NexusMods](https://www.nexusmods.com/games/slaythespire2)
+
+When uploading your mod, you should upload the directory named after your mod, that contains your mod files (see the section on mod files above).
