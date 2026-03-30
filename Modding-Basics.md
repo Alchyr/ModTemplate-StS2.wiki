@@ -55,10 +55,10 @@ It has the following format:
   "author": "me", //The author, also displayed
   "description": "A test mod for this guide.", //A brief description, also displayed
   "version": "v0.0.1", //Version number of the mod, also displayed
-  "has_pck": true, //Whether to load a pck for the mod
-  "has_dll": true, //Whether to load a DLL for the mod
+  "has_pck": true, //Whether to load a pck for the mod (in case localization or images exist)
+  "has_dll": true, //Whether to load a DLL for the mod (in case code exists)
   "dependencies": ["BaseLib"], //List of mods that this mod depends on
-  "affects_gameplay": true //Whether the mod affects gameplay; purely cosmetic or informational mods should set this to false 
+  "affects_gameplay": true //Whether the mod affects gameplay; purely cosmetic or informational mods that don't affect game logic should set this to false 
 }
 ```
 
