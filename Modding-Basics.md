@@ -75,7 +75,7 @@ Individual mods may or may not need updates of their own. Generally, if a mod us
 Each update has a version number, but right now, there's no automatic way of checking what branch or version a mod supports.
 
 # Uploading and sharing your mod
-MegaCrit have stated that they will add Steam Workshop support (see the [March 2026 Neowsletter](https://www.megacrit.com/news/2026-3-13-neowsletter-issue-20/). Once Steam Workshop is in place, the modding community intends to use it as the main place for uploading mods.
+MegaCrit have stated that they will add Steam Workshop support (see the [March 2026 Neowsletter](https://www.megacrit.com/news/2026-3-13-neowsletter-issue-20/)). Once Steam Workshop is in place, the modding community intends to use it as the main place for uploading mods.
 
 While we're waiting for that, you can let people know about your mod in the following places:
 * The [Repository of early StS2 mods](https://discord.com/channels/309399445785673728/1480486428843446383/1480486428843446383) on the StS Discord
