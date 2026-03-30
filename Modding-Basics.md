@@ -55,12 +55,14 @@ It has the following format:
   "author": "me", //The author, also displayed
   "description": "A test mod for this guide.", //A brief description, also displayed
   "version": "v0.0.1", //Version number of the mod, also displayed
-  "has_pck": true, //Whether to load a pck for the mod (in case localization or images exist)
-  "has_dll": true, //Whether to load a DLL for the mod (in case code exists)
+  "has_pck": true, //Whether to load a pck for the mod 
+  "has_dll": true, //Whether to load a DLL for the mod 
   "dependencies": ["BaseLib"], //List of mods that this mod depends on
   "affects_gameplay": true //Whether the mod affects gameplay; purely cosmetic or informational mods that don't affect game logic should set this to false 
 }
 ```
+
+Mods with `affects_gameplay` set to `false` will not be checked when connecting to a multiplayer lobby, meaning they can be used when other people in the lobby do not have them. If a mod sets this incorrectly, it will cause desyncs.
 
 # Version updates and the beta branch
 Currently, Slay the Spire 2 is in Early Access, with both a main branch (updated roughly every two weeks) and a beta branch (updated almost every week). These updates often break BaseLib and/or individual mods.
