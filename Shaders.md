@@ -104,6 +104,7 @@ SubViewportContainer viewportContainer = new()
     MouseFilter = Control.MouseFilterEnum.Ignore,
     Position = -viewport.Size / 2,
     PivotOffset = -viewport.Size / 2,
+    Size = viewport.Size,
 };
 
 card.RemoveChild(cardContainer);
@@ -112,7 +113,6 @@ cardContainer.Position = viewport.Size / 2;
 card.AddChild(viewportContainer);
 viewportContainer.AddChild(viewport);
 viewport.AddChild(cardContainer);
-
 ```
 
 ### Screen-Wide Shaders (Post-Processing)
