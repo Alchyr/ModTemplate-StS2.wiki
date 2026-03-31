@@ -116,8 +116,9 @@ viewport.AddChild(cardContainer);
 ```
 
 ### Screen-Wide Shaders (Post-Processing)
-If you want to apply a shader to the entire screen, you can use a `CanvasLayer` with a `ColorRect` child set to the Full Rect anchor preset
+If you want to apply a shader to the entire screen, you can use a `CanvasLayer` with a `ColorRect` child set to the Full Rect anchor preset.
 
+Here is an example that applies a hex pixelization shader to the entire screen
 ```cs
 CanvasLayer canvasLayer = new();
 ColorRect rect = new() { MouseFilter = Control.MouseFilterEnum.Ignore };
