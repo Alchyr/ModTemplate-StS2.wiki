@@ -87,7 +87,7 @@ legend.GlobalPosition = position;
 
 
 ### SubViewport
-You can wrap an existing node in a SubViewport and SubViewportContainer. This method is more flexible, but also the most computationally expensive.
+You can wrap an existing node in a SubViewport and SubViewportContainer. This method is more flexible, but also is a bit more annoying to position the viewport correctly (as it must be positioned by its top-left corner).
 
 Here is an example that recolors cards.
 ```cs
