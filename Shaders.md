@@ -116,7 +116,7 @@ viewport.AddChild(cardContainer);
 ```
 
 ### Screen-Wide Shaders (Post-Processing)
-If you want to apply a shader to the entire screen, you can use a `CanvasLayer` with a `ColorRect` child set to the Full Rect anchor
+If you want to apply a shader to the entire screen, you can use a `CanvasLayer` with a `ColorRect` child set to the Full Rect anchor preset
 
 ```cs
 CanvasLayer canvasLayer = new();
