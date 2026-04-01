@@ -74,6 +74,8 @@ Currently, Slay the Spire 2 is in Early Access, with both a main branch (updated
 
 BaseLib will be updated for beta branch changes (it may take a day or so); generally, the most recent version of BaseLib will target the beta branch, and may not work on the main branch (depending on what changes have been made to the game). If you're getting weird errors after the game is updated, this is most likely the cause.
 
+You can switch branches in Steam by right-clicking Slay the Spire 2 and going to Properties -> Game Versions and Betas.
+
 Individual mods may or may not need updates of their own. Generally, if a mod uses BaseLib's APIs, it will work fine once BaseLib is updated. If a mod has its own patches, it may break and need updates.
 
 Each update has a version number, but right now, there's no automatic way of checking what branch or version a mod supports.
