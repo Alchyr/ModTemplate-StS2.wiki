@@ -28,7 +28,7 @@ There are sections in the project file for each operating system. The lines you 
 
 This will give you an error if you have set the file paths up incorrectly. Adjust them as necessary. If using the character template and you get an error related to localization, you have set the file paths up correctly.
 
-6. You can change the mod's display name in the mod's manifest `.json`. The file will have the same name as the project. Do not modify the id; this determines the names of the files the game will attempt to load. The other values can be modified for the mod you are making. (TODO - Manifest json documentation)
+6. You can change the mod's display name in the mod's manifest `.json`. The file will have the same name as the project. Do not modify the id; this determines the names of the files the game will attempt to load. The other values can be modified for the mod you are making; see [the mod manifest documentation](https://github.com/Alchyr/ModTemplate-StS2/wiki/Modding-Basics#mod-manifest) for details.
 
 7. If you are using the character template, you will need to generate the localization for the character. Open the character class in `YourModCode/Character/YourMod.cs`. It should have two errors like this; one for "character" localization and one for "ancient" localization.
 
@@ -40,19 +40,22 @@ For each one, push alt+enter and choose "Generate localization", then move the g
 
 Localization can be generated similarly for cards, relics, ancients, and other content. You can find the full list of supported types [here](https://github.com/Alchyr/StS2ModAnalyzers/blob/master/ModAnalyzers/ModAnalyzers/LocalizationAnalyzer.cs#L28).
 
+If you are not using any BaseLib classes, you can simply remove the package reference from the `csproj` file.
 
+You can find a WIP character mod using BaseLib [here](https://github.com/Alchyr/Oddmelt), which may be a useful reference.
 
 ## Publish/Build:
 Right click the project and choose "Publish". In Rider, choose `Local folder`. Publish options can be left as default. This project is set up for Publish to compile your code and the Godot .pck to the Slay the Spire 2 mods folder which is where they need to be for the game to detect them.
 
 Usually you can just Build rather than Publish. This will only generate your code `.dll` and copy it over to the mods folder, but not the `.pck`, which is much faster. You will need to Publish when modifying any resource files.
 
+Issues with publishing may occur if dotnet on system is not setup properly; can be worked around with `DOTNET_ROOT=~/.dotnet` (valid path to wherever dotnet is) at start of GodotPublish command.
 
-Notes:
+## Running the game
+After publishing, you should be able to run the game and see your mod in the mod list (under Settings -> Mod Settings).
 
-Issue with publishing may occur if dotnet on system is not setup properly; can be worked around with `DOTNET_ROOT=~/.dotnet` (valid path to wherever dotnet is) at start of GodotPublish command.
+If there is an active beta branch (with changes not in the default version of the game), you will generally need to be on that branch for BaseLib to work. You can switch branches in Steam by right-clicking Slay the Spire 2 and going to Properties -> Game Versions and Betas. See [the modding basics guide](https://github.com/Alchyr/ModTemplate-StS2/wiki/Modding-Basics#version-updates-and-the-beta-branch) for details.
 
-If you are not using any BaseLib classes, you can simply remove the package reference from the `csproj` file.
+## Next steps
 
-
-You can find a WIP character mod using BaseLib [here](https://github.com/Alchyr/Oddmelt)
+After you've gotten things set up, you should read over [Modding Basics](https://github.com/Alchyr/ModTemplate-StS2/wiki/Modding-Basics) and [Decompiling](https://github.com/Alchyr/ModTemplate-StS2/wiki/Decompiling), which cover some of the things you'll need to know to start writing a mod.
