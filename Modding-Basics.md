@@ -10,13 +10,14 @@ BaseLib provides APIs for configuring mods, adding content, and doing many other
 If there's something you're looking to do that isn't covered on this wiki, check BaseLib. This guides here only cover a subset of what BaseLib does.
 
 # Learning how to make things
-Once you've set up your project, the next challenge is making the content you want. Almost all content in the game exists as a `Model` (e.g. `CardModel`, `RelicModel`) and hooks into shared lifecycle actions like `OnPlay`. Most models have a BaseLib extension (e.g. `CustomCardModel`) with extra support; you generally want to extend these and override the relevant properties.
+Once you've set up your project, the next challenge is making the content you want. Almost all content in the game exists as a `Model` (e.g. `CardModel`, `RelicModel`) and hooks into shared lifecycle actions like `OnPlay`. All actions are made up of a series of commands (e.g. `DamageCmd.Attack`, `PowerCmd.Apply<StrengthPower>`). It is these commands which give models their behaviour.
+Most models have a BaseLib extension (e.g. `CustomCardModel`) with extra support; you generally want to extend these and override the relevant properties.
 
 To implement a specific action (e.g. apply 3 Weak, heal when entering a room):
 1. Think about what base game content does something similar; something almost always exists. 
    1. It may help to look through a list of of the game's cards/relics/etc. or search through the game's text files.
    1. Think creatively about base game code that might be like what you want
-2. Check the code the base game uses for it (see [Decompiling](https://github.com/Alchyr/ModTemplate-StS2/wiki/Decompiling)) and adapt that code for your own purposes.
+2. Check the code the base game uses for it (see [Decompiling](https://github.com/Alchyr/ModTemplate-StS2/wiki/Decompiling)) and adapt that code for your own purposes (e.g. if you wanted to add strength gain for a card, you'd look for a card that gives strength and find out what commands that card calls).
    1. Alternatively, check if another mod has done something similar, or if BaseLib has built-in support for what you want to do.
 
 If you're wondering how to implement a type of Model (e.g. card, relic, ancient):
