@@ -10,7 +10,7 @@ BaseLib provides APIs for configuring mods, adding content, and doing many other
 If there's something you're looking to do that isn't covered on this wiki, check BaseLib. This guides here only cover a subset of what BaseLib does.
 
 # Learning how to make things
-Once you've set up your project, the next challenge is making the content you want. Almost all content in the game exists as a `Model` (e.g. `CardModel`, `RelicModel`) and hooks into shared lifecycle actions like `OnPlay`. All actions are made up of a series of commands (e.g. `DamageCmd.Attack`, `PowerCmd.Apply<StrengthPower>`). It is these commands which give models their behaviour.
+Once you've set up your project, the next challenge is making the content you want. Almost all content in the game exists as a `Model` (e.g. `CardModel`, `RelicModel`) and hooks into shared lifecycle actions like `OnPlay`. All actions are made up of a series of commands (e.g. `DamageCmd.Attack`, `PowerCmd.Apply<StrengthPower>`). It is these commands which give models their behaviour. Always try to use commands over directly manipulating data.
 
 Most models have a BaseLib extension (e.g. `CustomCardModel`) with extra support; you generally want to extend these and override the relevant properties.
 
