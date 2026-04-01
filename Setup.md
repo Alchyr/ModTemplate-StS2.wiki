@@ -4,7 +4,7 @@ These steps will get you started with a project built on top of [BaseLib](https:
 
 2. Download Dependencies
 - Download latest [Megadot](https://megadot.megacrit.com/) or [Godot](https://godotengine.org/download/archive/) of the same version.
-- Install [.NET 9.0](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
+- Install [.NET SDK](https://dotnet.microsoft.com/en-us/download)
 
 3. In your IDE, open the terminal (`Alt+F12` in Rider) and run the command `dotnet new install Alchyr.Sts2.Templates` to install the template from NuGet (.NET's built-in package manager). If the option to open the terminal isn't there, create a new solution to get it to show up. You can also run this from any command line (as long as you've set up `dotnet` to be available).
 * Alternatively, you can download this project from Github and add it as it as a template in Rider by starting from step 7 [here](https://www.jetbrains.com/help/rider/Install_custom_project_templates.html#create-custom-project-template). 
