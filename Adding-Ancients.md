@@ -17,3 +17,18 @@ Doing this will show errors for missing information that we will add shortly. Fo
 
 <img width="627" height="139" alt="image" src="https://github.com/user-attachments/assets/28a4c24b-ec5c-43da-9464-5931437c143f" />
 
+# Localization
+
+First, create the `ancients.json` file. It **must** be in the right folder : `[YourModName]/localization/eng`(changing `eng` to whatever language you're writing localization in). Create those folders if needed.
+
+<img width="521" height="306" alt="image" src="https://github.com/user-attachments/assets/18f0ccba-77dd-4929-a964-5c8f7f04e2ec" />
+
+We can now add localization for our ancient. Go back to your ancient class file, and `right click > Show context actions > Generate localization > any of the three options`
+
+<img width="1236" height="103" alt="image" src="https://github.com/user-attachments/assets/beebd179-8cb5-43c5-ba15-c58144d1fa8f" />
+
+Copy (the delete from the class file) the generated text into `ancients.json`, between the brackets. This should clear the error shown in the class file. If it doesn't, try reloading the project. If it still doesn't clear, check the names and location of the folders.
+
+
+
+
