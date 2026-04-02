@@ -29,6 +29,7 @@ We can now add localization for our ancient. Go back to your ancient class file,
 
 Copy (then delete from the class file) the generated text into `ancients.json`, between the brackets. This should clear the error shown in the class file. If it doesn't, try reloading the project. If it still doesn't clear, check the names and location of the folders.
 
+The generated localization will add the minimal amount of text to your ancient: name, epithet, first dialogue (one line), and generic repeatable dialogue (one line). To add more, check on the [BaseLib wiki](https://alchyr.github.io/BaseLib-Wiki/docs/extras/ancient-dialogue.html)
 
 
 
