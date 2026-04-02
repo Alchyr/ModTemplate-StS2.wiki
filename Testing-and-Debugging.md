@@ -20,6 +20,9 @@ Once you can see the logs, you should check for any lines that mention errors. T
 
 You can refer to this guide on [Reading a stack trace](https://stackoverflow.com/questions/3988788/what-is-a-stack-trace-and-how-can-i-use-it-to-debug-my-application-errors) to try and understand stack traces of errors you find.
 
+## Logging your own information
+If you want your mod to add information to the log file, you can do this using the `Logger` field in your `MainFile` (the template comes with this by default), e.g. `MainFile.Logger.Info("Some useful information.")`. This can be helpful if you have complex or error-prone code; logging details of the steps your code is taking can help narrow down issues.
+
 # Testing Multiplayer Locally
 
 ### Initial Setup
