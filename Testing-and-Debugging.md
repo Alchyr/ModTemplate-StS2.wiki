@@ -1,3 +1,20 @@
+# Reading the Game Logs
+
+If the game crashes, freezes, hangs, or otherwise behaves strangely while testing your mod, you should check the game's logs for any errors.
+
+If the game is still open, you can open the dev console (with the ` key on most QWERTY keyboards) and use one of the following commands:
+* `showlog` opens a logging window, where you can see the game's log output directly.
+* `open logs` opens your file explorer at the game's logs directory. `godot.log` here contains the logs for the most recent execution of the game.
+
+Otherwise, you can navigate to the game's logs directory yourself. It will normally be at one of the following locations:
+* Windows: `%appdata%/SlayTheSpire2/logs`
+* MacOS: `~/Library/Application Support/SlayTheSpire2/logs`
+* Linux: `~/.local/share/SlayTheSpire2/logs`
+
+Once you can see the logs, you should check for any lines that mention errors. They will usually reference something in your mod, although not always.
+
+You can refer to this guide on [Reading a stack trace](https://stackoverflow.com/questions/3988788/what-is-a-stack-trace-and-how-can-i-use-it-to-debug-my-application-errors) to try and understand stack traces of errors you find.
+
 # Testing Multiplayer Locally
 
 ### Initial Setup
