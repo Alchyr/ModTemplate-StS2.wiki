@@ -23,7 +23,7 @@ This will determine what relics your ancient offers.
 
 Override `MakeOptionPools` in your ancient class and provide an option pool like so:
 
-<img width="676" height="207" alt="image" src="https://github.com/user-attachments/assets/d5d797a0-9fc1-4ac9-8b3e-fce8ea988b19" />
+<img width="684" height="235" alt="image" src="https://github.com/user-attachments/assets/1e0df019-fbb3-4067-8ef5-68e60259cd00" />
 
 Three options from that pool will be selected randomly to be offered by your ancient.
 
