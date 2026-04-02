@@ -43,9 +43,9 @@ Note that you have separate save files for playing with and without mods.
 Currently, mods are loaded from the `mods` directory, which is either in your StS 2 install directory (Windows/Linux) or in `SlayTheSpire2.app/Contents/MacOS` (Mac). Mods built using the templates from this guide will automatically be copied to the right location. People installing mods manually will need to create the `mods` folder in the right place and then copy over mods.
 
 Each mod goes in its own directory named `ModName`, which should contain the following files:
-* ModName.json, the manifest, which declares basic information about the mod
-* ModName.dll, which contains code changes (mods that have no code changes may not have this)
-* ModName.pck, which contains text and assets (mods with no new text/assets may not have this)
+* `ModName.json`, the manifest, which declares basic information about the mod
+* `ModName.dll`, which contains code changes (mods that have no code changes may not have this)
+* `ModName.pck`, which contains text and assets (mods with no new text/assets may not have this)
 
 To send your mod to someone or upload it somewhere, send/upload this directory.
 
@@ -67,7 +67,7 @@ It has the following format:
 }
 ```
 
-Mods with `affects_gameplay` set to `false` will not be checked when connecting to a multiplayer lobby, meaning they can be used when other people in the lobby do not have them. If a mod sets this incorrectly, it will cause desyncs.
+Mods with `affects_gameplay` set to `false` will not be checked when connecting to a multiplayer lobby, meaning they can be used when other people in the lobby do not have them. Setting this incorrectly will cause desyncs.
 
 # Version updates and the beta branch
 Currently, Slay the Spire 2 is in Early Access, with both a main branch (updated roughly every two weeks) and a beta branch (updated almost every week). These updates often break BaseLib and/or individual mods.
