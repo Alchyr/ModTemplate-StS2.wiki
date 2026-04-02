@@ -18,8 +18,10 @@ If you want to reference assets more easily in the future, consider extracting t
 <img width="674" height="333" alt="image" src="https://github.com/user-attachments/assets/29993375-5540-4658-bf3d-638a9afc21c6" align="right" />
 The simplest and most convenient way to decompile the game is within Rider. Rider can flexibly look through the base game's code and libraries like BaseLib too.
 
-* Ctrl+Click on a type/method/etc. to jump to the decompiled code for it (and keep Ctrl+Clicking through as you explore)
-* Press Shift 4 times to search by name (and adjust the options in the search window if you need more precision)
+With your project open in Rider:
+* Press Shift 4 times to search everywhere (including the StS 2 code and BaseLib) by name. e.g. try searching for `CloakAndDagger`
+** Adjust the options in the search window if you need more precision
+* When looking at code that uses anything from StS 2/BaseLib, Ctrl+Click on a type/method/etc. to jump to the decompiled code for it (and keep Ctrl+Clicking through as you explore)
 
 When looking at decompiled code, you can use Rider functionality like Find Usages (in the right-click menu for types/methods/etc.) to see where things are used.
 
