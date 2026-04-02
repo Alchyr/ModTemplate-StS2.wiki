@@ -1,8 +1,7 @@
 # Testing Multiplayer Locally
 
 ### Initial Setup
-
-Create a file named `steam_appid.txt` in your sts2 directory with the contents `2868840`
+Create a file named `steam_appid.txt` in your sts2 directory with the contents `2868840`. This allows launching the game without going through Steam.
 
 ### Launching Instances
 
@@ -50,7 +49,7 @@ wait
 
 ### Initial Setup
 
-Create a file named `steam_appid.txt` in your sts2 directory with the contents `2868840`
+Create a file named `steam_appid.txt` in your sts2 directory with the contents `2868840`. This allows launching the game without going through Steam.
 
 ### Copying the `pdb`
 
