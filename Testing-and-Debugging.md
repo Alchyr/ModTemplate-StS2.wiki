@@ -53,7 +53,7 @@ Create a file named `steam_appid.txt` in your sts2 directory with the contents `
 
 ### Copying the `pdb`
 
-In order for breakpoints to work correctly, you need to copy the `pdb` to the folder where your mod's `dll` is. You can do it manually, or add the following to your `.csproj`
+In order for breakpoints to work correctly, you need to copy the `pdb` to the folder where your mod's `dll` is. You can do it manually, or add the following to the end of your `CopyToModsFolderOnBuild` Target in your `.csproj` (assuming you're using the ModTemplate)
 ```xml
 <Copy SourceFiles="$(TargetDir)$(TargetName).pdb" DestinationFolder="$(ModsPath)$(MSBuildProjectName)/" />
 ```
