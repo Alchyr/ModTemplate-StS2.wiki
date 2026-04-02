@@ -27,7 +27,7 @@ We can now add localization for our ancient. Go back to your ancient class file,
 
 <img width="1236" height="103" alt="image" src="https://github.com/user-attachments/assets/beebd179-8cb5-43c5-ba15-c58144d1fa8f" />
 
-Copy (the delete from the class file) the generated text into `ancients.json`, between the brackets. This should clear the error shown in the class file. If it doesn't, try reloading the project. If it still doesn't clear, check the names and location of the folders.
+Copy (then delete from the class file) the generated text into `ancients.json`, between the brackets. This should clear the error shown in the class file. If it doesn't, try reloading the project. If it still doesn't clear, check the names and location of the folders.
 
 
 
