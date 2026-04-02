@@ -31,5 +31,13 @@ Copy (then delete from the class file) the generated text into `ancients.json`, 
 
 The generated localization will add the minimal amount of text to your ancient: name, epithet, first dialogue (one line), and generic repeatable dialogue (one line). To add more, check on the [BaseLib wiki](https://alchyr.github.io/BaseLib-Wiki/docs/extras/ancient-dialogue.html).
 
+# Assets
+
+## Images
+
+## Scene
+
+# Option Pools
+
 
 
