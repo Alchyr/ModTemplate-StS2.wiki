@@ -45,9 +45,14 @@ If you are not using any BaseLib classes, you can simply remove the package refe
 You can find a WIP character mod using BaseLib [here](https://github.com/Alchyr/Oddmelt), which may be a useful reference.
 
 ## Publish/Build:
-Right click the project and choose "Publish". In Rider, choose `Local folder`. Publish options can be left as default. This project is set up for Publish to compile your code and the Godot .pck to the Slay the Spire 2 mods folder which is where they need to be for the game to detect them.
+Right click the project and choose `Publish`. In Rider, choose `Local folder`. Publish options can be left as default. This project is set up for `Publish` to compile your code and the Godot `.pck` to the Slay the Spire 2 mods folder which is where they need to be for the game to detect them.
 
-Usually you can just Build rather than Publish. This will only generate your code `.dll` and copy it over to the mods folder, but not the `.pck`, which is much faster. You will need to Publish when modifying any resource files.
+`Build` (faster) compiles your code and copies the `.dll` to your mods folder.
+
+`Publish` (slower) does everything `Build` does, and also packages assets into a Godot `.pck` file.
+
+> [!NOTE]
+> If you modify any assets (localization, images, scenes, etc.), you must `Publish` for those changes to appear in-game.
 
 Issues with publishing may occur if dotnet on system is not setup properly; can be worked around with `DOTNET_ROOT=~/.dotnet` (valid path to wherever dotnet is) at start of GodotPublish command.
 
