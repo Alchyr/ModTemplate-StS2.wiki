@@ -37,6 +37,8 @@ The generated localization will add the minimal amount of text to your ancient: 
 
 ## Scene
 
+# Pool Attribute
+
 # Option Pools
 
 
