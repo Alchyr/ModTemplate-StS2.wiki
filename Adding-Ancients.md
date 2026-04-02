@@ -9,11 +9,9 @@ First up, create the class file of your new ancient. It can be within any folder
 <img width="569" height="211" alt="image" src="https://github.com/user-attachments/assets/b96a9370-0a3f-4d69-aac6-026c98f27c71" />
 
 
-Then, make your new class extend BaseLib's CustomAncientModel. Doing this will show errors for missing information that we will add shortly.
+Then, make your new class extend BaseLib's CustomAncientModel. Doing this will show errors for missing information that we will add shortly. It should look like this:
 
-To add your ancient to the list of available options, add the `[Pool(typeof(AncientEventModel))]` like so:
-
-<img width="477" height="147" alt="image" src="https://github.com/user-attachments/assets/f8e07dde-f719-41c7-81a4-e50dfb89a3de" />
+<img width="493" height="124" alt="image" src="https://github.com/user-attachments/assets/698c1b65-83e6-4854-9c5e-e91585b54644" />
 
 
 
