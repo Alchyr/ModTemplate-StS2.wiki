@@ -13,9 +13,20 @@ Then, make your new class extend BaseLib's CustomAncientModel.
 
 <img width="485" height="84" alt="image" src="https://github.com/user-attachments/assets/9990c6ac-b9f3-4d1e-bb99-3b9937756328" />
 
-Doing this will show errors for missing information that we will add shortly. For now you can `right click > Show context actions > Implement missing members` to solve one of them. Your class should look like this:
+Doing this will show errors for missing information that we will add shortly.
 
-<img width="627" height="139" alt="image" src="https://github.com/user-attachments/assets/28a4c24b-ec5c-43da-9464-5931437c143f" />
+
+# Option Pools
+(wip section)
+This will determine what relics your ancient offers.
+
+Override `MakeOptionPools` in your ancient class and provide an option pool like so:
+
+<img width="676" height="207" alt="image" src="https://github.com/user-attachments/assets/d5d797a0-9fc1-4ac9-8b3e-fce8ea988b19" />
+
+Three options from that pool will be selected randomly to be offered by your ancient.
+
+You can also optionally make multiple pools by providing up to 3 arrays to the OptionPools constructor. If 2 pools are provided, 2 options will be selected from the first pool and one from the second. If 3 pools are provided, each option will be selected from a different pool.
 
 # Localization
 
@@ -47,8 +58,6 @@ You will need to make a Godot scene to be used a background for your ancient.
 
 (wip)
 With all that done, add `[Pool(typeof(AncientEventModel))]` just before the class declaration to add your ancient to the available options.
-
-# Option Pools
 
 
 
