@@ -20,7 +20,7 @@ The simplest and most convenient way to decompile the game is within Rider. Ride
 
 With your project open in Rider:
 * Press Shift 4 times to search everywhere (including the StS 2 code and BaseLib) by name. e.g. try searching for `CloakAndDagger`
-** Adjust the options in the search window if you need more precision
+  * Adjust the options in the search window if you need more precision
 * When looking at code that uses anything from StS 2/BaseLib, Ctrl+Click on a type/method/etc. to jump to the decompiled code for it (and keep Ctrl+Clicking through as you explore)
 
 When looking at decompiled code, you can use Rider functionality like Find Usages (in the right-click menu for types/methods/etc.) to see where things are used.
