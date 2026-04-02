@@ -9,6 +9,7 @@ This guide in a work in progress; given how new StS 2 modding is, we're actively
 * [Initial Setup](https://github.com/Alchyr/ModTemplate-StS2/wiki/Setup)
 * [Modding Basics](https://github.com/Alchyr/ModTemplate-StS2/wiki/Modding-Basics)
 * [Decompiling](https://github.com/Alchyr/ModTemplate-StS2/wiki/Decompiling)
+* [Testing and Debugging](https://github.com/Alchyr/ModTemplate-StS2/wiki/Testing-and-Debugging)
 
 # Adding Content
 
