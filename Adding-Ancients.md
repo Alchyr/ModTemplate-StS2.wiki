@@ -18,7 +18,6 @@ To add your ancient to the list of available options, add the `[Pool(typeof(Anci
 
 
 # Option Pools
-(wip section)
 This will determine what relics your ancient offers.
 
 Override `MakeOptionPools` in your ancient class and provide an option pool like so:
