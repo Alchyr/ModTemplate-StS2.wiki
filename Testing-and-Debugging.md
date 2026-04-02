@@ -1,12 +1,17 @@
+# Using the dev console
+With mods enabled, you can open/close the dev console by pressing any of `~`, `` ` ``, `*`, or `'`. In the dev console, type `help` to see the list of commands, or `help commandname` to see help for a specific command (e.g. `help card`).
+
+The dev console allows you to quickly test most types of content by immediately spawning it and has a variety of other useful commands too.
+
 # Reading the Game Logs
 
 If the game crashes, freezes, hangs, or otherwise behaves strangely while testing your mod, you should check the game's logs for any errors.
 
-If the game is still open, you can open the dev console (with the ` key on most QWERTY keyboards) and use one of the following commands:
+If the game is still open, you can use the dev console:
 * `showlog` opens a logging window, where you can see the game's log output directly.
-* `open logs` opens your file explorer at the game's logs directory. `godot.log` here contains the logs for the most recent execution of the game.
+* `open logs` opens your file explorer at the logs directory. `godot.log` here contains the most recent logs.
 
-Otherwise, you can navigate to the game's logs directory yourself. It will normally be at one of the following locations:
+Otherwise, you can navigate to the directory yourself. It will normally be at one of the following locations:
 * Windows: `%appdata%/SlayTheSpire2/logs`
 * MacOS: `~/Library/Application Support/SlayTheSpire2/logs`
 * Linux: `~/.local/share/SlayTheSpire2/logs`
