@@ -33,11 +33,20 @@ The generated localization will add the minimal amount of text to your ancient: 
 
 # Assets
 
+(section is wip)
+
 ## Images
+
+Your ancient needs a run history icon (also used in dialogues), a map icon, and a map icon outline. There are methods in CustomAncientModel you can override in your ancient class to change the path on which the images will be expected.
 
 ## Scene
 
+You will need to make a Godot scene to be used a background for your ancient.
+
 # Pool Attribute
+
+(wip)
+With all that done, add `[Pool(typeof(AncientEventModel))]` just before the class declaration to add your ancient to the available options.
 
 # Option Pools
 
