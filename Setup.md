@@ -18,7 +18,7 @@ The project name should not contain any spaces. The format must be `.sln`. Enabl
 
 5. Update the filepaths at the top of the project (`.csproj`) file. Select the project
 
-<img width="251" height="92" alt="image" src="https://github.com/user-attachments/assets/e9fbc231-da1d-46a7-8f36-b6c5b4bb1369" />
+<img width="269" height="94" alt="image" src="https://github.com/user-attachments/assets/51afeac5-019a-4d62-9a4b-1c7da6a48823" />
 
 and press F4 to open it in Rider.
 
