@@ -58,10 +58,3 @@ Your ancient needs a run history icon (also used in dialogues), a map icon, and 
 
 You will need to make a Godot scene to be used a background for your ancient.
 
-# Pool Attribute
-
-(wip)
-With all that done, add `[Pool(typeof(AncientEventModel))]` just before the class declaration to add your ancient to the available options.
-
-
-
