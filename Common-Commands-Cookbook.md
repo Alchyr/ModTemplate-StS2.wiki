@@ -1,7 +1,7 @@
 This page contains a series of code snippets for common patterns that are used within the game's code for different actions. They are inspired by base game code examples and attempt to follow their coding conventions.
 
 # Actions
-Here are a few hooks you will commonly use and their general use case
+Here are a Model methods you will commonly use and their general use case
 | Action | Notes |
 | ------------- | ------------- |
 |OnPlay | |
