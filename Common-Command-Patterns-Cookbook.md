@@ -1,0 +1,77 @@
+This page contains a series of code snippets for common patterns that are used within the game's code for different actions. They are inspired by base game code examples and attempt to follow their coding conventions.
+
+# Actions
+TODO.
+
+# Variables
+
+## Canonical Vars
+Models in STS2 will often have base values defined within `CanonicalVars`. When set up properly, these act as the base _source of truth_ for your Models. You can define as many variables for a Model as you like.
+
+In the sections below, there will be a code snippet for their associated variable Eg.
+```c#
+protected override IEnumerable<DynamicVar> CanonicalVars => [ new DamageVar(6, ValueProp.Move)), new PowerVar<StrengthPower>(1) ];
+```
+
+### Generic Vars
+If you have a variable that does not fall into any existing category, you can use the generic var types to make custom your own custom variable. 
+```c#
+protected override IEnumerable<DynamicVar> CanonicalVars =>
+[
+    new IntVar("NumberOfGremlins", 5),
+    new StringVar("TamerName", "Franklin"),
+    new BoolVar("IsStinky", true)
+];
+```
+
+_Note: All variables follow this same mechanic underlyingly, but are easier to call their Dynamic Variable._
+
+### Calculated Vars
+TODO
+
+## Dynamic Vars
+
+The game calculates modified values through a Model's `DynamicVars`. These are the values you want to use when performing commands.
+
+You can invoke most generic dynamic vars via their built in getter Eg. `DynamicVars.Damage.BaseValue`. If they do not have a getter you have to fetch them by name Eg. `DynamicVars[nameof(StrengthLossPower)].BaseValue`.
+
+# Commands
+Commands are the building blocks of your Model's actions.
+
+## Attack Commands
+TODO: add something about selectors
+
+### Single Target
+
+Variable:
+```c# 
+new DamageVar(6, ValueProp.Move))
+```
+
+Commmand:
+```c#
+await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
+    .FromCard(this)
+    .Targeting(play.Target)
+    .WithHitFx("vfx/vfx_attack_slash")
+    .Execute(choiceContext);
+```
+
+### All enemies
+
+### Random
+
+### Multi-hit
+
+### 
+
+## Block Commands
+
+## Power Commands
+
+## Card Commands
+
+## Card Select Commands
+
+## CardPile Commands
+
