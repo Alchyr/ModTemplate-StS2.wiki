@@ -1,4 +1,4 @@
-This page contains a series of code snippets for common patterns that are used within the game's code for different actions. They are inspired by base game code examples and attempt to follow their coding conventions.
+This page contains a series of code snippets for common patterns that are used within the game's code for different actions. They are inspired by base game code examples and attempt to follow their coding conventions. Compose these together to create the actions you want for your content.
 
 # Actions
 Here are a Model methods you will commonly use and their general use case
@@ -56,13 +56,13 @@ Commands are the building blocks of your Model's actions.
 ## Attack Commands
 Depending on your card's command, you will also have to change your card's `TargetType`.
 
-Variable:
+**Variable**:
 ```c# 
 new DamageVar(6, ValueProp.Move))
 ```
 
 ### Single Target (TargetType.AnyEnemy)
-Commmand:
+**Commmand**:
 ```c#
 await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
     .FromCard(this)
@@ -72,7 +72,7 @@ await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
 ```
 
 ### All enemies (TargetType.AllEnemies)
-Commmand:
+**Commmand**:
 ```c#
         await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
             .FromCard(this)
@@ -82,7 +82,7 @@ Commmand:
 ```
 
 ### Random (TargetType.RandomEnemy)
-Commmand:
+**Commmand**:
 ```c#
         await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
             .FromCard(this)
@@ -92,13 +92,13 @@ Commmand:
 ```
 
 ### Multi-hit
-Variables:
+**Variables**:
 ```c# 
 new DamageVar(6, ValueProp.Move)),
 new RepeatVar(3),
 ```
 
-Command:
+**Command**:
 ```c#
         await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
             .FromCard(this)
@@ -110,17 +110,49 @@ Command:
 ### 
 
 ## Block Commands
-Variable:
+**Variable**:
 ```c# 
 new DamageVar(6, ValueProp.Move))
 ```
 
-Command:
+**Command**:
 ```c#
 await CreatureCmd.GainBlock(Owner.Creature, DynamicVars.Block, play);
 ```
 
 ## Power Commands
+
+Powers, as in `PowerModel`s are any buff or debuff that can be applied to a creature or player. They can represent buffs gained from Power cards, but also effects bestowed by Skill cards or by other other effects.
+
+They require both a `PowerType` and a `PowerStackType`.
+
+```c#
+public class ExplosivesPower : CustomPowerModel
+{
+    public override PowerType Type => PowerType.Buff;                           //Buff or Debuff
+    public override PowerStackType StackType => PowerStackType.Counter;         //None, Counter, Single
+}
+```
+
+**Variable**:
+
+Power canonical variables are unique in that they require a `type` parameter.
+```c#
+new PowerVar<ExplosivesPower>(1),
+new PowerVar<ExplosivesPower>("FollowupExplosivePower", 1),
+```
+
+### Applying Powers
+**Command**:
+
+Similarly to their Variables, applying powers also needs a `type` parameter.
+```c#
+        await PowerCmd.Apply<ExplosivesPower>(
+            Owner.Creature,
+            DynamicVars[nameof(ExplosivesPower)].BaseValue,
+            Owner.Creature,
+            this);
+```
 
 ## Card Commands
 
@@ -129,12 +161,12 @@ await CreatureCmd.GainBlock(Owner.Creature, DynamicVars.Block, play);
 ## CardPile Commands
 
 ### Draw
-Variable:
+**Variable**:
 ```c#
 new CardsVar(1)
 ```
 
-Command:
+**Command**:
 ```c#
 await CardPileCmd.Draw(choiceContext, DynamicVars.Cards.BaseValue, Owner);
 ```
