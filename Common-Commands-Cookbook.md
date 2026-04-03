@@ -43,15 +43,14 @@ You can invoke most generic dynamic vars via their built in getter Eg. `DynamicV
 Commands are the building blocks of your Model's actions.
 
 ## Attack Commands
-TODO: add something about selectors
-
-### Single Target
+Depending on your card's command, you will also have to change your card's `TargetType`.
 
 Variable:
 ```c# 
 new DamageVar(6, ValueProp.Move))
 ```
 
+### Single Target (TargetType.AnyEnemy)
 Commmand:
 ```c#
 await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
@@ -61,11 +60,41 @@ await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
     .Execute(choiceContext);
 ```
 
-### All enemies
+### All enemies (TargetType.AllEnemies)
+Commmand:
+```c#
+        await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
+            .FromCard(this)
+            .TargetingAllOpponents(CombatState)
+            .WithHitFx("vfx/vfx_attack_blunt", null, "heavy_attack.mp3")
+            .Execute(choiceContext);
+```
 
-### Random
+### Random (TargetType.RandomEnemy)
+Commmand:
+```c#
+        await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
+            .FromCard(this)
+            .TargetingRandomOpponents(CombatState)
+            .WithHitFx("vfx/vfx_attack_slash")
+            .Execute(choiceContext);
+```
 
 ### Multi-hit
+Variables:
+```c# 
+new DamageVar(6, ValueProp.Move)),
+new RepeatVar(3),
+```
+
+Command:
+```c#
+        await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
+            .FromCard(this)
+            .WithHitCount(DynamicVars.Repeat.IntValue)
+            .WithHitFx("vfx/vfx_attack_slash")
+            .Execute(choiceContext);
+```
 
 ### 
 
