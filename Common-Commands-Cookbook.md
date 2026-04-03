@@ -110,6 +110,15 @@ Command:
 ### 
 
 ## Block Commands
+Variable:
+```c# 
+new DamageVar(6, ValueProp.Move))
+```
+
+Command:
+```c#
+await CreatureCmd.GainBlock(Owner.Creature, DynamicVars.Block, play);
+```
 
 ## Power Commands
 
@@ -118,4 +127,14 @@ Command:
 ## Card Select Commands
 
 ## CardPile Commands
+
+### Draw
+Variable:
+```c#
+```
+
+Command:
+```c#
+await CardPileCmd.Draw(choiceContext, DynamicVars.Cards.BaseValue, Owner);
+```
 
