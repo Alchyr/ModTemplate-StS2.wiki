@@ -131,6 +131,7 @@ await CreatureCmd.GainBlock(Owner.Creature, DynamicVars.Block, play);
 ### Draw
 Variable:
 ```c#
+new CardsVar(1)
 ```
 
 Command:
