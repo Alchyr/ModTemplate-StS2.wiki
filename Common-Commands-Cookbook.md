@@ -18,6 +18,10 @@ If you have a variable that does not fall into any existing category, you can us
 ```c#
 protected override IEnumerable<DynamicVar> CanonicalVars =>
 [
+    //via nameof
+    new IntVar(nameof(LostFingers), 2),
+
+    //via hardcoded strings
     new IntVar("NumberOfGremlins", 5),
     new StringVar("TamerName", "Franklin"),
     new BoolVar("IsStinky", true)
