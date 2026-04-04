@@ -42,12 +42,12 @@ Note that you have separate save files for playing with and without mods.
 
 Currently, mods are loaded from the `mods` directory, which is either in your StS 2 install directory (Windows/Linux) or in `SlayTheSpire2.app/Contents/MacOS` (Mac). Mods built using the templates from this guide will automatically be copied to the right location. People installing mods manually will need to create the `mods` folder in the right place and then copy over mods.
 
-Each mod goes in its own directory named `ModName`, which should contain the following files:
+Mods consist of up to three files:
 * `ModName.json`, the manifest, which declares basic information about the mod
 * `ModName.dll`, which contains code changes (mods that have no code changes may not have this)
 * `ModName.pck`, which contains text and assets (mods with no new text/assets may not have this)
 
-To send your mod to someone or upload it somewhere, send/upload this directory.
+While they can be placed anywhere in the `mods` folder as long as they are together, for organization's sake it's best if each mod is placed in an individual folder named after it. To send your mod to someone or upload it somewhere, send/upload this folder.
 
 ## Mod manifest
 The manifest file provides basic metadata for each mod, created from the JSON file of the same name in your project. The template creates the file for you, but you'll need to fill things in (and update the version number when releasing new versions or if anything else changes).
@@ -72,7 +72,7 @@ Mods with `affects_gameplay` set to `false` will not be checked when connecting 
 # Version updates and the beta branch
 Currently, Slay the Spire 2 is in Early Access, with both a main branch (updated roughly every two weeks) and a beta branch (updated almost every week). These updates often break BaseLib and/or individual mods.
 
-BaseLib will be updated for beta branch changes (it may take a day or so); generally, the most recent version of BaseLib will target the beta branch, and may not work on the main branch (depending on what changes have been made to the game). If you're getting weird errors after the game is updated, this is most likely the cause.
+BaseLib will be updated for beta branch changes (it may take a day or so); if you're getting weird errors after the game is updated, this is most likely the cause.
 
 You can switch branches in Steam by right-clicking Slay the Spire 2 and going to Properties -> Game Versions and Betas.
 
