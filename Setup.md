@@ -45,21 +45,20 @@ If you are not using any BaseLib classes, you can simply remove the package refe
 You can find a WIP character mod using BaseLib [here](https://github.com/Alchyr/Oddmelt), which may be a useful reference.
 
 ## Publish/Build:
-Right click the project and choose `Publish`. In Rider, choose `Local folder`. Publish options can be left as default. This project is set up for `Publish` to compile your code and the Godot `.pck` to the Slay the Spire 2 mods folder which is where they need to be for the game to detect them.
+Click the hammer button on the top bar to `Build` your mod. This will compile a .dll, and copy your mod's files to Slay the Spire 2's mods folder. This will also generate a `.pck` file containing your mod's assets, *only* if it uses a limited set of simple asset types (.png, .json, .tres). If your mod uses any assets like custom scenes, you will need to Publish instead to generate the `.pck`.
 
-`Build` (faster) compiles your code and copies the `.dll` to your mods folder.
+To publish, right click the project and choose `Publish`. In Rider, choose `Local folder`. Publish options can be left as default. Just like building, publishing will also move all necessary files to the Slay the Spire 2 mods folder.
 
-`Publish` (slower) does everything `Build` does, and also packages assets into a Godot `.pck` file.
+Publishing is noticeably slower due to starting an instance of Godot to handle the `.pck`, so do it only if necessary.
 
 > [!NOTE]
-> If you modify any assets (localization, images, scenes, etc.), you must `Publish` for those changes to appear in-game.
+> If you modify any non-code files (localization, images, scenes, etc.), you must re-generate the .pck for those changes to appear in-game. If using asset types unsupported by the quick packer, this means you will need to publish with each change.
 
 Issues with publishing may occur if dotnet on system is not setup properly; can be worked around with `DOTNET_ROOT=~/.dotnet` (valid path to wherever dotnet is) at start of GodotPublish command.
 
 ## Running the game
-After publishing, you should be able to run the game and see your mod in the mod list (under Settings -> Mod Settings).
 
-If there is an active beta branch (with changes not in the default version of the game), you will generally need to be on that branch for BaseLib to work. You can switch branches in Steam by right-clicking Slay the Spire 2 and going to Properties -> Game Versions and Betas. See [the modding basics guide](https://github.com/Alchyr/ModTemplate-StS2/wiki/Modding-Basics#version-updates-and-the-beta-branch) for details.
+After building or publishing, you should be able to run the game and see your mod in the mod list (under Settings -> Mod Settings).
 
 ## Next steps
 
