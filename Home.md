@@ -5,18 +5,20 @@ Be aware that Slay the Spire 2 is currently in Early Access. As the game is freq
 This guide in a work in progress; given how new StS 2 modding is, we're actively working on making it easier to start modding.
 
 # Setup
-
 * [Initial Setup](https://github.com/Alchyr/ModTemplate-StS2/wiki/Setup)
 * [Modding Basics](https://github.com/Alchyr/ModTemplate-StS2/wiki/Modding-Basics)
 * [Decompiling](https://github.com/Alchyr/ModTemplate-StS2/wiki/Decompiling)
 * [Testing and Debugging](https://github.com/Alchyr/ModTemplate-StS2/wiki/Testing-and-Debugging)
 
 # Adding Content
-
 * [Adding Cards](https://github.com/Alchyr/ModTemplate-StS2/wiki/Adding-Cards)
+* [Adding Ancients](https://github.com/Alchyr/ModTemplate-StS2/wiki/Adding-Ancients)
+* Check BaseLib for anything not listed here ([docs](https://alchyr.github.io/BaseLib-Wiki/docs/models/), [code](https://github.com/Alchyr/BaseLib-StS2/tree/master/Abstracts))
+
+# More Modding
+* [Shaders](https://github.com/Alchyr/ModTemplate-StS2/wiki/Shaders)
 
 # Other Resources
-
 * [BaseLib documentation](https://alchyr.github.io/BaseLib-Wiki/)
 * [Harmony documentation](https://harmony.pardeike.net/articles/intro.html)
 * [Godot getting started guide](https://docs.godotengine.org/en/stable/getting_started/step_by_step/index.html) (the GDScript stuff isn't as relevant but the overview of concepts is good)
