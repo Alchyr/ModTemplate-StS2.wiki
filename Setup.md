@@ -16,17 +16,13 @@ These steps will get you started with a project built on top of [BaseLib](https:
    
 The project name should not contain any spaces. The format must be `.sln`. Enable `Put solution and project in same directory`. Expand "Advanced Settings" (in Rider) to adjust author and some other options. Also, it's usually a good idea to create a Git repository but it's up to you.
 
-5. Update the filepaths at the top of the project (`.csproj`) file. Select the project
-
-<img width="269" height="94" alt="image" src="https://github.com/user-attachments/assets/51afeac5-019a-4d62-9a4b-1c7da6a48823" />
-
-and press F4 to open it in Rider.
-
-There are sections in the project file for each operating system. The lines you will need to edit are the ones labeled `GodotPath` and `SteamLibraryPath`. After adjusting them, press the `Build` button (Hammer on the top bar, or through Build menu on bottom left).
+5. Open the `Directory.Build.props` file. You don't *need* to change anything here, but if you want to set up publishing with Godot (explained in more detail further down the page) or if Slay the Spire 2's path is not found automatically, this is the file to adjust. Try pressing the `Build` button (Hammer on the top bar, or through Build menu on bottom left).
 
 <img width="231" height="104" alt="image" src="https://github.com/user-attachments/assets/55f4916e-7324-4152-b0fe-217d646b8404" />
 
-This will give you an error if you have set the file paths up incorrectly. Adjust them as necessary. If using the character template and you get an error related to localization, you have set the file paths up correctly.
+If Slay the Spire 2 is not found, you will get an error similar to this `Error  :  Slay the Spire 2 data not found at path '?/steamapps/common/Slay the Spire 2/data_sts2_windows_x86_64'. If so, you will need to set the path manually in the `Directory.Build.props` file.
+
+If using the character template and you get an error related to localization, the project is set up correctly.
 
 6. You can change the mod's display name in the mod's manifest `.json`. The file will have the same name as the project. Do not modify the id; this determines the names of the files the game will attempt to load. The other values can be modified for the mod you are making; see [the mod manifest documentation](https://github.com/Alchyr/ModTemplate-StS2/wiki/Modding-Basics#mod-manifest) for details.
 
@@ -47,7 +43,7 @@ You can find a WIP character mod using BaseLib [here](https://github.com/Alchyr/
 ## Publish/Build:
 Click the hammer button on the top bar to `Build` your mod. This will compile a .dll, and copy your mod's files to Slay the Spire 2's mods folder. This will also generate a `.pck` file containing your mod's assets, *only* if it uses a limited set of simple asset types (.png, .json, .tres). If your mod uses any assets like custom scenes, you will need to Publish instead to generate the `.pck`.
 
-To publish, right click the project and choose `Publish`. In Rider, choose `Local folder`. Publish options can be left as default. Just like building, publishing will also move all necessary files to the Slay the Spire 2 mods folder.
+To publish, right click the project and choose `Publish`. In Rider, choose `Local folder`. Publish options can be left as default. Just like building, publishing will also move all necessary files to the Slay the Spire 2 mods folder. If Godot's path is not set correctly in `Directory.Build.props` attempting to publish will give you an error.
 
 Publishing is noticeably slower due to starting an instance of Godot to handle the `.pck`, so do it only if necessary.
 
