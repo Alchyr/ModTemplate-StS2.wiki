@@ -13,6 +13,7 @@ This guide in a work in progress; given how new StS 2 modding is, we're actively
 # Adding Content
 * [Adding Cards](https://github.com/Alchyr/ModTemplate-StS2/wiki/Adding-Cards)
 * [Adding Ancients](https://github.com/Alchyr/ModTemplate-StS2/wiki/Adding-Ancients)
+* [Common Commands Cookbook](https://github.com/Alchyr/ModTemplate-StS2/wiki/Common-Commands-Cookbook)
 * Check BaseLib for anything not listed here ([docs](https://alchyr.github.io/BaseLib-Wiki/docs/models/), [code](https://github.com/Alchyr/BaseLib-StS2/tree/master/Abstracts))
 
 # More Modding
