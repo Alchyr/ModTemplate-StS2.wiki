@@ -6,9 +6,7 @@ First, create a folder to put your cards in. Most commonly this is simply called
 
 Right click the folder you created and choose `Add`. You should see the option for `Custom Card`.
 
-<img width="649" height="284" alt="image" src="https://github.com/user-attachments/assets/b0514495-0512-4e48-af8a-df72f4f0dac5" />
-
-If you enabled Publicization (only on empty mod template) when creating your project from the template, use the Publicized version.
+<img width="518" height="194" alt="image" src="https://github.com/user-attachments/assets/e9e99460-7d62-4035-811a-7a8ad05ee8fd" />
 
 Enter a name and create the file.
 
