@@ -41,14 +41,12 @@ If you are not using any BaseLib classes, you can simply remove the package refe
 You can find a WIP character mod using BaseLib [here](https://github.com/Alchyr/Oddmelt), which may be a useful reference.
 
 ## Publish/Build:
-Click the hammer button on the top bar to `Build` your mod. This will compile a .dll, and copy your mod's files to Slay the Spire 2's mods folder. This will also generate a `.pck` file containing your mod's assets, *only* if it uses a limited set of simple asset types (.png, .json, .tres). If your mod uses any assets like custom scenes, you will need to Publish instead to generate the `.pck`.
+To publish, right click the project and choose `Publish`. In Rider, choose `Local folder`. Publish options can be left as default. Publishing will compile your mod's `.dll`, generate a `.pck` with your mod's assets, and copy the mod's files (`.dll`, `.pck`, and `.json`) to Slay the Spire 2's mods folder. If Godot's path is not set correctly in `Directory.Build.props` attempting to publish will give you an error.
 
-To publish, right click the project and choose `Publish`. In Rider, choose `Local folder`. Publish options can be left as default. Just like building, publishing will also move all necessary files to the Slay the Spire 2 mods folder. If Godot's path is not set correctly in `Directory.Build.props` attempting to publish will give you an error.
-
-Publishing is noticeably slower due to starting an instance of Godot to handle the `.pck`, so do it only if necessary.
+Publishing is somewhat slow due to the process of generating the `.pck` through Godot. If you modify only code files, you can `Build` instead by clicking the hammer button on the top bar. This will only compile the `.dll` containing your code and copy it to the mods folder.
 
 > [!NOTE]
-> If you modify any non-code files (localization, images, scenes, etc.), you must re-generate the .pck for those changes to appear in-game. If using asset types unsupported by the quick packer, this means you will need to publish with each change.
+> If you modify any non-code files (localization, images, scenes, etc.), you must re-generate the .pck for those changes to appear in-game.
 
 Issues with publishing may occur if dotnet on system is not setup properly; can be worked around with `DOTNET_ROOT=~/.dotnet` (valid path to wherever dotnet is) at start of GodotPublish command.
 
