@@ -7,7 +7,9 @@ The dev console allows you to quickly test most types of content by immediately 
 
 If the game crashes, freezes, hangs, or otherwise behaves strangely while testing your mod, you should check the game's logs for any errors.
 
-If the game is still open, you can use the dev console:
+If you're doing modded development, while in game go to Mod Configurations -> BaseLib and check "Open log window on startup" to have logs show up while running the game. It's very useful to be able to immediately look at the logs when things go wrong.
+
+Logs are also saved to a file. If the game is still open, you can use the dev console to find them:
 * `showlog` opens a logging window, where you can see the game's log output directly.
 * `open logs` opens your file explorer at the logs directory. `godot.log` here contains the most recent logs.
 
