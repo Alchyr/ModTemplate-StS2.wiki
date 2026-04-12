@@ -59,9 +59,7 @@ If you want to apply a shader to a group of nodes, or a node that already has a 
 > When using any approach that involves changing the scene tree, be careful that you don't break any references to nodes that aren't referred to by a unique name (the % symbol in the godot editor).
 
 ### CanvasGroup
-You can wrap an existing node in a `CanvasGroup` and then apply your shader to the `CanvasGroup`. This is usually the best option, but it won't work if any children of the target node are `CanvasGroup`s. 
-> [!IMPORTANT]
-> When using the `CanvasGroup` approach, you need to read from the already rendered contents of the screen in your shader. Usually this just means adding `uniform sampler2D screen_texture : hint_screen_texture, repeat_disable, filter_nearest;` at the top of your shader and replacing usages of `texture(TEXTURE, UV)` with `textureLod(screen_texture, SCREEN_UV, 0.0)`. For more details, see [here](https://docs.godotengine.org/en/4.5/tutorials/shaders/screen-reading_shaders.html).
+You can wrap an existing node (or nodes) in a `CanvasGroup` and then apply your shader to the `CanvasGroup`. When doing so, you need to read from the screen in your shader, see https://docs.godotengine.org/en/4.5/classes/class_canvasgroup.html and https://docs.godotengine.org/en/4.5/tutorials/shaders/screen-reading_shaders.html for more details. Because of this, vertex shaders won't work correctly. This approach also won't work if any children of the target node are `CanvasGroup`s. 
 
 Here is an example that recolors the map legend:
 ```cs
@@ -87,9 +85,9 @@ legend.GlobalPosition = position;
 
 
 ### SubViewport
-You can wrap an existing node in a SubViewport and SubViewportContainer. This method is more flexible, but also is a bit more annoying to position the viewport correctly (as it must be positioned by its top-left corner).
+You can wrap an existing node in a SubViewport and SubViewportContainer. If the node was centered, you'll need to adjust the position of the viewport (as it must be positioned by its top-left corner). A SubViewport will also result in noticeable degradation to the quality of fonts.
 
-Here is an example that recolors cards.
+Here is an example that recolors cards. (This makes use of the fact that the default SubViewport size is 512x512)
 ```cs
 Control cardContainer = card.GetNode<Control>("%CardContainer");
 
@@ -116,7 +114,7 @@ viewport.AddChild(cardContainer);
 ```
 
 ### Screen-Wide Shaders (Post-Processing)
-If you want to apply a shader to the entire screen, you can use a `CanvasLayer` with a `ColorRect` child set to the Full Rect anchor preset.
+If you want to apply a shader to the entire screen, you can use a `CanvasLayer` with a `ColorRect` child set to the `Full Rect` anchor preset.
 
 Here is an example that applies a hex pixelization shader to the entire screen
 ```cs
