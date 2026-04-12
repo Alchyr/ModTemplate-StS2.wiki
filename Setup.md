@@ -7,7 +7,7 @@ These steps will get you started with a project built on top of [BaseLib](https:
 - Install [.NET SDK](https://dotnet.microsoft.com/en-us/download)
 - Download [latest release of BaseLib](https://github.com/Alchyr/BaseLib-StS2/releases/) and put it in your Slay the Spire 2 mods folder. You can download the `.zip` or download the `.dll`, `.pck`, and `.json` individually.
 
-3. In your IDE, open the terminal (`Alt+F12` in Rider) and run the command `dotnet new install Alchyr.Sts2.Templates` to install the template from NuGet (.NET's built-in package manager). If the option to open the terminal isn't there, create a new solution to get it to show up. You can also run this from any command line (as long as you've set up `dotnet` to be available).
+3. In your IDE, open the terminal (in Rider: first create a new solution as a placeholder, then press `Alt+F12`) and run the command `dotnet new install Alchyr.Sts2.Templates` to install the template from NuGet (.NET's built-in package manager). If the option to open the terminal isn't there, create a new solution to get it to show up. You can also run this from any command line (as long as you've set up `dotnet` to be available).
 * Alternatively, you can download this project from Github and add it as it as a template in Rider by starting from step 7 [here](https://www.jetbrains.com/help/rider/Install_custom_project_templates.html#create-custom-project-template). 
 
 4. Go to File -> New Solution to create one with the included templates. 
