@@ -3,20 +3,20 @@ With mods enabled, you can open/close the dev console by pressing any of `~`, ``
 
 The dev console allows you to quickly test most types of content by immediately spawning it and has a variety of other useful commands too.
 
-# Reading the Game Logs
+# Reading the game logs
 
 If the game crashes, freezes, hangs, or otherwise behaves strangely while testing your mod, you should check the game's logs for any errors.
 
-If you're doing modded development, while in game go to Mod Configurations -> BaseLib and check "Open log window on startup" to have logs show up while running the game. It's very useful to be able to immediately look at the logs when things go wrong.
+If you're  developing a mod, it's useful to be able to look at the logs immediately when things go wrong. While on the main menu, go to Mod Configurations -> BaseLib and check "Open log window on startup". This makes the log window open automatically whenever you run the game.
 
-Logs are also saved to a file. If the game is still open, you can use the dev console to find them:
-* `showlog` opens a logging window, where you can see the game's log output directly.
-* `open logs` opens your file explorer at the logs directory. `godot.log` here contains the most recent logs.
+Alternatively, you can run the `showlog` command in the dev console. This immediately opens the log window, and it will stay open until you quit the game, but you will need to run the command again to reopen the log window after restarting.
 
-Otherwise, you can navigate to the directory yourself. It will normally be at one of the following locations:
+Logs are also saved to a file. If the game is still open, you can run `open logs` in the dev console to open your file explorer at the logs directory. Otherwise, you can navigate there yourself. It will normally be at one of the following locations:
 * Windows: `%appdata%/SlayTheSpire2/logs`
 * MacOS: `~/Library/Application Support/SlayTheSpire2/logs`
 * Linux: `~/.local/share/SlayTheSpire2/logs`
+
+`godot.log` in this directory contains the most recent logs.
 
 Once you can see the logs, you should check for any lines that mention errors. They will usually reference something in your mod, although not always.
 
