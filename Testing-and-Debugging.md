@@ -1,5 +1,5 @@
 # Using the dev console
-With mods enabled, you can open/close the dev console by pressing any of `~`, `` ` ``, `*`, or `'`. In the dev console, type `help` to see the list of commands, or `help commandname` to see help for a specific command (e.g. `help card`).
+With mods enabled, you can open/close the dev console by pressing any of `~`, `` ` ``, `*`, `'`, or `Shift+8`. In the dev console, type `help` to see the list of commands, or `help commandname` to see help for a specific command (e.g. `help card`).
 
 The dev console allows you to quickly test most types of content by immediately spawning it and has a variety of other useful commands too.
 
