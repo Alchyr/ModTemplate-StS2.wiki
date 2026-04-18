@@ -2,6 +2,13 @@
 
 This guide is for adding new Ancients to the game. (WIP!)
 
+Adding an Ancient requires:
+- a CustomAncientModel class for your ancient, provining asset file paths and the relic pool
+- corresponding localization
+- a scene for the background of the ancient event
+- an icon for run history and dialogues
+- a map icon with an outline
+
 # Creating the file
 
 First up, create the class file of your new ancient. It can be within any folder of the project, you can organize your files how you like it.
@@ -11,7 +18,12 @@ First up, create the class file of your new ancient. It can be within any folder
 
 Then, make your new class extend BaseLib's CustomAncientModel. Doing this will show errors for missing information that we will add shortly. It should look like this:
 
-<img width="493" height="124" alt="image" src="https://github.com/user-attachments/assets/698c1b65-83e6-4854-9c5e-e91585b54644" />
+```C#
+public class TestAncient : CustomAncientModel
+{
+
+}
+```
 
 
 
@@ -20,7 +32,16 @@ This will determine what relics your ancient offers.
 
 Override `MakeOptionPools` in your ancient class and provide an option pool like so:
 
-<img width="684" height="235" alt="image" src="https://github.com/user-attachments/assets/1e0df019-fbb3-4067-8ef5-68e60259cd00" />
+```C#
+protected override OptionPools MakeOptionPools => new OptionPools(
+    [
+        AncientOption<Nunchaku>(),
+        AncientOption<Lantern>(),
+        AncientOption<ArtOfWar>()
+        //more relic options
+    ]
+);
+```
 
 Three options from that pool will be selected randomly to be offered by your ancient.
 
@@ -36,17 +57,30 @@ We can now add localization for our ancient. Go back to your ancient class file,
 
 <img width="756" height="60" alt="image" src="https://github.com/user-attachments/assets/beebd179-8cb5-43c5-ba15-c58144d1fa8f" />
 
-Copy (then delete from the class file) the generated text into `ancients.json`, between the brackets, and save the file. This should clear the error shown in the class file. If it doesn't, check the names and location of the folders.
+Cut the generated text and paste it into `ancients.json`, between the brackets, and save the file. This should clear the error shown in the class file. If it doesn't, check the names and location of the folders.
 
 The generated localization will add the minimal amount of text to your ancient: name, epithet, first dialogue (one line), and generic repeatable dialogue (one line). To add more, check on the [BaseLib wiki](https://alchyr.github.io/BaseLib-Wiki/docs/extras/ancient-dialogue.html).
 
 # Assets
 
-(section is wip)
-
 ## Images
 
-Your ancient needs a run history icon (also used in dialogues), a map icon, and a map icon outline. There are methods in CustomAncientModel you can override in your ancient class to change the path on which the images will be expected.
+### Map icon
+
+The map icon is a 278x278 image. It has to be accompanied by a separate outline image of the same size (similarly to relics). The default name and location is `res://images/packed/map/ancients/ancient_node_[modID]-[ancientclassname].png` and `ancient_node_[modID]-[ancientclassname]_outline.png` (all lowercase).
+
+You can also provide another path using the `CustomMapIconPath` and `CustomMapIconOutlinePath` properties in your ancient's class.
+
+### Run history icon
+
+This icon will be used in the run history as well as in dialogues.
+
+It's a 88x88 image, and also has to have a separate outline image.
+
+The default name and location is `res://images/ui/run_history/[modID]-[ancientclassname].png` and `[modID]-[ancientclassname]_outline.png` (all lowercase).
+
+You can also provide another path using the `CustomRunHistoryIconPath` and `CustomRunHistoryIconOutlinePath` properties in your ancient's class.
+
 
 ## Scene
 
