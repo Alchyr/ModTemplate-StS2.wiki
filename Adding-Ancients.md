@@ -3,7 +3,7 @@
 This guide is for adding new Ancients to the game. (WIP!)
 
 Adding an Ancient requires:
-- a CustomAncientModel class for your ancient, provining asset file paths and the relic pool
+- a CustomAncientModel class for your ancient, providing asset file paths and the relic pool
 - corresponding localization
 - a scene for the background of the ancient event
 - an icon for run history and dialogues
