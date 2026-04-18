@@ -102,16 +102,21 @@ Change the root node into a control node, and rename it to just your ancient's n
 
 <img width="240" height="300" alt="image" src="https://github.com/user-attachments/assets/28c3e3fa-95e3-4d6d-9cc6-7513c19e8d3c"/>
 &nbsp; &nbsp; &nbsp;
-<img width="760" height="300" alt="image" src="https://github.com/user-attachments/assets/2f29193c-3fd3-4b6e-a1b0-cfb9f3c7c754" />
+<img width="380" height="300" alt="image" src="https://github.com/user-attachments/assets/b86778e5-a376-445a-a18b-c9a42ecd0831" />
 
 <p> </p>
 
-Add a TextRect type child node to the root node.
+Add child node to the root node, with the TextureRect type.
 
+<img width="377" height="210" alt="image" src="https://github.com/user-attachments/assets/51bc083a-1e49-4da2-821d-aeef5cb735aa" />
 
-Add your chosen image to your mod's files (TODO add basegame's image size).
+<p> </p>
 
-Select the image as the child node's texture.
+Add your chosen image to your mod's files (the base game images for this are 2560x1200 images), and select the image as the child node's texture.
+
+<img width="300" height="124" alt="image" src="https://github.com/user-attachments/assets/409a3824-3820-4704-b3f7-23c94f07ac92" />
+ 
+<p> </p>
 
 To align the texture properly, go to `Project > Project Settings > Display > Window` and change viewport width and height to 1920 and 1080 respectively. This will change the blue rectangle representing the game's window in your scene to be the size the game expects. You can then center the image by dragging it.
 
