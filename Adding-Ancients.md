@@ -49,6 +49,16 @@ Three options from that pool will be selected randomly to be offered by your anc
 
 You can also optionally make multiple pools by providing up to 3 arrays to the OptionPools constructor. If 2 pools are provided, 2 options will be selected from the first pool and one from the second. If 3 pools are provided, each option will be selected from a different pool. Base game ancients typically either have one big pool (Nonupeipe, Tanx) or three separate pools (Tezcatara, Orobas, Pael, Vakuu). Darv has two pools, one with all his relics and one with only Dusty Tome (with logic to only offer it half the time).
 
+# Setting when the Ancient spawns
+
+To change which act your ancient can spawn, override the `IsValidForAct` method (this example makes it spawn only in act 2):
+```C#
+public override bool IsValidForAct(ActModel act)
+{
+    return act.ActNumber() == 2;
+}
+```
+
 # Localization
 
 First, create the `ancients.json` file. It **must** be in the right folder : `[YourModName]/localization/eng`(changing `eng` to whatever language you're writing localization in). Create those folders if needed.
@@ -122,16 +132,3 @@ Add your chosen image to your mod's files (the base game images for this are 256
 To align the texture properly, go to `Project > Project Settings > Display > Window` and change viewport width and height to 1920 and 1080 respectively. This will change the blue rectangle representing the game's window in your scene to be the size the game expects. You can then center the image by dragging it.
 
 Save the scene, and you're done! With everything in this guide done, your ancient should be able to spawn and work properly.
-
-
-# Common useful things
-
-To change which act your ancient can spawn (this example makes it spawn only in act 2):
-```C#
-public override bool IsValidForAct(ActModel act)
-{
-    return act.ActNumber() == 2;
-}
-```
-
-
