@@ -46,7 +46,7 @@ protected override OptionPools MakeOptionPools => new OptionPools(
 
 Three options from that pool will be selected randomly to be offered by your ancient.
 
-You can also optionally make multiple pools by providing up to 3 arrays to the OptionPools constructor. If 2 pools are provided, 2 options will be selected from the first pool and one from the second. If 3 pools are provided, each option will be selected from a different pool.
+You can also optionally make multiple pools by providing up to 3 arrays to the OptionPools constructor. If 2 pools are provided, 2 options will be selected from the first pool and one from the second. If 3 pools are provided, each option will be selected from a different pool. Base game ancients typically either have one big pool (Nonupeipe, Tanx) or three separate pools (Tezcatara, Orobas, Pael, Vakuu). Darv has two pools, one with all his relics and one with only Dusty Tome (so Dusty Tome is always offered).
 
 # Localization
 
@@ -67,7 +67,7 @@ Cut the generated text and paste it into `ancients.json`, between the brackets, 
 The generated localization will add the minimal amount of text to your ancient: name, epithet, first dialogue (one line), and generic repeatable dialogue (one line). To add more, check on the [BaseLib wiki](https://alchyr.github.io/BaseLib-Wiki/docs/extras/ancient-dialogue.html).
 
 # Assets
-
+For all these assets, it may be helpful to use [GDRE Tools to extract base game assets](https://github.com/Alchyr/ModTemplate-StS2/wiki/Extracting-Assets-and-Text) so you can see how the base game ancients work.
 ## Map icon
 
 The map icon is a 278x278 image. It has to be accompanied by a separate outline image of the same size (similarly to relics). The default name and location is `images/packed/map/ancients/ancient_node_[modID]-[ancientclassname].png` and `ancient_node_[modID]-[ancientclassname]_outline.png` (all lowercase).
@@ -87,9 +87,9 @@ You can also provide another path using the `CustomRunHistoryIconPath` and `Cust
 
 ## Scene
 
-You will need to make a Godot scene to be used a background for your ancient. Typically it will only contain a background image (and this guide will only cover that), but godot scenes also allow adding effects, particles and animations.
+You will need to make a Godot scene to be used a background for your ancient. Typically it will only contain a background image (and this guide will only cover that), but Godot scenes also allow adding effects, particles and animations.
 
-Open Godot or Megadot, and open the `project.godot` file from your mod's folder. You should now be able to open your mod as a godot project.
+Open Godot or Megadot, and open the `project.godot` file from your mod's folder. You should now be able to open your mod as a Godot project.
 
 Create a new 2d scene that will serve as the background of your ancient's event. The default path and name is `scenes/events/background_scenes/[modID]-[ancientclassname].tscn` (all lowercase). You can also override the `CustomScenePath` property in your ancient's class to provide another path.
 
