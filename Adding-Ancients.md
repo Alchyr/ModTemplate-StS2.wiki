@@ -9,6 +9,9 @@ Adding an Ancient requires:
 - an icon for run history and dialogues
 - a map icon with an outline
 
+The ancient needs at least three relics with the `RelicRarity.Ancient` rarity, added to the `EventRelicPool` pool. [Here](https://alchyr.github.io/BaseLib-Wiki/docs/models/custom-relic.html) is the Baselib wiki page for CustomRelic.
+
+
 # Creating the file
 
 First up, create the class file of your new ancient. It can be within any folder of the project, you can organize your files how you like it.
@@ -122,5 +125,15 @@ To align the texture properly, go to `Project > Project Settings > Display > Win
 
 Save the scene, and you're done! With everything in this guide done, your ancient should be able to spawn and work properly.
 
+
+# Common useful things
+
+To change which act your ancient can spawn (this example makes it spawn only in act 2):
+```C#
+public override bool IsValidForAct(ActModel act)
+{
+    return act.ActNumber() == 2;
+}
+```
 
 
