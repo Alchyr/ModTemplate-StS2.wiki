@@ -15,6 +15,7 @@ First up, create the class file of your new ancient. It can be within any folder
 
 <img width="569" height="211" alt="image" src="https://github.com/user-attachments/assets/b96a9370-0a3f-4d69-aac6-026c98f27c71" />
 
+<p> </p>
 
 Then, make your new class extend BaseLib's CustomAncientModel. Doing this will show errors for missing information that we will add shortly. It should look like this:
 
@@ -53,9 +54,13 @@ First, create the `ancients.json` file. It **must** be in the right folder : `[Y
 
 <img width="521" height="306" alt="image" src="https://github.com/user-attachments/assets/18f0ccba-77dd-4929-a964-5c8f7f04e2ec" />
 
+<p> </p>
+
 We can now add localization for our ancient. Go back to your ancient class file, and `right click > Show context actions > Generate localization > any of the three options`
 
 <img width="756" height="60" alt="image" src="https://github.com/user-attachments/assets/beebd179-8cb5-43c5-ba15-c58144d1fa8f" />
+
+<p> </p>
 
 Cut the generated text and paste it into `ancients.json`, between the brackets, and save the file. This should clear the error shown in the class file. If it doesn't, check the names and location of the folders.
 
@@ -65,7 +70,7 @@ The generated localization will add the minimal amount of text to your ancient: 
 
 ## Map icon
 
-The map icon is a 278x278 image. It has to be accompanied by a separate outline image of the same size (similarly to relics). The default name and location is `res://images/packed/map/ancients/ancient_node_[modID]-[ancientclassname].png` and `ancient_node_[modID]-[ancientclassname]_outline.png` (all lowercase).
+The map icon is a 278x278 image. It has to be accompanied by a separate outline image of the same size (similarly to relics). The default name and location is `images/packed/map/ancients/ancient_node_[modID]-[ancientclassname].png` and `ancient_node_[modID]-[ancientclassname]_outline.png` (all lowercase).
 
 You can also provide another path using the `CustomMapIconPath` and `CustomMapIconOutlinePath` properties in your ancient's class.
 
@@ -75,12 +80,42 @@ This icon will be used in the run history as well as in dialogues.
 
 It's a 88x88 image, and also has to have a separate outline image.
 
-The default name and location is `res://images/ui/run_history/[modID]-[ancientclassname].png` and `[modID]-[ancientclassname]_outline.png` (all lowercase).
+The default name and location is `images/ui/run_history/[modID]-[ancientclassname].png` and `[modID]-[ancientclassname]_outline.png` (all lowercase).
 
 You can also provide another path using the `CustomRunHistoryIconPath` and `CustomRunHistoryIconOutlinePath` properties in your ancient's class.
 
 
 ## Scene
 
-You will need to make a Godot scene to be used a background for your ancient.
+You will need to make a Godot scene to be used a background for your ancient. Typically it will only contain a background image (and this guide will only cover that), but godot scenes also allow adding effects, particles and animations.
+
+Open Godot or Megadot, and open the `project.godot` file from your mod's folder. You should now be able to open your mod as a godot project.
+
+Create a new 2d scene that will serve as the background of your ancient's event. The default path and name is `scenes/events/background_scenes/[modID]-[ancientclassname].tscn` (all lowercase). You can also override the `CustomScenePath` property in your ancient's class to provide another path.
+
+<img width="420" height="300" alt="image" src="https://github.com/user-attachments/assets/ab84379d-c3aa-4470-a05c-957ac3804953" />
+<img width="290" height="300" alt="image" src="https://github.com/user-attachments/assets/c4b08891-aa82-4f18-8b8b-092e09b7e9c4" />
+
+<p> </p>
+
+Change the root node into a control node, and rename it to just your ancient's name.
+
+<img width="240" height="300" alt="image" src="https://github.com/user-attachments/assets/28c3e3fa-95e3-4d6d-9cc6-7513c19e8d3c"/>
+&nbsp; &nbsp; &nbsp;
+<img width="760" height="300" alt="image" src="https://github.com/user-attachments/assets/2f29193c-3fd3-4b6e-a1b0-cfb9f3c7c754" />
+
+<p> </p>
+
+Add a TextRect type child node to the root node.
+
+
+Add your chosen image to your mod's files (TODO add basegame's image size).
+
+Select the image as the child node's texture.
+
+To align the texture properly, go to `Project > Project Settings > Display > Window` and change viewport width and height to 1920 and 1080 respectively. This will change the blue rectangle representing the game's window in your scene to be the size the game expects. You can then center the image by dragging it.
+
+Save the scene, and you're done! With everything in this guide done, your ancient should be able to spawn and work properly.
+
+
 
