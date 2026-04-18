@@ -106,7 +106,7 @@ Change the root node into a control node, and rename it to just your ancient's n
 
 <p> </p>
 
-Add child node to the root node, with the TextureRect type.
+Add a child node to the root node, with the TextureRect type.
 
 <img width="377" height="210" alt="image" src="https://github.com/user-attachments/assets/51bc083a-1e49-4da2-821d-aeef5cb735aa" />
 
