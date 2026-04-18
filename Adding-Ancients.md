@@ -63,15 +63,13 @@ The generated localization will add the minimal amount of text to your ancient: 
 
 # Assets
 
-## Images
-
-### Map icon
+## Map icon
 
 The map icon is a 278x278 image. It has to be accompanied by a separate outline image of the same size (similarly to relics). The default name and location is `res://images/packed/map/ancients/ancient_node_[modID]-[ancientclassname].png` and `ancient_node_[modID]-[ancientclassname]_outline.png` (all lowercase).
 
 You can also provide another path using the `CustomMapIconPath` and `CustomMapIconOutlinePath` properties in your ancient's class.
 
-### Run history icon
+## Run history icon
 
 This icon will be used in the run history as well as in dialogues.
 
