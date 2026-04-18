@@ -46,7 +46,7 @@ protected override OptionPools MakeOptionPools => new OptionPools(
 
 Three options from that pool will be selected randomly to be offered by your ancient.
 
-You can also optionally make multiple pools by providing up to 3 arrays to the OptionPools constructor. If 2 pools are provided, 2 options will be selected from the first pool and one from the second. If 3 pools are provided, each option will be selected from a different pool. Base game ancients typically either have one big pool (Nonupeipe, Tanx) or three separate pools (Tezcatara, Orobas, Pael, Vakuu). Darv has two pools, one with all his relics and one with only Dusty Tome (so Dusty Tome is always offered).
+You can also optionally make multiple pools by providing up to 3 arrays to the OptionPools constructor. If 2 pools are provided, 2 options will be selected from the first pool and one from the second. If 3 pools are provided, each option will be selected from a different pool. Base game ancients typically either have one big pool (Nonupeipe, Tanx) or three separate pools (Tezcatara, Orobas, Pael, Vakuu). Darv has two pools, one with all his relics and one with only Dusty Tome (with logic to only offer it half the time).
 
 # Localization
 
