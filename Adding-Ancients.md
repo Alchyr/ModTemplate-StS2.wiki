@@ -1,13 +1,13 @@
 This guide is for adding new Ancients to the game.
 
 Adding an Ancient requires:
-- a CustomAncientModel class for your ancient, providing asset file paths and the relic pool
+- a `CustomAncientModel` class for your ancient, providing asset file paths and the relic pool
 - corresponding localization
 - a scene for the background of the ancient event
 - an icon for run history and dialogues
 - a map icon with an outline
 
-The ancient needs at least three relics with the `RelicRarity.Ancient` rarity, added to the `EventRelicPool` pool. [Here](https://alchyr.github.io/BaseLib-Wiki/docs/models/custom-relic.html) is the Baselib wiki page for CustomRelic.
+The ancient needs at least three relics with the `RelicRarity.Ancient` rarity, added to the `EventRelicPool` pool. [Here](https://alchyr.github.io/BaseLib-Wiki/docs/models/custom-relic.html) is the Baselib wiki page for `CustomRelic`.
 
 
 # Creating the file
@@ -98,7 +98,7 @@ You can also provide another path using the `CustomRunHistoryIconPath` and `Cust
 
 ## Scene
 
-You will need to make a Godot scene to be used a background for your ancient. Typically it will only contain a background image (and this guide will only cover that), but Godot scenes also allow adding effects, particles and animations.
+You will need to make a Godot scene to be used as a background for your ancient. Typically it will only contain a background image (and this guide will only cover that), but Godot scenes also allow adding effects, particles and animations.
 
 Open Godot or Megadot, and open the `project.godot` file from your mod's folder. You should now be able to open your mod as a Godot project.
 
@@ -117,13 +117,13 @@ Change the root node into a control node, and rename it to just your ancient's n
 
 <p> </p>
 
-Add a child node to the root node, with the TextureRect type.
+Add a child node to the root node, with the `TextureRect` type.
 
 <img width="377" height="210" alt="image" src="https://github.com/user-attachments/assets/51bc083a-1e49-4da2-821d-aeef5cb735aa" />
 
 <p> </p>
 
-Add your chosen image to your mod's files (the base game images for this are 2560x1200 images), and select the image as the child node's texture.
+Add your chosen image to your mod's files (base game images are 2560x1200), and select the image as the child node's texture.
 
 <img width="300" height="124" alt="image" src="https://github.com/user-attachments/assets/409a3824-3820-4704-b3f7-23c94f07ac92" />
  
