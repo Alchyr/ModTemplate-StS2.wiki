@@ -112,7 +112,7 @@ new RepeatVar(3),
 ## Block Commands
 **Variable**:
 ```c# 
-new DamageVar(6, ValueProp.Move))
+new BlockVar(6, ValueProp.Move))
 ```
 
 **Command**:
