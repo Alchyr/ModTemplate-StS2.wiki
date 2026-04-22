@@ -20,7 +20,7 @@ The project name should not contain any spaces. The format must be `.sln`. Enabl
 
 <img width="231" height="104" alt="image" src="https://github.com/user-attachments/assets/55f4916e-7324-4152-b0fe-217d646b8404" />
 
-If Slay the Spire 2 is not found, you will get an error similar to this `Error  :  Slay the Spire 2 data not found at path '?/steamapps/common/Slay the Spire 2/data_sts2_windows_x86_64'. If so, you will need to set the path manually in the `Directory.Build.props` file.
+If Slay the Spire 2 is not found, you will get an error similar to this `Error  :  Slay the Spire 2 data not found at path '?/steamapps/common/Slay the Spire 2/data_sts2_windows_x86_64'`. If so, you will need to set the path manually in the `Directory.Build.props` file.
 
 If using the character template and you get an error related to localization, the project is set up correctly.
 
