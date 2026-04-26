@@ -1,4 +1,4 @@
-This page explains how to get started with modding Slay the Spire 2 by setting up a initial project. Slay the Spire 2 is written in C# using the [Godot game engine](https://godotengine.org/) and is highly moddable. The first steps under Setup below include what you need to install and where to start.
+This page explains how to get started with modding Slay the Spire 2 by setting up an initial project. Slay the Spire 2 is written in C# using the [Godot game engine](https://godotengine.org/) and is highly moddable. The first steps under Setup below include what you need to install and where to start.
 
 Be aware that Slay the Spire 2 is currently in Early Access. As the game is frequently updated things are likely to change in ways that break mods. Any mods created during this period will need to be updated after each breaking change in the main game, and modding as a whole may be somewhat unstable.
 
