@@ -25,6 +25,7 @@ This guide in a work in progress; given how new StS 2 modding is, we're actively
 * [Harmony documentation](https://harmony.pardeike.net/articles/intro.html)
 * [Godot getting started guide](https://docs.godotengine.org/en/stable/getting_started/step_by_step/index.html) (the GDScript stuff isn't as relevant but the overview of concepts is good)
 * [Reading a stack trace](https://stackoverflow.com/questions/3988788/what-is-a-stack-trace-and-how-can-i-use-it-to-debug-my-application-errors)
+* [Godot BBCode documentation](https://docs.godotengine.org/en/4.5/tutorials/ui/bbcode_in_richtextlabel.html) (used for localization)
 
 # Getting Help
 * The #sts2-modding channel on the [Slay the Spire Discord](https://discord.com/invite/SlayTheSpire) is the best place to ask for help
