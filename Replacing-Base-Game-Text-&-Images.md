@@ -24,7 +24,7 @@ Before following any guide on this page, make sure you have gone through the ste
   <img hspace="30" width="472" height="664" alt="Satty-2026-05-04_15:05:06" src="https://github.com/user-attachments/assets/d6e8c8c1-3da4-4ff1-bcd1-991d5546509d"/>
 </p>
 
-- Double click on the resource (`.tres` file) you created in the previous step, and paste the copied path into its `Load Path` field
+- Double click on the resource (`.tres` file) you created in a previous step, and paste the copied path into its `Load Path` field
 <p>
   <img hspace="30" width="472" height="664" alt="Satty-2026-05-04_15:18:17" src="https://github.com/user-attachments/assets/4945f502-6473-4f12-bd0a-c149f375af78" />
 </p>
