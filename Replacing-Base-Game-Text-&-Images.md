@@ -10,7 +10,6 @@ Before following any guide on this page, make sure you have gone through the ste
 
 - Place your custom image somewhere in your project folder (somewhere in `ModName/images` probably makes the most sense)
 
-
 - Recreate the same folder structure as the base game card you want to replace the art of
   - Example: `images/atlases/card_atlas.sprites/ironclad/strike_ironclad.tres`
   - Look at [Extracting Assets and Text](https://github.com/Alchyr/ModTemplate-StS2/wiki/Extracting-Assets-and-Text) to see the base game folder structure for yourself
@@ -19,7 +18,7 @@ Before following any guide on this page, make sure you have gone through the ste
   <img hspace="30" width="641" height="280" alt="Satty-2026-05-04_15:08:14" src="https://github.com/user-attachments/assets/13da13c7-c28e-49bd-8f13-2b3dd2889284"/>
 </p>
 
-- Find your custom image in the File Editor pane of the godot editor and double click it to open it up in the inspector panel on the right. Find and copy the `Load Path` field.
+- Find your custom image in the File Editor pane of the godot editor and double click it to open it up in the inspector panel on the right. Find and copy the `Load Path` field
 <p>
   <img hspace="30" width="472" height="664" alt="Satty-2026-05-04_15:05:06" src="https://github.com/user-attachments/assets/d6e8c8c1-3da4-4ff1-bcd1-991d5546509d"/>
 </p>
@@ -29,7 +28,7 @@ Before following any guide on this page, make sure you have gone through the ste
   <img hspace="30" width="472" height="664" alt="Satty-2026-05-04_15:18:17" src="https://github.com/user-attachments/assets/4945f502-6473-4f12-bd0a-c149f375af78" />
 </p>
 
-- Finally, publish your project, and your changes should appear in-game.
+- Finally, publish your project, and your changes should appear in-game
 
 ### Troubleshooting
 
