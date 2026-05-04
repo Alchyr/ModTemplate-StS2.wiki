@@ -47,7 +47,7 @@ The newest template version tries to minimize build/publish time by checking if 
 
 Since mods are loaded after the base game, using the same localization keys as the base game will cause your mod to replace base game localization.
 
-for example, creating a file at `ModName/localization/eng/cards.json` with the following contents will change the title and description of ironclad's starter strike:
+For example, creating a file at `ModName/localization/eng/cards.json` with the following contents will change the title and description of ironclad's starter strike:
 
 ```json
 {
@@ -55,4 +55,4 @@ for example, creating a file at `ModName/localization/eng/cards.json` with the f
     "STRIKE_IRONCLAD.description": "Electric Boogaloo"
 }
 ```
-The same pattern can be used to change any text in the base-game, look at [Extracting Assets and Text](https://github.com/Alchyr/ModTemplate-StS2/wiki/Extracting-Assets-and-Text) for a reference of the existing localization.
+The same pattern can be used to change any text in the base-game, look at [Extracting Assets and Text](https://github.com/Alchyr/ModTemplate-StS2/wiki/Extracting-Assets-and-Text) to get a reference of the existing localization.
