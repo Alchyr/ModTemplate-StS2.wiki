@@ -107,8 +107,6 @@ new RepeatVar(3),
             .Execute(choiceContext);
 ```
 
-### 
-
 ## Block Commands
 **Variable**:
 ```c# 
@@ -147,16 +145,93 @@ new PowerVar<ExplosivesPower>("FollowupExplosivePower", 1),
 
 Similarly to their Variables, applying powers also needs a `type` parameter.
 ```c#
-        await PowerCmd.Apply<ExplosivesPower>(
-            Owner.Creature,
-            DynamicVars[nameof(ExplosivesPower)].BaseValue,
-            Owner.Creature,
-            this);
+await PowerCmd.Apply<ExplosivesPower>(
+    new ThrowingPlayerChoiceContext(),
+    Owner.Creature,
+    DynamicVars[nameof(ExplosivesPower)].BaseValue,
+    Owner.Creature,
+    this);
+```
+
+### Modifying Powers
+**Commands**:
+```c#
+await PowerCmd.Decrement(this);
+await PowerCmd.Remove(this);
+await PowerCmd.ModifyAmount(ctx, this, -1, null, null);
+SetAmount(Amount - 6);
 ```
 
 ## Card Commands
 
+### Upgrade
+**Command**:
+```c#
+CardCmd.Upgrade(card);
+```
+
+### Transform
+**Command**:
+TODO
+
+### AutoPlay
+**Command**:
+```c#
+await CardCmd.AutoPlay(choiceContext, card, target);
+```
+
+### Exhaust
+**Command**:
+```c#
+await CardCmd.Exhaust(choiceContext, card);
+```
+
+### Discard
+**Command**:
+```c#
+await CardCmd.Discard(choiceContext, card);
+```
+
+### Apply Keyword
+**Command**:
+```c#
+CardCmd.ApplyKeyword(card, CardKeyword.Ethereal);
+```
+
+### Enchant
+**Command**:
+```c#
+CardCmd.Enchant<Sharp>(card, amount);
+```
+
 ## Card Select Commands
+
+### From Grid
+**Command**:
+```c#
+var prefs = new CardSelectorPrefs(SelectionScreenPrompt, 1);
+var card = (await CardSelectCmd.FromSimpleGrid(
+    choiceContext,
+    PileType.Discard.GetPile(Owner).Cards,
+    Owner,
+    prefs)).FirstOrDefault();
+```
+
+### From Hand
+**Command**:
+```c#
+var prefs = new CardSelectorPrefs(SelectionScreenPrompt, 1);
+var selected = (await CardSelectCmd.FromHand(choiceContext, Owner, prefs, null, this))
+    .FirstOrDefault();
+```
+
+### From Hand (range, with filter)
+**Command**:
+```c#
+var prefs = new CardSelectorPrefs(SelectionScreenPrompt, 0, DynamicVars.Cards.IntValue);
+var selected = await CardSelectCmd.FromHand(choiceContext, Owner, prefs,
+    c => c.IsTransformable, this);
+```
 
 ## CardPile Commands
 
@@ -171,3 +246,36 @@ new CardsVar(1)
 await CardPileCmd.Draw(choiceContext, DynamicVars.Cards.BaseValue, Owner);
 ```
 
+### Add (existing card)
+**Command**:
+```c#
+await CardPileCmd.Add(card, PileType.Hand);
+await CardPileCmd.Add(card, PileType.Draw, CardPilePosition.Top);
+await CardPileCmd.Add(card, PileType.Draw, CardPilePosition.Random, this);
+```
+
+### Add Generated Card to Combat
+**Command**:
+```c#
+CardCmd.PreviewCardPileAdd(await CardPileCmd.AddGeneratedCardToCombat(
+    card, PileType.Draw, Owner, CardPilePosition.Random));
+```
+
+### Add Generated Cards (plural) to Combat
+**Command**:
+```c#
+CardCmd.PreviewCardPileAdd(await CardPileCmd.AddGeneratedCardsToCombat(
+    cards, PileType.Hand, Owner.Player));
+```
+
+### Add to Combat and Preview
+**Command**:
+```c#
+await CardPileCmd.AddToCombatAndPreview<Debris>(Owner.Creature, PileType.Hand, 4, Owner);
+```
+
+### Add Curses to Deck
+**Command**:
+```c#
+await CardPileCmd.AddCursesToDeck(Enumerable.Repeat(ModelDb.Card<Guilty>(), 1), Owner);
+```
