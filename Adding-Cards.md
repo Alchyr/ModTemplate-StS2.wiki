@@ -10,12 +10,12 @@ Right click the folder you created and choose `Add`. You should see the option f
 
 Enter a name and create the file.
 
-<img width="522" height="350" alt="image" src="https://github.com/user-attachments/assets/becd5869-01c2-4c2e-a8ba-00538130cdee" />
+<img width="887" height="438" alt="image" src="https://github.com/user-attachments/assets/60f3c068-84e3-44bc-a733-da1a48f04c37" />
 
-This should result in a class inheriting CustomCardModel with a few fields at the top highlighted. These are the "template" values.
+This should result in a class inheriting from the card model for your mod (e.g. `YourModNameCard`). There will be a few fields at the top highlighted. These are the "template" values. 
 The first one is cost. You can just type a number, which will replace `int`. After you're done setting a field, press TAB to move to the next one.
 
-<img width="830" height="255" alt="image" src="https://github.com/user-attachments/assets/21e60147-5925-48c2-aa07-6574cca4d12b" />
+<img width="1005" height="438" alt="image" src="https://github.com/user-attachments/assets/2ee8adec-b0ae-45a0-9591-6d95f390483e" />
 
 The next 3 entries will open a dropdown. Use the up/down arrow keys and then press TAB after selecting the desired option, or just double-click on them.
 
@@ -29,16 +29,7 @@ To add it to a card pool, add the `[Pool]` attribute above the class.
 
 If making an Ironclad card, it would look like this.
 
-<img width="427" height="52" alt="image" src="https://github.com/user-attachments/assets/fe0da62c-7953-4e75-b72b-127fcc3e8a85" />
-
-The character and content mod templates will have an abstract class and file template already set up, but if you need to make your own, you can edit file templates at Ctrl+Alt+S (Settings) -> Editor -> File Templates -> C#.
-
-<img width="954" height="735" alt="image" src="https://github.com/user-attachments/assets/13023046-13d1-46db-9758-19336864213a" />
-
-Select the template you are using and replace `BaseLib.Abstracts.CustomCardModel` near the top with the full name of your abstract card class. Then, DO NOT click `Save` directly; click the dropdown arrow on the button and choose the `team-shared` option.
-
-<img width="261" height="161" alt="image" src="https://github.com/user-attachments/assets/411103ac-3d8b-4267-81f9-c63b9d9628b3" />
-
+<img width="778" height="62" alt="image" src="https://github.com/user-attachments/assets/789b9567-13ce-406a-aef7-0a03d82d1031" />
 
 ## Localization
 
@@ -81,6 +72,13 @@ Your card should now have no errors.
 
 ## Functionality
 
-TODO - 
+A tutorial for a basic card will be added eventually, but regardless you are recommended to [decompile base game cards](https://github.com/Alchyr/ModTemplate-StS2/wiki/Decompiling) and [look at their text](https://github.com/Alchyr/ModTemplate-StS2/wiki/Extracting-Assets-and-Text) to see how they implement their effects.
 
-A tutorial for a basic card will be added eventually, but regardless you are recommended to decompile basegame cards to see how they implement their effects.
+## Editing the card template
+The character and content mod templates have an abstract class and file template already set up, but if you need to edmake your own, you can edit file templates at Ctrl+Alt+S (Settings) -> Editor -> File Templates -> C#.
+
+<img width="954" height="735" alt="image" src="https://github.com/user-attachments/assets/13023046-13d1-46db-9758-19336864213a" />
+
+Select the template you are using and change whatever you want (e.g., you could add a card pool attribute). Then, DO NOT click `Save` directly; click the dropdown arrow on the button and choose the `team-shared` option.
+
+<img width="261" height="161" alt="image" src="https://github.com/user-attachments/assets/411103ac-3d8b-4267-81f9-c63b9d9628b3" />
