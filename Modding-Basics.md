@@ -62,7 +62,9 @@ It has the following format:
   "version": "v0.0.1", //Version number of the mod, also displayed
   "has_pck": true, //Whether to load a pck for the mod 
   "has_dll": true, //Whether to load a DLL for the mod 
-  "dependencies": ["BaseLib"], //List of mods that this mod depends on
+  // Note: min_game_version and the use of min_version for dependencies are new as of game version 0.105 (the May 7th 2026 beta branch)
+  "min_game_version": "0.105.0", //The minimum version of the game required for the mod
+  "dependencies":  [{"id": "BaseLib", "min_version": "3.1.2"}], //List of mods that this mod depends on and the minimum version required for each
   "affects_gameplay": true //Whether the mod affects gameplay; purely cosmetic or informational mods that don't affect game logic should set this to false 
 }
 ```
