@@ -23,7 +23,7 @@ You now have a card that has no effect. If using the character template, it shou
 
 ## Card Pool
 
-To add it to a card pool, add the `[Pool]` attribute above the class.
+To add it to a card pool, add the `[Pool]` attribute above the class. If you are using the character template, you do not need to do this, as the base class is already marked with the pool attribute for the character.
 
 <img width="237" height="48" alt="image" src="https://github.com/user-attachments/assets/25b160e5-759a-488c-9b6f-df1969ce5abd" />
 
