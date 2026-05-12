@@ -72,4 +72,4 @@ Files\dotnet\sdk\10.0.203\Sdks\Microsoft.Net.Sdk\targets\Microsoft.Net.Sdk.Impor
 
 Go into `File` > `Settings` > search for `toolset` and change `MSBuild version` to one mentioning rider
 
-<img width="1304" height="742" alt="change-msbuild" src="https://github.com/user-attachments/assets/c25178d7-ac6a-4f0d-b988-f588f0355700" />
+<img width="978" height="557" alt="change-msbuild" src="https://github.com/user-attachments/assets/c25178d7-ac6a-4f0d-b988-f588f0355700" />
