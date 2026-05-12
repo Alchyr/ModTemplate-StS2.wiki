@@ -61,3 +61,15 @@ After building or publishing, you should be able to run the game and see your mo
 ## Next steps
 
 After you've gotten things set up, you should read over [Modding Basics](https://github.com/Alchyr/ModTemplate-StS2/wiki/Modding-Basics) and [Decompiling](https://github.com/Alchyr/ModTemplate-StS2/wiki/Decompiling), which cover some of the things you'll need to know to start writing a mod.
+
+## Troubleshooting
+
+If you get an error that looks like this after trying to build or publish:
+```
+[MSB4236] The SDK 'Microsoft.NET.SDK.WorkloadAutoImportPropsLocator' specified could not be found. C:\Program 
+Files\dotnet\sdk\10.0.203\Sdks\Microsoft.Net.Sdk\targets\Microsoft.Net.Sdk.ImportWorkloads.props at (14:38)
+```
+
+Go into `File` > `Settings` > search for `toolset` and change `MSBuild version` to one mentioning rider
+
+<img width="1304" height="742" alt="change-msbuild" src="https://github.com/user-attachments/assets/c25178d7-ac6a-4f0d-b988-f588f0355700" />
