@@ -27,6 +27,9 @@ This guide in a work in progress; given how new StS 2 modding is, we're actively
 * [Reading a stack trace](https://stackoverflow.com/questions/3988788/what-is-a-stack-trace-and-how-can-i-use-it-to-debug-my-application-errors)
 * [Godot BBCode documentation](https://docs.godotengine.org/en/4.5/tutorials/ui/bbcode_in_richtextlabel.html) (used for localization)
 
+# Rider Plugins
+* [Localization Plugin](https://github.com/lamali292/STS2-Rider-Localization-Plugin)
+
 # Getting Help
 * The #sts2-modding channel on the [Slay the Spire Discord](https://discord.com/invite/SlayTheSpire) is the best place to ask for help
 
