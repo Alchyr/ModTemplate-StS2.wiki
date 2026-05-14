@@ -48,7 +48,7 @@ You can find a WIP character mod using BaseLib [here](https://github.com/Alchyr/
 > [!WARNING]
 > You must publish for any non-code changes (localization, images, scenes) to show up.
 
-To set up publishing, right click the project and choose `Publish`. In Rider, choose `Local folder`. Publish options can be left as default. Publishing will compile your mod's `.dll`, generate a `.pck` with your mod's assets, and copy the mod's files (`.dll`, `.pck`, and `.json`) to Slay the Spire 2's mods folder. If Godot's path is not set correctly in `Directory.Build.props` attempting to publish will give you an error.
+To set up publishing, right click the project in the left sidebar and choose `Publish`. In Rider, choose `Local folder`. Publish options can be left as default. Publishing will compile your mod's `.dll`, generate a `.pck` with your mod's assets, and copy the mod's files (`.dll`, `.pck`, and `.json`) to Slay the Spire 2's mods folder. If Godot's path is not set correctly in `Directory.Build.props` attempting to publish will give you an error.
 
 Publishing is somewhat slow due to the process of generating the `.pck` through Godot. If you modify only code files, you can `Build` instead by clicking the hammer button on the top bar. This will only compile the `.dll` containing your code and copy it to the mods folder.
 
