@@ -20,7 +20,7 @@ These steps will get you started with a project built on top of [BaseLib](https:
    
 The project name should not contain any spaces. The format must be `.sln`. Enable `Put solution and project in same directory`. Expand "Advanced Settings" (in Rider) to adjust author and some other options. Also, it's usually a good idea to create a Git repository but it's up to you.
 
-5. Open the `Directory.Build.props` file. You don't *need* to change anything here, but if you want to set up publishing with Godot (explained in more detail further down the page) or if Slay the Spire 2's path is not found automatically, this is the file to adjust. Try pressing the `Build` button (Hammer on the top bar, or through Build menu on bottom left).
+5. Open the `Directory.Build.props` file. This is where you can set the path to Godot for publishing (explained in more detail further down the page) or if Slay the Spire 2's path is not found automatically, this is the file to adjust. Try pressing the `Build` button (Hammer on the top bar, or through Build menu on bottom left).
 
 <img width="231" height="104" alt="image" src="https://github.com/user-attachments/assets/55f4916e-7324-4152-b0fe-217d646b8404" />
 
