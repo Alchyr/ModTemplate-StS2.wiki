@@ -42,8 +42,6 @@ Localization can be generated similarly for cards, relics, ancients, and other c
 
 If you are not using any BaseLib classes, you can simply remove the package reference from the `csproj` file.
 
-You can find a WIP character mod using BaseLib [here](https://github.com/Alchyr/Oddmelt), which may be a useful reference.
-
 ## Publish/Build:
 > [!WARNING]
 > You must publish for any non-code changes (localization, images, scenes) to show up.
