@@ -12,7 +12,7 @@ If there's something you're looking to do that isn't covered on this wiki, check
 # Learning how to make things
 Once you've set up your project, the next challenge is making the content you want. Almost all content in the game exists as a `Model` (e.g. `CardModel`, `RelicModel`) and hooks into shared lifecycle actions like `OnPlay`. All actions are made up of a series of commands (e.g. `DamageCmd.Attack`, `PowerCmd.Apply<StrengthPower>`). It is these commands which give models their behaviour. Always try to use commands over directly manipulating data.
 
-Most models have a BaseLib extension (e.g. `CustomCardModel`) with extra support; you generally want to extend these and override the relevant properties.
+Most models have an inheriting class in BaseLib (e.g. `CustomCardModel`) with extra support; you generally want to inherit these and override the relevant properties.
 
 To implement a specific action (e.g. apply 3 Weak, heal when entering a room):
 1. Think about what base game content does something similar; something almost always exists. 
@@ -24,8 +24,8 @@ To implement a specific action (e.g. apply 3 Weak, heal when entering a room):
 If you're wondering how to implement a type of Model (e.g. card, relic, ancient):
 * Check for a guide on this wiki
 * Check if BaseLib has a `Custom*Model` class (e.g. CustomRelicModel) and look at its documentation
-  * Generally you want to make a class that extends the Custom*Model and override various properties
-  * If you're using the Character mod template or the Content mod template, you should extend the classes named after your mod instead (for example, if your mod is called `FoobarMod` and you're making a card, you should extend `FoobarModCard`)
+  * Generally you want to make a class that inherits the Custom*Model and override various properties
+  * If you're using the Character mod template or the Content mod template, you should inherit the classes named after your mod instead (for example, if your mod is called `FoobarMod` and you're making a card, you should inherit `FoobarModCard`)
 * Check how the base game does it (see [Decompiling](https://github.com/Alchyr/ModTemplate-StS2/wiki/Decompiling))
 
 The guides for adding content cover some areas, but StS 2 has far too much to explain how to do everything. Creating a successful mod requires ongoing learning and adaptation.
