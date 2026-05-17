@@ -48,6 +48,8 @@ If you are not using any BaseLib classes, you can simply remove the package refe
 
 To set up publishing, right click the project in the left sidebar and choose `Publish`. In Rider, choose `Local folder`. Publish options can be left as default. Publishing will compile your mod's `.dll`, generate a `.pck` with your mod's assets, and copy the mod's files (`.dll`, `.pck`, and `.json`) to Slay the Spire 2's mods folder. If Godot's path is not set correctly in `Directory.Build.props` attempting to publish will give you an error.
 
+<img width="536" height="329" alt="image" src="https://github.com/user-attachments/assets/1acda21b-8361-4d8b-809f-b95158951b72" />
+
 Publishing is somewhat slow due to the process of generating the `.pck` through Godot. If you modify only code files, you can `Build` instead by clicking the hammer button on the top bar. This will only compile the `.dll` containing your code and copy it to the mods folder.
 
 Issues with publishing may occur if dotnet on system is not setup properly; can be worked around with `DOTNET_ROOT=~/.dotnet` (valid path to wherever dotnet is) at start of GodotPublish command.
