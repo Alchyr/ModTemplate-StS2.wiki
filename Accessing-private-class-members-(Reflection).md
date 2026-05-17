@@ -16,7 +16,7 @@ That said, if there is no other way, this page outlines the 3 key ways of access
 ## Publicizer
 Publicizer is a library that allows you to access private fields via at compile time.
 
-If you have having red arrows after adding a new publicized field, clean your solution and then rebuild. (in Rider: click `Build` -> `Clean Solution`)
+If you have having red linting lines after adding a new publicized field, clean your solution and then rebuild. (in Rider: click `Build` in the top menu, then `Clean Solution`)
 
 ### Publicize target
 
