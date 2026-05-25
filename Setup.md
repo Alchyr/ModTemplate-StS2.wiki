@@ -13,7 +13,7 @@ These steps will get you started with a project built on top of [BaseLib](https:
 4. Go to File -> New Solution to create a solution using one of the 3 included templates:
 - **Slay the Spire 2 Character** - a template for creating a new character
 - **Slay the Spire 2 Content** - a template for adding new content (cards, relics, potions, etc.)
-- **Slay the Spire 2 Mod** - a mostly blank template
+- **Empty Slay the Spire 2 Mod** - a minimal template
 
 
 <img width="902" height="693" alt="image" src="https://github.com/user-attachments/assets/13fc965c-18bc-4ffd-9d7f-ed34dbc3b35d" />
