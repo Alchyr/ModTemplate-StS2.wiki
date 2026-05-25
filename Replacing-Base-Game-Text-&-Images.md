@@ -29,7 +29,7 @@ Before following any guide on this page, make sure you have gone through the ste
 </p>
 
 
-- Finally, publish your project, and your changes should appear in-game
+- Finally, [publish](https://github.com/Alchyr/ModTemplate-StS2/wiki/Setup#publishbuild) your project, and your changes should appear in-game
 
 ### Troubleshooting
 
