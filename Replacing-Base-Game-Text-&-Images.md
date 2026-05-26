@@ -1,4 +1,4 @@
-Before following any guide on this page, make sure you have create a template by following the steps in [Setup](https://github.com/Alchyr/ModTemplate-StS2/wiki/Setup) first. If you only want to replace assets, use the `Empty Slay the Spire 2 Mod` template.
+Before following any guide on this page, make sure you have created a template by following the steps in [Setup](https://github.com/Alchyr/ModTemplate-StS2/wiki/Setup) first. If you only want to replace assets, use the `Empty Slay the Spire 2 Mod` template.
 
 ## Replacing Card Images
 
