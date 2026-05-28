@@ -57,4 +57,6 @@ For example, creating a file at `ModName/localization/eng/cards.json` with the f
     "STRIKE_IRONCLAD.description": "Electric Boogaloo"
 }
 ```
+Make sure to [publish](https://github.com/Alchyr/ModTemplate-StS2/wiki/Setup#publishbuild) so that your changes show up in-game.
+
 The same pattern can be used to change any text in the base-game, look at [Extracting Assets and Text](https://github.com/Alchyr/ModTemplate-StS2/wiki/Extracting-Assets-and-Text) to get a reference of the existing localization.
