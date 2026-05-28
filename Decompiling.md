@@ -58,7 +58,7 @@ Decompiled code sometimes has oddities because it cannot recover the exact origi
 
 Here is how you'd typically write this code:
 ```
-  public override IEnumerable<DynamicVar> CanonicalVars => [new("DamageDecrease", 0.75)];
+  public override IEnumerable<DynamicVar> CanonicalVars => [new(_damageDecrease, 0.75)];
 ```
 
 What's different?
@@ -67,6 +67,7 @@ What's different?
 * The decompiled code has a cast to `(IEnumerable<DynamicVar>)`. This is unnecessary.
 * The decompiled code has a compiler-generated type `\u003C\u003Ez__ReadOnlySingleElementList<DynamicVar>`. This is how the decompiler interprets the simple list syntax using `[]`.
 * The decompiled code does `new DynamicVar(...)`. It's simpler to do `new(...)`, taking advantage of .NET knowing which type the code wants even without the name.
+* The decompiled code uses a string literal `"DamageDecrease"` in place of the constant field `_damageDecrease`, which is defined in the `WeakPower` class. References to constants get replaced by their value during compilation.
 * The decompiled code writes `0.75M` to explicitly indicate that the value is of type `decimal`. This is unnecessary.
 
 There are other oddities you'll see in decompiled code; these are just some common ones taken from Rider's decompiler. The details will differ depending on which decompiler you use.
