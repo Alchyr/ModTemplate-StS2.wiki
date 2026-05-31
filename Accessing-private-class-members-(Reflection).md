@@ -1,9 +1,6 @@
 # **(Page under construction)**
 ***
-> [!IMPORTANT]
-> # PRIVATE CLASS MEMBERS ARE USUALLY PRIVATE FOR A REASON. ONLY TRY TO ACCESS THEM IF THERE IS NO OTHER WAY.
-
-That said, if there is no other way, this page outlines the 3 key ways of accessing private class members (eg. private fields, methods) from your code.
+Private class members are usually private for a reason, but in a modding ecosystem, it is sometimes necessary to have the ability to access and edit them. This page outlines the 3 key ways of accessing private class members (eg., private fields, methods) from your code.
 
 ## AccessTools
 ### FieldRef
