@@ -46,19 +46,19 @@ Decompilers have powerful search and analysis tools to find and trace the route 
 
 # Oddities in decompiled code
 Decompiled code sometimes has oddities because it cannot recover the exact original code. For example, here is code you might see from `WeakPower` in a decompiler:
-```
-  public override IEnumerable<DynamicVar> CanonicalVars
+```cs
+public override IEnumerable<DynamicVar> CanonicalVars
+{
+  [OriginalAttributes(MethodAttributes.Family)] get
   {
-    [OriginalAttributes(MethodAttributes.Family)] get
-    {
-      return (IEnumerable<DynamicVar>) new \u003C\u003Ez__ReadOnlySingleElementList<DynamicVar>(new DynamicVar("DamageDecrease", 0.75M));
-    }
+    return (IEnumerable<DynamicVar>) new \u003C\u003Ez__ReadOnlySingleElementList<DynamicVar>(new DynamicVar("DamageDecrease", 0.75M));
   }
+}
 ```
 
 Here is how you'd typically write this code:
-```
-  public override IEnumerable<DynamicVar> CanonicalVars => [new DynamicVar(_damageDecrease, 0.75)];
+```cs
+public override IEnumerable<DynamicVar> CanonicalVars => [new DynamicVar(_damageDecrease, 0.75)];
 ```
 
 What's different?
