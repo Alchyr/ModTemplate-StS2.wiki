@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> Familiarity with C# and object-oriented programming are vital if you want to mod Slay the Spire 2. We recommend finding other resources to learn C# first if you're new to programming or to C# specifically.
+
 These steps will get you started with a project built on top of [BaseLib](https://github.com/Alchyr/BaseLib-StS2), a community-developed library that helps smooth the modding process.
 
 1. Install a C# IDE. [Rider](https://www.jetbrains.com/rider/) or [Visual Studio](https://visualstudio.microsoft.com/) are common options. **Rider is recommended**, as Godot requires a .sln file and Visual Studio is moving away from those, making it more difficult to generate a project that uses one. This tutorial will primarily explain things in the context of Rider.
