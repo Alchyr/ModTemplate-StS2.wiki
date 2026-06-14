@@ -33,17 +33,6 @@ Before following any guide on this page, make sure you have created a template b
 
 - Finally, [publish](https://github.com/Alchyr/ModTemplate-StS2/wiki/Setup#publishbuild) your project, and your changes should appear in-game
 
-### Troubleshooting
-
-The newest template version tries to minimize build/publish time by checking if there are any changes in the `ModName` folder and only creates the pck if there are. You don't want this because you need to place these files outside of that folder. To change this open your `.csproj` file (the file with the green icon that says `C#` in it), scroll to the bottom and in the line that says 
-```xml
-<Target Name="GodotPublish"...
-```
- remove the following:
-```xml
- and '$(IsInnerGodotExport)' != 'true'" Inputs="@(GodotResourceFiles)" Outputs="$(ModsPath)$(MSBuildProjectName)/$(MSBuildProjectName).pck
-```
-
 
 ## Replacing Card Text
 
