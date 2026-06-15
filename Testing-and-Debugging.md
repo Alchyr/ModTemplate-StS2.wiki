@@ -7,9 +7,7 @@ The dev console allows you to quickly test most types of content by immediately 
 
 If the game crashes, freezes, hangs, or otherwise behaves strangely while testing your mod, you should check the game's logs for any errors.
 
-If you're  developing a mod, it's useful to be able to look at the logs immediately when things go wrong. While on the main menu of the game, go to Mod Configurations -> BaseLib and check "Open log window on startup". This makes the log window open automatically whenever you run the game.
-
-Alternatively, you can run the `showlog` command in the dev console. This immediately opens the log window, and it will stay open until you quit the game, but you will need to run the command again to reopen the log window after restarting.
+Baselib adds a `showlog` command to the dev console that immediately opens a log window, and it will stay open until you quit the game.
 
 Logs are also saved to a file. If the game is still open, you can run `open logs` in the dev console to open your file explorer at the logs directory. Otherwise, you can navigate there yourself. It will normally be at one of the following locations:
 * Windows: `%appdata%/SlayTheSpire2/logs`
@@ -17,6 +15,8 @@ Logs are also saved to a file. If the game is still open, you can run `open logs
 * Linux: `~/.local/share/SlayTheSpire2/logs`
 
 `godot.log` in this directory contains the most recent logs.
+
+If you're  developing a mod, it's useful to be able to look at the logs immediately when things go wrong. While on the main menu of the game, go to `Mod Configuration` -> `BaseLib` and check "Open log window on startup". This makes the log window open automatically whenever you run the game.
 
 Once you can see the logs, you should check for any lines that mention errors. They will usually reference something in your mod, although not always.
 
