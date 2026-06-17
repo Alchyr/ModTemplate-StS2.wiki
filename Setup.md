@@ -1,13 +1,14 @@
 > [!IMPORTANT]  
-> Familiarity with C# and object-oriented programming are vital if you want to mod Slay the Spire 2. We recommend finding other resources to learn C# first if you're new to programming or to C# specifically.
+> Familiarity with C# and object-oriented programming are highly recommended if you want to mod Slay the Spire 2. We suggest finding other resources to learn C# first if you're new to programming or to C# specifically.
 
 These steps will get you started with a project built on top of [BaseLib](https://github.com/Alchyr/BaseLib-StS2), a community-developed library that helps smooth the modding process.
 
 1. Install a C# IDE. [Rider](https://www.jetbrains.com/rider/) or [Visual Studio](https://visualstudio.microsoft.com/) are common options. **Rider is recommended**, as Godot requires a .sln file and Visual Studio is moving away from those, making it more difficult to generate a project that uses one. This tutorial will primarily explain things in the context of Rider.
 
 2. Download Dependencies
-- Download latest [Megadot](https://megadot.megacrit.com/), or [Godot](https://godotengine.org/download/archive/) of the same version as the most recent Megadot release.
-- Install [.NET SDK](https://dotnet.microsoft.com/en-us/download)
+- Download the latest version of [MegaDot](https://megadot.megacrit.com/) (Mega Crit's custom version of Godot)
+  - As a fallback, you can also use the version of [Godot .NET](https://godotengine.org/download/archive/) that exactly matches the latest MegaDot version
+- Install [.NET SDK](https://dotnet.microsoft.com/en-us/download) (9.0 or higher)
 - Download [latest release of BaseLib](https://github.com/Alchyr/BaseLib-StS2/releases/) and put it in your Slay the Spire 2 mods folder. (If you're not sure where that is, consult [this page](https://github.com/Alchyr/ModTemplate-StS2/wiki/Modding-Basics#mod-files-and-where-they-go).) You can download the `.zip` and extract the files or download the `.dll`, `.pck`, and `.json` individually.
 
 3. In your IDE, open the terminal (in Rider: first create a new solution as a placeholder, then press `Alt+F12` or ``Ctrl+` `` depending on which keybindings you selected or click the Terminal button in the bottom left <img width="155" height="34" alt="image" src="https://github.com/user-attachments/assets/0b0ae10b-0a97-45a6-95a2-667d9e0de05d" />) and run the command `dotnet new install Alchyr.Sts2.Templates` to install the template from NuGet (.NET's built-in package manager). If the option to open the terminal isn't there, create a new solution to get it to show up. You can also run this from any command line (as long as you've set up `dotnet` to be available).
@@ -16,7 +17,7 @@ These steps will get you started with a project built on top of [BaseLib](https:
 4. Go to File -> New Solution to create a solution using one of the 3 included templates:
 - **Slay the Spire 2 Character** - a template for creating a new character
 - **Slay the Spire 2 Content** - a template for adding new content (cards, relics, potions, etc.)
-- **Empty Slay the Spire 2 Mod** - a minimal template
+- **Empty Slay the Spire 2 Mod** - a minimal template, for anything else
 
 
 <img width="902" height="693" alt="image" src="https://github.com/user-attachments/assets/13fc965c-18bc-4ffd-9d7f-ed34dbc3b35d" />
