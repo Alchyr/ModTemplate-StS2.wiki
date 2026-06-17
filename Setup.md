@@ -68,12 +68,13 @@ After you've gotten things set up, you should read over [Modding Basics](https:/
 
 ## Troubleshooting
 
-If you get an error that looks like this after trying to build or publish:
+- Error: **`[MSB4236] The SDK 'Godot.NET.Sdk/4.5.1' specified could not be found.`**\
+Run the following in a terminal
 ```
-[MSB4236] The SDK 'Microsoft.NET.SDK.WorkloadAutoImportPropsLocator' specified could not be found. C:\Program 
-Files\dotnet\sdk\10.0.203\Sdks\Microsoft.Net.Sdk\targets\Microsoft.Net.Sdk.ImportWorkloads.props at (14:38)
+dotnet nuget add source https://api.nuget.org/v3/index.json
 ```
 
+- Error: **`[MSB4236] The SDK 'Microsoft.NET.SDK.WorkloadAutoImportPropsLocator' specified could not be found.`**\
 Go into `File` > `Settings` > search for `toolset` and change `MSBuild version` to one mentioning rider
 
 <img width="1000" alt="change-msbuild" src="https://github.com/user-attachments/assets/c25178d7-ac6a-4f0d-b988-f588f0355700" />
