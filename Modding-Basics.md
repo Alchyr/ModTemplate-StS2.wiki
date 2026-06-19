@@ -9,6 +9,8 @@ BaseLib provides APIs for configuring mods, adding content, and doing many other
 
 If there's something you're looking to do that isn't covered on this wiki, check BaseLib. This guides here only cover a subset of what BaseLib does.
 
+The best way to get BaseLib is to [subscribe to it on the Steam workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3737335127).
+
 # Learning how to make things
 Once you've set up your project, the next challenge is making the content you want. Almost all content in the game exists as a `Model` (e.g. `CardModel`, `RelicModel`) and hooks into shared lifecycle actions like `OnPlay`. All actions are made up of a series of commands (e.g. `DamageCmd.Attack`, `PowerCmd.Apply<StrengthPower>`). It is these commands which give models their behaviour. Always try to use commands over directly manipulating data.
 
@@ -38,10 +40,15 @@ Mods can be turned on and off by going to Settings -> Mod Settings. If you disab
 Note that you have separate save files for playing with and without mods. 
 
 # Mod files and where they go
-*These details may change once Steam Workshop support is added.*
+Mods are loaded from two places: one for mods you've subscribed to on the Steam workshop, one for mods you've manually downloaded or are developing yourself.
 
-Currently, mods are loaded from the `mods` directory, which is either in your StS 2 install directory (Windows/Linux) or in `SlayTheSpire2.app/Contents/MacOS` (Mac). Mods built using the templates from this guide will automatically be copied to the right location. People installing mods manually will need to create the `mods` folder in the right place and then copy over mods.
+## Steam workshop
+The Steam workshop automatically downloads and updates mods you're subscribed to. You can find the mods downloaded from the workshop in a directory under your Steam installation, `Steam/steamapps/workshop/content/2868840/`. Each mod is in a folder corresponding to its ID from the Steam workshop (found in the URL; e.g., BaseLib's workshop page URL is `https://steamcommunity.com/sharedfiles/filedetails/?id=3737335127`, so the ID for it is `3737335127`).
 
+## Local mods
+Mods are also loaded from the `mods` directory, which is either in your StS 2 install directory (Windows/Linux) or in `SlayTheSpire2.app/Contents/MacOS` (Mac). Mods built using the templates from this guide will automatically be copied to the right location. People installing mods manually will need to create the `mods` folder in the right place and then copy over mods.
+
+## Mod files
 Mods consist of up to three files:
 * `ModName.json`, the manifest, which declares basic information about the mod
 * `ModName.dll`, which contains code changes (mods that have no code changes may not have this)
@@ -83,9 +90,11 @@ Individual mods may or may not need updates of their own. Generally, if a mod us
 Each update has a version number, but right now, there's no automatic way of checking what branch or version a mod supports.
 
 # Uploading and sharing your mod
-MegaCrit have stated that they will add Steam Workshop support (see the [March 2026 Neowsletter](https://www.megacrit.com/news/2026-3-13-neowsletter-issue-20/)). Once Steam Workshop is in place, the modding community intends to use it as the main place for uploading mods.
+The [Slay the Spire 2 Steam workshop](https://steamcommunity.com/app/2868840/workshop/) is the place to share and find mods.
 
-While we're waiting for that, you can let people know about your mod in the following places:
+For uploading mods, Megacrit have provided a [mod uploader on GitHub.](https://github.com/megacrit/sts2-mod-uploader). See the instructions there.
+
+Previously, people used the following places to share mods:
 * The [Repository of early StS2 mods](https://discord.com/channels/309399445785673728/1480486428843446383/1480486428843446383) on the StS Discord
 * The [Slay the Spire 2 section on NexusMods](https://www.nexusmods.com/games/slaythespire2)
 
