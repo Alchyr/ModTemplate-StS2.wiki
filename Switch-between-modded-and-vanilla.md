@@ -2,7 +2,7 @@
 You can launch the game with no mods by passing the`-nomods` launch option in steam
 - Right click the game in steam > `Properties...` 
 - Enter `-nomods` in the `Launch Options` box
-<img width="1349" height="863" alt="nomods" src="https://github.com/user-attachments/assets/58a84811-a3b0-44a2-a6ed-98dbaa218c74" />
+<img width="1000" alt="nomods" src="https://github.com/user-attachments/assets/58a84811-a3b0-44a2-a6ed-98dbaa218c74" />
 
 <hr/>
 
