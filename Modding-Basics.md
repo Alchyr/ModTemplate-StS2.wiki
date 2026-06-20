@@ -79,7 +79,7 @@ It has the following format:
 Mods with `affects_gameplay` set to `false` will not be checked when connecting to a multiplayer lobby, meaning they can be used when other people in the lobby do not have them. Setting this incorrectly will cause desyncs.
 
 # Version updates and the beta branch
-Currently, Slay the Spire 2 is in Early Access, with both a main branch (updated roughly every two weeks) and a beta branch (updated almost every week). These updates often break BaseLib and/or individual mods.
+Currently, Slay the Spire 2 is in Early Access, with both a main branch (updated around once a month) and a beta branch (updated every week or two). These updates often break BaseLib and/or individual mods.
 
 BaseLib will be updated for beta branch changes (it may take a day or so); if you're getting weird errors after the game is updated, this is most likely the cause.
 
