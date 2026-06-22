@@ -70,6 +70,13 @@ Select it, cut it (ctrl+x), paste it into `cards.json`, and save the file.
 
 Your card should now have no errors.
 
+## Art
+Card art goes in the folder `YourModName/images/card_portraits/big/`. The image should be a 1000x760 PNG (or 606x852 for full art cards). Name it the same as the card's class, except all lowercase and with underscores between words; so for example, `CardName` becomes `card_name.png`. You can see an example image named `card.png` created by the template (which will be used as the default image for cards without their own images). It's okay if the image is smaller as long as you keep the same ratio; the image will be scaled up.
+
+The one image in the `big` folder is all you need for a card to work. There are two other images you can add (that should be named the same but go in different folders):
+* In the folder `YourModName/images/card_portraits/`, you can put a 250x190 (250x350 for full art) version of your card image. This will make things a bit more efficient for the game (but isn't necessary; the game can just scale down the big image).
+* In the folder `YourModName/images/card_portraits/beta`, you can put a beta art version of your card image. This will be visible if people have beta art on (cards without beta art will use their normal art).
+
 ## Functionality
 
 A tutorial for a basic card will be added eventually, but regardless you are recommended to [decompile base game cards](https://github.com/Alchyr/ModTemplate-StS2/wiki/Decompiling) and [look at their text](https://github.com/Alchyr/ModTemplate-StS2/wiki/Extracting-Assets-and-Text) to see how they implement their effects.
