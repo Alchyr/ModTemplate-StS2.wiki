@@ -7,39 +7,39 @@ Before we begin, I'd like to make a note about folder layout, as the layout in t
 
 A typical mod layout looks like this:
 ```
-YourMod
-├── YourMod
+ModName
+├── ModName
 │   ├── localization
 │   │   ├── cards.json
 │   │   └── ...
 │   └── images
 │       ├── card_portraits
 │       └── ...
-├── YourModCode
+├── ModNameCode
 │   ├── MainFile.cs
 │   └── ...
-├── YourMod.csproj
-├── YourMod.json
-├── YourMod.sln
+├── ModName.csproj
+├── ModName.json
+├── ModName.sln
 └── ...
 ```
-Pay close attention to the nested `YourMod` folders. In this setup, files inside of `localization` are merged with base game localization files, and files inside of `images` are ignored by the base game (your mod can still load them).
+Pay close attention to the nested `ModName` folders. In this setup, files inside of `localization` are merged with base game localization files, and files inside of `images` are ignored by the base game (your mod can still load them).
 
-If you instead format your project like this (no nested `YourMod` folders):
+If you instead format your project like this (no nested `ModName` folders):
 ```
-YourMod
+ModName
 ├── localization
 │   ├── cards.json
 │   └── ...
 ├── images
 │   ├── card_portraits
 │   └── ...
-├── YourModCode
+├── ModNameCode
 │   ├── MainFile.cs
 │   └── ...
-├── YourMod.csproj
-├── YourMod.json
-├── YourMod.sln
+├── ModName.csproj
+├── ModName.json
+├── ModName.sln
 └── ...
 ```
 Then files inside of `localization` or `images` will replace those from the base game. This is almost never what you want for `localization`, but placing files in the `images` folder can be used to replace assets in the base game, which is what we'll be doing in this guide.
