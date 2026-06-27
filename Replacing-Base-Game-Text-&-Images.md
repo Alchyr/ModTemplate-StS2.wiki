@@ -5,7 +5,7 @@
 # Folder Layout
 Before we begin, I'd like to make a note about folder layout, as the layout in this guide is different from how you would do it for most other mods.
 
-A typical mod layout looks like this:
+A typical mod layout looks like this (no nested `YourMod` folders):
 ```
 YourMod
 ├── YourMod
