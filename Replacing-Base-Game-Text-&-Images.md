@@ -146,7 +146,7 @@ The last step is to replace the outline image. The process for the outline image
 
 # Replacing Text/Localization
 
-Since mods are loaded after the base game, using the same localization keys as the base game will cause your mod to replace base game localization.
+Since mods are loaded after the base game, using the same localization keys as the base game will cause your mod to replace certain parts of base game localization during the merging process (using the first layout mentioned at the top of this page).
 
 For example, creating a file at `ModName/localization/eng/cards.json` with the following contents will change the title and description of ironclad's starter strike:
 
