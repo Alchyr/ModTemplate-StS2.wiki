@@ -64,6 +64,7 @@ It's a bit hard to tell in this image, but the outline is still that of akabeko 
 
 The last step is to replace the outline image. The process for the outline image is exactly the same as replacing the small image - just use a different path. In akabeko's case, it would be `images/atlases/relic_outline_atlas.sprites/akabeko.tres` for the outline. To create your outline image, create an all-white version of your small relic image that's slightly larger.
 
+<hr/>
 <details>
 <summary><h3>Old Replacing Card Images Guide</h3></summary>
 
