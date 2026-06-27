@@ -40,7 +40,7 @@ However, this only replaces the large relic image shown when inspecting a single
 ## Small Relic Images
 Small relic images are stored in an atlas, and they require more steps to replace than the large image. Cards and potions are also stored in atlases, so you would adapt these steps if you want to replace those.
 
-The small image files in the game end in `.tres` and not `.png`. That's because `.tres` is the extension for Godot's resource format. Godot Resources can be used for all sorts of things, in this case we want to create a resource that points to a png.
+The small image files in the game end in `.tres` and not `.png`. Here, `.tres` is the extension for Godot's resource format. Godot Resources can be used for all sorts of things, in this case we want to create a resource that points to a png.
 
 Start by placing your image somewhere in your project folder (in `ModName/images` is a good place for them, but exactly where doesn't matter). 
 
