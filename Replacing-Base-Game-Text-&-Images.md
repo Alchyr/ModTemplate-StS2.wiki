@@ -2,6 +2,48 @@
 > Before following any guide on this page, create a template by following the steps in [Setup](https://github.com/Alchyr/ModTemplate-StS2/wiki/Setup) first. If you _only_ want to replace assets, use the `Empty Slay the Spire 2 Mod` template. Make sure to follow the section about [publishing](https://github.com/Alchyr/ModTemplate-StS2/wiki/Setup#publishbuild).
 
 
+# Folder Layout
+Before we begin, I'd like to make a note about folder layout, as the layout in this guide is different from how you would do it for most other mods.
+
+A typical mod layout looks like this:
+```
+YourMod
+├── YourMod
+│   ├── localization
+│   │   ├── cards.json
+│   │   └── ...
+│   └── images
+│       ├── card_portraits
+│       └── ...
+├── YourModCode
+│   ├── MainFile.cs
+│   └── ...
+├── YourMod.csproj
+├── YourMod.json
+├── YourMod.sln
+└── ...
+```
+Pay close attention to the nested `YourMod` folders. In this setup, files inside of `localization` are merged with base game localization files, and files inside of `images` are ignored by the base game (your mod can still load them).
+
+If you instead format your project like this:
+```
+YourMod
+├── localization
+│   ├── cards.json
+│   └── ...
+├── images
+│   ├── card_portraits
+│   └── ...
+├── YourModCode
+│   ├── MainFile.cs
+│   └── ...
+├── YourMod.csproj
+├── YourMod.json
+├── YourMod.sln
+└── ...
+```
+Then files inside of `localization` or `images` will replace those from the base game. This is almost never what you want for `localization`, but placing files in the `images` folder can be used to replace assets in the base game, which is what we'll be doing in this guide.
+
 # Replacing Images
 Most images in Slay the Spire 2 are stored in 1 of 2 ways - either as individual pngs, or in an atlas. Some images have large and small variants, and some images have separate outline variants. 
 
