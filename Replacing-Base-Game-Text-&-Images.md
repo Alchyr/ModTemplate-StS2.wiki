@@ -110,8 +110,6 @@ The last step is to replace the outline image. The process for the outline image
 <details>
 <summary><h3>Old Replacing Card Images Guide</h3></summary>
 
-# Replacing Card Images
-
 - Open up your project folder in the godot editor
   - If using rider, you can click this button in the top right (If it doesn't appear, make sure your godot path in `Directory.Build.props` is correct)
 <p>
