@@ -142,6 +142,7 @@ The last step is to replace the outline image. The process for the outline image
 - Finally, [publish](https://github.com/Alchyr/ModTemplate-StS2/wiki/Setup#publishbuild) your project, and your changes should appear in-game
 
 </details>
+<hr/>
 
 # Replacing Text/Localization
 
