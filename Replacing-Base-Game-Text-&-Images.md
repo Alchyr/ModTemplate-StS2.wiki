@@ -5,7 +5,7 @@
 # Replacing Images
 Most images in Slay the Spire 2 are stored in 1 of 2 ways - either as individual pngs, or in an atlas. Some images have large and small variants, and some images have separate outline variants. 
 
-In this guide, I will cover replacing relic images, as this encompasses all of those ways. Other images can be replaced using the same steps. So, if you want to replace the image of something else, read through the guide and adapt the steps to what you want to replace.
+In this guide, I will cover replacing relic images, as this encompasses all of those variants. Other images can be replaced using the same steps.
 
 The first step is to find where in the game files the relic images are located. You can do this by looking through the game's extracted assets (obtained by following the steps on the [Extracting Assets and Text](https://github.com/Alchyr/ModTemplate-StS2/wiki/Extracting-Assets-and-Text) page). 
 
