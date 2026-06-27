@@ -31,7 +31,7 @@ Next, place your image at the exact same filepath as the one you want to replace
 
 <img hspace="40" width="270" height="320" src="https://github.com/user-attachments/assets/2992745c-e36e-4a30-9d6e-bc4bb12304e4" />
 
-If you publish your project now, the image will show up in-game:
+If you [publish](https://github.com/Alchyr/ModTemplate-StS2/wiki/Setup#publishbuild) your project now, the image will show up in-game:
 
 <img hspace="40" height="400" alt="image" src="https://github.com/user-attachments/assets/96051c06-00e6-4a27-b685-ab37ffcd2cac" />
 
@@ -56,7 +56,7 @@ Next, at the exact same filepath as the image you want to replace, right click >
 
 Finally, double click on the resource (`.tres` file) you created in the previous step, and paste the path you copied earlier into its `Load Path` field
 
-If you publish your project now, the small image will show up in-game:
+If you [publish](https://github.com/Alchyr/ModTemplate-StS2/wiki/Setup#publishbuild) your project now, the small image will show up in-game:
 
 <img width="247" height="141" alt="image" src="https://github.com/user-attachments/assets/0d69d144-da5f-44c1-b71f-c1c8dc9bfb19" />
 
