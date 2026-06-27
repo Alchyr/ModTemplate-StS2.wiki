@@ -35,7 +35,7 @@ If you [publish](https://github.com/Alchyr/ModTemplate-StS2/wiki/Setup#publishbu
 
 <img hspace="40" height="400" alt="image" src="https://github.com/user-attachments/assets/96051c06-00e6-4a27-b685-ab37ffcd2cac" />
 
-However, this only replaces the large relic image shown when inspecting a single relic, and not the small one shown in the top bar or compendium.
+However, this only replaces the large relic image shown when inspecting a single relic, and not the small one shown in the compendium or relic bar.
 
 ## Small Relic Images
 Small relic images are stored in an atlas, and they require more steps to replace than the large image. Cards and potions are also stored in atlases, so you would adapt these steps if you want to replace those.
