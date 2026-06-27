@@ -5,7 +5,7 @@
 # Folder Layout
 Before we begin, I'd like to make a note about folder layout, as the layout in this guide is different from how you would do it for most other mods.
 
-A typical mod layout looks like this (no nested `YourMod` folders):
+A typical mod layout looks like this:
 ```
 YourMod
 ├── YourMod
@@ -25,7 +25,7 @@ YourMod
 ```
 Pay close attention to the nested `YourMod` folders. In this setup, files inside of `localization` are merged with base game localization files, and files inside of `images` are ignored by the base game (your mod can still load them).
 
-If you instead format your project like this:
+If you instead format your project like this (no nested `YourMod` folders):
 ```
 YourMod
 ├── localization
