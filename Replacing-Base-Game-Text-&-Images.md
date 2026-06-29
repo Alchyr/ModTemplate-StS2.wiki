@@ -84,7 +84,10 @@ Small relic images are stored in an atlas, and they require more steps to replac
 
 The small image files in the game end in `.tres` and not `.png`. Here, `.tres` is the extension for Godot's resource format. Godot Resources can be used for all sorts of things, in this case we want to create a resource that points to a png.
 
-Start by placing your image somewhere in your project folder (in `ModName/images` is a good place for them, but exactly where doesn't matter). 
+Start by placing your image somewhere in your project folder (in `ModName/images` is a good place for them, but exactly where doesn't matter). I determined the size of this image by looking at the last 2 numbers in this line of the `akabeko.tres` file (in this case, 81x69):
+```
+region = Rect2(1616, 536, 81, 69)
+``` 
 
 <img hspace="40" width="236" height="342" alt="image" src="https://github.com/user-attachments/assets/09039443-cddc-4c55-97fd-65556803226f" />
 
