@@ -69,7 +69,7 @@ Start by opening up your project in the godot editor
 
   - Otherwise, run godot, click `Import` and select your project folder
 
-Next, place your image at the exact same filepath as the one you want to replace. Akabeko is at `images/relics/akabeko.png`, so I'll place a png at that location. I determined the dimensions of this png (256x256) by looking at the size of `akabeko.png` in the extractedsts2 assets.
+Next, place your image at the exact same filepath as the one you want to replace. Akabeko is at `images/relics/akabeko.png`, so I'll place a png at that location. I determined the dimensions of this png (256x256) by looking at the size of `akabeko.png` in the extracted sts2 assets.
 
 <img hspace="40" width="270" height="320" src="https://github.com/user-attachments/assets/2992745c-e36e-4a30-9d6e-bc4bb12304e4" />
 
