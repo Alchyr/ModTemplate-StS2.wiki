@@ -21,13 +21,13 @@ These steps will get you started with a project built on top of [BaseLib](https:
 - **Empty Slay the Spire 2 Mod** - a minimal template, for anything else
 
 
-<img width="902" height="693" alt="image" src="https://github.com/user-attachments/assets/13fc965c-18bc-4ffd-9d7f-ed34dbc3b35d" />
+<img hspace="40" width="902" height="693" alt="image" src="https://github.com/user-attachments/assets/13fc965c-18bc-4ffd-9d7f-ed34dbc3b35d" />
    
 The project name should not contain any spaces. The format must be `.sln`. Enable `Put solution and project in same directory`. Expand "Advanced Settings" (in Rider) to adjust author and some other options. It's recommended to create a Git repository (if you know what Git is).
 
 5. Open the `Directory.Build.props` file. This is where you can set the path to the Godot executable for publishing (explained in more detail further down the page) or if Slay the Spire 2's path is not found automatically, this is the file to adjust. Try pressing the `Build` button (Hammer on the top bar, or through Build menu on bottom left).
 
-<img width="231" height="104" alt="image" src="https://github.com/user-attachments/assets/55f4916e-7324-4152-b0fe-217d646b8404" />
+<img hspace="40" width="231" height="104" alt="image" src="https://github.com/user-attachments/assets/55f4916e-7324-4152-b0fe-217d646b8404" />
 
 If Slay the Spire 2 is not found, you will get an error similar to this `Error  :  Slay the Spire 2 data not found at path '?/steamapps/common/Slay the Spire 2/data_sts2_windows_x86_64'`. If so, you will need to set the path manually in the `Directory.Build.props` file.
 
@@ -37,7 +37,7 @@ If using the character template and you get an error related to localization, th
 
 7. If you are using the character template, you will need to generate the localization for the character. Open the character class in `YourModCode/Character/YourMod.cs`. It should have two errors like this; one for "character" localization and one for "ancient" localization.
 
-<img width="1099" height="132" alt="image" src="https://github.com/user-attachments/assets/1766bd33-d989-478b-a13d-ee55d76423b8" />
+<img hspace="40" width="1099" height="132" alt="image" src="https://github.com/user-attachments/assets/1766bd33-d989-478b-a13d-ee55d76423b8" />
 
 For each one, push alt+enter and choose "Generate localization", then move the generated text to the appropriate file (`localization/eng/characters.json` and `localization/eng/ancients.json`).
 
