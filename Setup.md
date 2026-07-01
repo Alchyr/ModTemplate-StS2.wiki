@@ -22,8 +22,13 @@ These steps will get you started with a project built on top of [BaseLib](https:
 
 
 <img hspace="40" width="902" height="693" alt="image" src="https://github.com/user-attachments/assets/13fc965c-18bc-4ffd-9d7f-ed34dbc3b35d" />
-   
-The project name should not contain any spaces. The format must be `.sln`. Enable `Put solution and project in same directory`. Expand "Advanced Settings" (in Rider) to adjust author and some other options. It's recommended to create a Git repository (if you know what Git is).
+
+When creating a template:   
+
+- The project name should not contain any spaces
+- The format must be `.sln`
+-  **Check the box for `Put solution and project in same directory`**
+- Expand "Advanced Settings" (in Rider) to adjust author and some other options. 
 
 5. Open the `Directory.Build.props` file. This is where you can set the path to the Godot executable for publishing (explained in more detail further down the page) or if Slay the Spire 2's path is not found automatically, this is the file to adjust. Try pressing the `Build` button (Hammer on the top bar, or through Build menu on bottom left).
 
