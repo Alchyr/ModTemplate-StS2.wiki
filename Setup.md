@@ -69,8 +69,11 @@ Issues with publishing may occur if dotnet on system is not setup properly; can 
 After building or publishing, you should be able to run the game and see your mod in the mod list (under Settings -> Mod Settings).
 
 ## Next steps
-
-After you've gotten things set up, you should read over [Modding Basics](https://github.com/Alchyr/ModTemplate-StS2/wiki/Modding-Basics) and [Decompiling](https://github.com/Alchyr/ModTemplate-StS2/wiki/Decompiling), which cover some of the things you'll need to know to start writing a mod.
+You will need more information to develop a mod. Here's what you should start with.
+* Note all the generally useful information in [Modding Basics](https://github.com/Alchyr/ModTemplate-StS2/wiki/Modding-Basics)
+* Learn how to [decompile the game](https://github.com/Alchyr/ModTemplate-StS2/wiki/Decompiling) and [extract game assets and text](https://github.com/Alchyr/ModTemplate-StS2/wiki/Extracting-Assets-and-Text); seeing how the base game does things is one of the best ways to learn
+* Understand how [testing and debugging](https://github.com/Alchyr/ModTemplate-StS2/wiki/Testing-and-Debugging) works so you can check if your code works, understand errors, and fix things
+* Read through the [other reference material linked from the main page](https://github.com/Alchyr/ModTemplate-StS2/wiki#adding-content), covering specific types of content, external resources, and more
 
 ## Troubleshooting
 
