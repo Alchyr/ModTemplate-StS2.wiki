@@ -1,6 +1,6 @@
 Decompiling the game to look at its source code is an essential part of developing mods. Checking how the game implements cards/powers/relics/etc. is often the best way to learn how to implement something similar. Decompilation is also needed when writing patches.
 
-Effectively using decompiled code requires understanding basic C# syntax and concepts. If you're struggling with that, taking a quick C# course may be beneficial (we often recommend Codeacademy for this).
+Effectively using decompiled code requires understanding basic C# syntax and concepts. If you're struggling with that, taking a quick C# course may be beneficial (we often recommend Codeacademy for interactive courses or [Essential C#](https://essentialcsharp.com/home) for a text guide).
 
 If you're looking to get the assets and text the game uses, see [Extracting Assets and Text](https://github.com/Alchyr/ModTemplate-StS2/wiki/Extracting-Assets-and-Text).
 
