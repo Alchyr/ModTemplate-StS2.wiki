@@ -30,11 +30,12 @@ When creating a template:
 -  **Check the box for `Put solution and project in same directory`**
 - Expand "Advanced Settings" (in Rider) to adjust author and some other options. 
 
-5. Open the `Directory.Build.props` file. This is where you can set the path to the Godot executable for publishing (explained in more detail further down the page) or if Slay the Spire 2's path is not found automatically, this is the file to adjust. Try pressing the `Build` button (Hammer on the top bar, or through Build menu on bottom left).
+5. Open the `Directory.Build.props` file. Find the `<GodotPath>` property; if your MegaDot install isn't at the default location, change it to match where the executable is (if this is wrong, [publishing](https://github.com/Alchyr/ModTemplate-StS2/wiki/Setup#publishbuild) will not work). Do not put quotes around it. 
+Also, if Slay the Spire 2's path is not found automatically, this is the file to adjust. Try pressing the `Build` button (Hammer on the top bar, or through the Build menu on bottom left).
 
-<img hspace="40" width="231" height="104" alt="image" src="https://github.com/user-attachments/assets/55f4916e-7324-4152-b0fe-217d646b8404" />
+<img hspace="40" width="231" height="104" alt="image" src="https://github.com/user-attachments/assets/55f4916e-7324-4152-b0fe-217d646b8404" align="left"/>
 
-If Slay the Spire 2 is not found, you will get an error similar to this `Error  :  Slay the Spire 2 data not found at path '?/steamapps/common/Slay the Spire 2/data_sts2_windows_x86_64'`. If so, you will need to set the path manually in the `Directory.Build.props` file.
+If Slay the Spire 2 is not found, you will get an error similar to this `Error  :  Slay the Spire 2 data not found at path '?/steamapps/common/Slay the Spire 2/data_sts2_windows_x86_64'`. To fix this, uncomment the `<Sts2Path>` line and set it to the directory you have StS 2 installed at.
 
 If using the character template and you get an error related to localization, the project is set up correctly.
 
