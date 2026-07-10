@@ -51,19 +51,18 @@ For each one, push alt+enter and choose "Generate localization", then move the g
 
 Localization can be generated similarly for cards, relics, ancients, and other content. You can find the full list of supported types [here](https://github.com/Alchyr/StS2ModAnalyzers/blob/master/ModAnalyzers/ModAnalyzers/LocalizationAnalyzer.cs#L28).
 
-If you are not using any BaseLib classes, you can simply remove the package reference from the `csproj` file.
+<div id="publishbuild"></div>
 
-## Publish/Build:
-> [!WARNING]
-> You must publish for any non-code changes (localization, images, scenes) to show up.
+8. For your mod's localization, images, and any other non-code changes to work, you must publish your mod (not just build). To set up publishing, right click the project in the left sidebar and choose `Publish`. In Rider, choose `Local folder`. Publish options can be left as default. Publishing will compile your mod's `.dll`, generate a `.pck` with your mod's assets, and copy the mod's files (`.dll`, `.pck`, and `.json`) to Slay the Spire 2's mods folder. If Godot's path is not set correctly in `Directory.Build.props` attempting to publish will give you an error.
 
-To set up publishing, right click the project in the left sidebar and choose `Publish`. In Rider, choose `Local folder`. Publish options can be left as default. Publishing will compile your mod's `.dll`, generate a `.pck` with your mod's assets, and copy the mod's files (`.dll`, `.pck`, and `.json`) to Slay the Spire 2's mods folder. If Godot's path is not set correctly in `Directory.Build.props` attempting to publish will give you an error.
-
-<img width="536" height="329" alt="image" src="https://github.com/user-attachments/assets/1acda21b-8361-4d8b-809f-b95158951b72" />
+<img width="536" height="329" alt="image" src="https://github.com/user-attachments/assets/1acda21b-8361-4d8b-809f-b95158951b72" align="right" />
 
 Publishing is somewhat slow due to the process of generating the `.pck` through Godot. If you modify only code files, you can `Build` instead by clicking the hammer button on the top bar. This will only compile the `.dll` containing your code and copy it to the mods folder.
 
 Issues with publishing may occur if dotnet on system is not setup properly; can be worked around with `DOTNET_ROOT=~/.dotnet` (valid path to wherever dotnet is) at start of GodotPublish command.
+
+> [!WARNING]
+> You must publish every time you make any non-code changes (localization, images, scenes, etc.) for them to show up.
 
 ## Running the game
 
