@@ -30,7 +30,7 @@ When creating a template:
 -  **Check the box for `Put solution and project in same directory`**
 - Expand "Advanced Settings" (in Rider) to adjust author and some other options. 
 
-5. Open the `Directory.Build.props` file. Find the `<GodotPath>` property; if your MegaDot install isn't at the default location, change it to match where the executable is (if this is wrong, [publishing](https://github.com/Alchyr/ModTemplate-StS2/wiki/Setup#publishbuild) will not work). Do not put quotes around it. 
+5. Open the `Directory.Build.props` file. Find the `<GodotPath>` property; if your MegaDot install isn't at the default location, change it to match where the executable is (if this is wrong, publishing in step 8 below will not work). Do not put quotes around it. 
 Also, if Slay the Spire 2's path is not found automatically, this is the file to adjust. Try pressing the `Build` button (Hammer on the top bar, or through the Build menu on bottom left).
 
 <img hspace="40" width="231" height="104" alt="image" src="https://github.com/user-attachments/assets/55f4916e-7324-4152-b0fe-217d646b8404" align="left"/>
@@ -50,8 +50,6 @@ For each one, push alt+enter and choose "Generate localization", then move the g
 <img width="488" height="83" alt="image" src="https://github.com/user-attachments/assets/af612cea-8e18-4006-9b45-46e126a382a3" />
 
 Localization can be generated similarly for cards, relics, ancients, and other content. You can find the full list of supported types [here](https://github.com/Alchyr/StS2ModAnalyzers/blob/master/ModAnalyzers/ModAnalyzers/LocalizationAnalyzer.cs#L28).
-
-<div id="publishbuild"></div>
 
 8. For your mod's localization, images, and any other non-code changes to work, you must publish your mod (not just build). To set up publishing, right click the project in the left sidebar and choose `Publish`. In Rider, choose `Local folder`. Publish options can be left as default. Publishing will compile your mod's `.dll`, generate a `.pck` with your mod's assets, and copy the mod's files (`.dll`, `.pck`, and `.json`) to Slay the Spire 2's mods folder. If Godot's path is not set correctly in `Directory.Build.props` attempting to publish will give you an error.
 
