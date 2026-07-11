@@ -44,10 +44,10 @@ ModName
 ```
 Then files inside of `localization` or `images` will replace those from the base game. This is almost never what you want for `localization`, but placing files in the `images` folder can be used to replace assets in the base game, which is what we'll be doing in this guide.
 
-# Replacing Images
+# Replacing Static Images
 Most images in Slay the Spire 2 are stored in 1 of 2 ways - either as individual pngs, or in an atlas. Some images have large and small variants, and some images have separate outline variants. 
 
-In this guide, I will cover replacing relic images, as this encompasses all of those variants. Other images can be replaced using the same steps.
+In this guide, I will cover replacing relic images, as this encompasses all of those variants. Other static images (cards, potions, enchantments) can be replaced using the same steps. Characters, Enemies, and a couple other things are animated with [Spine](https://github.com/Alchyr/ModTemplate-StS2/wiki/Replacing-Base-Game-Text-%26-Images/#a-note-about-spine) and can't be replaced as easily.
 
 The first step is to find where in the game files the relic images are located. You can do this by looking through the game's extracted assets (obtained by following the steps on the [Extracting Assets and Text](https://github.com/Alchyr/ModTemplate-StS2/wiki/Extracting-Assets-and-Text) page). 
 
@@ -162,3 +162,16 @@ For example, creating a file at `ModName/localization/eng/cards.json` with the f
 Make sure to [publish](https://github.com/Alchyr/ModTemplate-StS2/wiki/Setup#publishbuild) so that your changes show up in-game.
 
 This pattern can be used to change any text in the base-game, look at [Extracting Assets and Text](https://github.com/Alchyr/ModTemplate-StS2/wiki/Extracting-Assets-and-Text) to be able to view all base game localization.
+
+# A Note About Spine
+StS2 uses Spine for Character, Enemy, and a couple of other animations. The full version of Spine costs [~$400](https://en.esotericsoftware.com/spine-purchase), so editing animations directly in Spine is too expensive for most modders. You do have other options, though. 
+
+For recolors/reskins of existing models, You can edit pieces of the atlas. For Example, you could replace the file at `animations/characters/silent/silent.png` with this:
+
+<img width="400" alt="translent" src="https://github.com/user-attachments/assets/1e10d393-24f5-49cc-8bbb-e9f5d10b0ead" />
+
+This doesn't allow much freedom for changing the shape of each piece, though. 
+
+If you want to create your own animation, as long as you can load it in the godot editor, you can load it in-game. You can look up godot tutorials for 2d skeleton animation, or even use a 3d model and use a viewport to render it in 2d. r2Nexus has a guide on [Animating StS2 models with Blender](https://github.com/r2Nexus/The-Engineer/wiki/Animating-StS2-models-with-Blender-%E2%80%90-Introduction).
+
+For replacing existing models, you'll likely have to [Harmony Patch](https://harmony.pardeike.net/articles/patching.html) to get the game to load your animation. For creating your own character, look at the [Baselib Wiki](https://alchyr.github.io/BaseLib-Wiki/docs/scenes/creature-visuals.html).
