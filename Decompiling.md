@@ -8,6 +8,7 @@ If you're looking to get the assets and text the game uses, see [Extracting Asse
 <img width="674" height="333" alt="image" src="https://github.com/user-attachments/assets/29993375-5540-4658-bf3d-638a9afc21c6" align="right" />
 The simplest and most convenient way to decompile the game is within Rider. Rider can flexibly look through the base game's code and libraries like BaseLib too.
 
+
 <br/>
 <br/>
 
@@ -18,33 +19,12 @@ With your project open in Rider:
 
 When looking at decompiled code, you can use Rider functionality like Find Usages (in the right-click menu for types/methods/etc.) to see where things are used.
 
-# Decompiling with an external decompiler
-External decompilers can also be used to look at the game's code. The advantage of external decompilers is that they may provide more human-readable code, advanced search capabilities, or other functionality that Rider doesn't. 
-
-The game's code is in `sts2.dll`, which can be found by navigating to where Slay the Spire 2 is installed and then going to the `data_*` directory (e.g. `data_sts2_windows_x86_64`, will vary by platform).  `sts2.dll` will be in there (alongside many other dlls).
-
-External decompilers you can try out include:
-* ilspy (often the most human readable; has various forks, e.g. ilspy-vscode, avaloniailspy)
-* dnspy
-* dotPeek (basically the same as what Rider does; not much advantage over using Rider)
-
-## Searching with a decompiler:
-
-Decompilers have powerful search and analysis tools to find and trace the route certain data and methods take. To search, once you have a decompiler installed and the game's assembly loaded:
-
-1. Open up the search function (example screenshot in ILSpy) 
-<img width="317" height="172" alt="image" src="https://github.com/user-attachments/assets/e5249d85-70c6-4428-8153-30f82c1a8a43" />
-
-2. Search for your desired object. Change your filter to `Type` for specific classes (eg. `StrengthPower`), `Method` for methods (eg. `OnPlay`) or `Member` for attributes within classes (eg. `Rarity`).
-<img width="653" height="271" alt="image" src="https://github.com/user-attachments/assets/0163d015-85f1-4a3b-8dd2-6028949cd803" />
-
-3. If you wish to find what uses a given search hit has, you can analyze it by right clicking on the search result and clicking `Analyze`.
-<img width="448" height="318" alt="image" src="https://github.com/user-attachments/assets/86acf06f-316f-46bb-a9c2-a95b6ec281a0" />
-
-4. From here you can find usages of your search result. This is especially handy when trying to find examples of a given power.
-<img width="510" height="203" alt="image" src="https://github.com/user-attachments/assets/362e205d-3f72-49e3-af64-55d02dce8c24" />
+See the sections below for [other ways to decompile code](https://github.com/Alchyr/ModTemplate-StS2/wiki/Decompiling#decompiling-with-an-external-decompiler) and [searching in decompiled code](https://github.com/Alchyr/ModTemplate-StS2/wiki/Decompiling#searching-with-a-decompiler).
 
 # Oddities in decompiled code
+> [!IMPORTANT]  
+> You need to understand this or decompiled code will confuse you and/or not work when you copy it.
+
 Decompiled code sometimes has oddities because it cannot recover the exact original code. For example, here is code you might see from `WeakPower` in a decompiler:
 ```cs
 public override IEnumerable<DynamicVar> CanonicalVars
@@ -71,6 +51,34 @@ What's different?
 
 There are other oddities you'll see in decompiled code; these are just some common ones taken from Rider's decompiler. The details will differ depending on which decompiler you use.
 
-## Other oddities and what they indicate
+### Other oddities and what they indicate
 * `HistoryCourse historyCourse = this;` at the start of a method: normal code uses `this` throughout methods, but the compiler gets confused by that for async methods
 * `// ISSUE: reference to compiler-generated method`: the decompiler wasn't able to process a lambda (inline function) properly (seems to be a Rider/dotPeek specific issue)
+
+# Decompiling with an external decompiler
+> This is an optional alternative to using Rider for decompiling.
+
+External decompilers can also be used to look at the game's code. The advantage of external decompilers is that they may provide more human-readable code, advanced search capabilities, or other functionality that Rider doesn't. 
+
+The game's code is in `sts2.dll`, which can be found by navigating to where Slay the Spire 2 is installed and then going to the `data_*` directory (e.g. `data_sts2_windows_x86_64`, will vary by platform).  `sts2.dll` will be in there (alongside many other dlls).
+
+External decompilers you can try out include:
+* ilspy (often the most human readable; has various forks, e.g. ilspy-vscode, avaloniailspy)
+* dnspy
+* dotPeek (basically the same as what Rider does; not much advantage over using Rider)
+
+# Searching with a decompiler
+
+Decompilers have powerful search and analysis tools to find and trace the route certain data and methods take. To search, once you have a decompiler installed and the game's assembly loaded:
+
+1. Open up the search function (example screenshot in ILSpy) 
+<img width="317" height="172" alt="image" src="https://github.com/user-attachments/assets/e5249d85-70c6-4428-8153-30f82c1a8a43" />
+
+2. Search for your desired object. Change your filter to `Type` for specific classes (eg. `StrengthPower`), `Method` for methods (eg. `OnPlay`) or `Member` for attributes within classes (eg. `Rarity`).
+<img width="653" height="271" alt="image" src="https://github.com/user-attachments/assets/0163d015-85f1-4a3b-8dd2-6028949cd803" />
+
+3. If you wish to find what uses a given search hit has, you can analyze it by right clicking on the search result and clicking `Analyze`.
+<img width="448" height="318" alt="image" src="https://github.com/user-attachments/assets/86acf06f-316f-46bb-a9c2-a95b6ec281a0" />
+
+4. From here you can find usages of your search result. This is especially handy when trying to find examples of a given power.
+<img width="510" height="203" alt="image" src="https://github.com/user-attachments/assets/362e205d-3f72-49e3-af64-55d02dce8c24" />
