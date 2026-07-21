@@ -6,6 +6,8 @@ First, create a folder to put your cards in. Most commonly this is simply called
 
 Right click the folder you created and choose `Add`. You should see the option for `Custom Card`.
 
+If this option doesn't show up, it may be because you did not check the box for `Put solution and project in same directory` when you made the project [step 4 of setup](https://github.com/Alchyr/ModTemplate-StS2/wiki/Setup) or you made a project using the empty template (instead of the character or content mod templates). You can fix those issues by recreating the project. If that doesn't help, you can proceed by creating a new class instead and filling in the code yourself (it's inconvenient but doesn't take that much longer).
+
 <img width="518" height="194" alt="image" src="https://github.com/user-attachments/assets/e9e99460-7d62-4035-811a-7a8ad05ee8fd" />
 
 Enter a name and create the file.
