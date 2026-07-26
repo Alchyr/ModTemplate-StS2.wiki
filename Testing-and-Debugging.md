@@ -27,10 +27,10 @@ If you want your mod to add information to the log file, you can do this using t
 
 # Testing Multiplayer Locally
 
-### Initial Setup
+## Initial Setup
 Create a file named `steam_appid.txt` in your sts2 directory with the contents `2868840`. This allows launching the game without going through Steam.
 
-### Launching Instances
+## Launching Instances
 
 - **Host**: Launch the game with the `-fastmp host_standard` command line argument. 
 
@@ -40,33 +40,45 @@ Create a file named `steam_appid.txt` in your sts2 directory with the contents `
 
 To test with more than 2 players, you will additionally need to pass the `-clientId` argument for the additional clients. The default clientId is 1000. For example, to have a 3rd player join use the arguments `-fastmp join -clientId 1001`. and `-clientId 1002` for the 4th player.
 
-### Scripting
+## Scripting
 
-Below are example scripts that run the number of instances specified as a command line argument. You'll most likely have to adjust the path to the sts2 executable.
+Below are example scripts for running multiple instances of the game.
 
-**Windows**
-```bat
-setlocal enabledelayedexpansion
+### Windows
 
-start "" "SlayTheSpire2.exe" -fastmp host_standard
+Save the following as a `.ps1` file, adjusting `ExePath` and `TotalPlayers` if necessary. Run it by double clicking in file explorer or from a powershell command line.
+```pwsh
+$ExePath = "SlayTheSpire2.exe"
+$TotalPlayers = 4
 
-set /A NUM_CLIENTS=%1-2
+Start-Process $ExePath -ArgumentList "-fastmp host_standard"
 
-for /L %%i in (0,1,!NUM_CLIENTS!) do (
-    set /A CID=1000+%%i
-    start "" "SlayTheSpire2.exe" -fastmp join -clientId !CID!
-)
+$NumClients = $TotalPlayers - 2
+
+for ($i = 0; $i -le $NumClients; $i++) {
+    $cid = 1000 + $i
+    Start-Process $ExePath -ArgumentList "-fastmp join -clientId $cid"
+}
 ```
 
-**Linux/Mac**
+### Linux/Mac
+
+Save the following as a `.sh` file, adjusting `ExePath` and `TotalPlayers` if necessary. Open a terminal in the same folder and run `chmod +x <filename>` to make it executable. Run it from a terminal: `./<filename>`.
+
+For example, if you named the file `sts2mp.sh`, you would run `./sts2mp.sh` from a terminal in the same folder to run it
 ```bash
 #!/usr/bin/env bash
 
-./SlayTheSpire2 -fastmp host_standard &
+ExePath="./SlayTheSpire2"
+TotalPlayers=4
 
-for ((i=0; i<($1-1); i++)); do
+"$ExePath" -fastmp host_standard &
+
+NumClients=$((TotalPlayers - 1))
+
+for ((i = 0; i < NumClients; i++)); do
     cid=$((1000 + i))
-    ./SlayTheSpire2 -fastmp join -clientId "$cid" &
+    "$ExePath" -fastmp join -clientId "$cid" &
 done
 
 wait
