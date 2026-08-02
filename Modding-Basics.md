@@ -57,7 +57,7 @@ Mods consist of up to three files:
 While they can be placed anywhere in the `mods` folder as long as they are together, for organization's sake it's best if each mod is placed in an individual folder named after it. To send your mod to someone or upload it somewhere, send/upload this folder.
 
 ## Mod manifest
-The manifest file provides basic metadata for each mod, created from the JSON file of the same name in your project. The template creates the file for you, but you'll need to fill things in (and update the version number when releasing new versions or if anything else changes).
+The manifest file provides basic metadata for each mod. It will be a JSON file with the same name as your mod id. The template creates the file for you, but you'll need to fill things in (and update the version number when releasing new versions or if anything else changes).
 
 It has the following format:
 ```
