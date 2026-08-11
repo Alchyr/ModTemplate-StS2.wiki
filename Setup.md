@@ -104,8 +104,12 @@ Go into `File` > `Settings` > search for `toolset` and change `MSBuild version` 
 
 <img hspace="40" width="1000" alt="change-msbuild" src="https://github.com/user-attachments/assets/c25178d7-ac6a-4f0d-b988-f588f0355700" />
 
-- Publish doesn't work: add `DOTNET_ROOT=~/.dotnet` (valid path to wherever dotnet is) at start of GodotPublish command.
+- Publish doesn't work
+  - Add `DOTNET_ROOT=~/.dotnet` (valid path to wherever dotnet is) at start of GodotPublish command.
 
 - Very long error that starts with `Godot.Bridge.CSharpInstanceBridge.Call` and has a lot of **`System.ArgumentException: Value does not fall within the expected range.
    at MonoMod.Core.Interop.CoreCLR.V60.InvokeCompileMethod(IntPtr functionPtr, IntPtr thisPtr, IntPtr corJitInfo, CORINFO_METHOD_INFO* methodInfo, UInt32 flags, Byte** nativeEntry, UInt32* nativeSizeOfCode)`**
   - Either enable publicizing the StS 2 assembly (by going to your csproj file, finding the `<Publicize Include="sts2"` line, and changing `False` to `True` on the line above it) or remove the package `Krafs.Publicizer` from your project (you can do this from NuGet in Rider)
+
+- Error: `System.ArgumentException: Undefined resource string ID:0x80070057`
+  - Same as above, either enable publicizing or remove `Krafs.Publicizer` from your project
