@@ -60,7 +60,7 @@ If you are using the character template, you will need to generate the localizat
 
 <img hspace="10" width="1099" height="132" alt="image" src="https://github.com/user-attachments/assets/1766bd33-d989-478b-a13d-ee55d76423b8" />
 
-For each one, push alt+enter and choose "Generate localization", then move the generated text to the appropriate file (`localization/eng/characters.json` and `localization/eng/ancients.json`).
+For each one, push alt+enter and choose "Generate localization", then move the generated text to the appropriate file (`YourMod/localization/eng/characters.json` and `YourMod/localization/eng/ancients.json`).
 
 <img hspace="10" width="488" height="83" alt="image" src="https://github.com/user-attachments/assets/af612cea-8e18-4006-9b45-46e126a382a3" />
 
