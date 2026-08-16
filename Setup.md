@@ -66,8 +66,11 @@ For each one, push alt+enter and choose "Generate localization", then move the g
 
 Localization can be generated similarly for cards, relics, ancients, and other content. You can find the full list of supported types [here](https://github.com/Alchyr/StS2ModAnalyzers/blob/master/ModAnalyzers/ModAnalyzers/LocalizationAnalyzer.cs#L28).
 
-## 8. Build Your Mod
-For your mod's localization, images, and any other non-code changes to work, you must publish your mod. **Just pressing `Build` is not enough.** To set up publishing, right click the project in the left sidebar and choose `Publish`.
+## 8. Get Your New Text to Show Up
+> [!WARNING]
+> You must publish your mod to a local folder every time you make any non-code changes (text, images, scenes, etc.) for them to show up.
+
+For your mod's text, images, and any other non-code changes to work, you must publish your mod. Just pressing `Build` is not enough. To set up publishing, right click the project in the left sidebar and choose `Publish`.
 
 <img hspace="10" width="536" height="329" alt="image" src="https://github.com/user-attachments/assets/1acda21b-8361-4d8b-809f-b95158951b72" />
 
@@ -75,10 +78,7 @@ In Rider, choose `Local folder`. Publish options can be left as default.
 
 Publishing will compile your mod's `.dll`, generate a `.pck` with your mod's assets, and copy the mod's files (`.dll`, `.pck`, and `.json`) to Slay the Spire 2's mods folder so that the game loads it. If Godot's path is not set correctly in `Directory.Build.props` attempting to publish will give you an error (see step 5).
 
-Publishing is slightly slower than building due to the additional process of generating the `.pck` through Godot. If you modify only `.cs` code files, you can `Build` instead by clicking the hammer button on the top bar. This will only compile the `.dll` containing your code and copy it to the mods folder.
-
-> [!WARNING]
-> You must publish every time you make any non-code changes (localization, images, scenes, etc.) for them to show up.
+Publishing is slightly slower than building due to the additional process of generating the `.pck` through Godot. If you modify only `.cs` code files, you can `Build` instead by clicking the hammer button on the top bar. This will only compile the `.dll` containing your code and copy it to the mods folder. If you make any changes to other files, you must publish for them to show up.
 
 ## Running the game
 
