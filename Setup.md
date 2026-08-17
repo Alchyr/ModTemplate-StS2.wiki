@@ -27,6 +27,18 @@ In Rider, go to `File` > `New Solution` to create a solution using one of the 3 
 - **Slay the Spire 2 Content** - a template for adding new content (cards, relics, potions, etc.)
 - **Empty Slay the Spire 2 Mod** - a minimal template, for anything else
 
+<details>
+<summary><b>If not using Rider</b></summary>
+<hr/>
+You can run the following command to create a project from the template
+
+```
+dotnet new alchyrsts2mod --ModAuthor !YourName -o !ModName
+```
+
+Replace `!YourName` with your name and `!ModName` with the name of your mod (don't include the `!`). Don't use spaces or underscores in your mod name. Replace `alchyrsts2mod` with `alchyrsts2charmod` for a character mod, or `alchyrsts2contentmod` for a content mod. To see all available options, run `dotnet new alchyrsts2mod --help`.
+<hr/>
+</details>
 
 <img hspace="20" width="902" height="693" alt="image" src="https://github.com/user-attachments/assets/13fc965c-18bc-4ffd-9d7f-ed34dbc3b35d" />
 
