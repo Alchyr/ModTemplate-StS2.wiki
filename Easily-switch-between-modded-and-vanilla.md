@@ -17,3 +17,5 @@ If you don't know where that is, right click on the game in steam and go to `Man
 6. (Optional) Right click on the newly added game, go to `Properties...` and customize the title and thumbnail image
 
 Now, you can follow the instructions at the top of this page to add the `-nomods` launch option to one instance of the game, and the other instance can be used for mods
+
+On windows, you can create a desktop shortcut to `steam://run/2868840//-nomods/` to launch without mods
