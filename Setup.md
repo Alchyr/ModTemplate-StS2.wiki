@@ -50,7 +50,7 @@ When creating a solution:
 - Expand `Advanced Settings` (in Rider) to adjust author and some other options. 
 
 ## 5. Edit `Directory.Build.props`
-Open the `Directory.Build.props` file. Find the `<GodotPath>` property. Change it to where you installed MegaDot/Godot. Make sure it points to a `.exe` file. Do not put quotes around it. 
+Open the `Directory.Build.props` file. Find the `<GodotPath>` property. Change it to where you installed MegaDot/Godot. Make sure it points to an executable file (on Windows, it will end in `.exe`). Do not put quotes around it. 
 
 Try pressing the `Build` button (Hammer icon on the top bar).
 
