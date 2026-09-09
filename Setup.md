@@ -4,7 +4,7 @@
 These steps will get you started with a project built on top of [BaseLib](https://github.com/Alchyr/BaseLib-StS2), a community-developed library that helps smooth the modding process and reduce boilerplate.
 
 ## 1. Install a C# IDE
-We recommend installing [Rider](https://www.jetbrains.com/rider/) because this tutorial uses Rider for its examples and screenshots. If you have experience writing C# and prefer another IDE, feel free to use that instead (If you do use another IDE, note that Godot requires a `.sln` file, not `.slinx`).
+We recommend installing [Rider](https://www.jetbrains.com/rider/) because this tutorial uses Rider for its examples and screenshots. If you have experience writing C# and prefer another IDE, feel free to use that instead (If you do use another IDE, note that Godot requires a `.sln` file, not `.slnx`).
 
 ## 2. Download Dependencies
 - Download the latest version of [MegaDot](https://megadot.megacrit.com/) (Mega Crit's custom version of the Godot game engine)
