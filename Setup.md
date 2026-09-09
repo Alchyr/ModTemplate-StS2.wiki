@@ -30,7 +30,7 @@ In Rider, go to `File` > `New Solution` to create a solution using one of the 3 
 <details>
 <summary><b>If not using Rider</b></summary>
 <hr/>
-You can run the following command to create a project from the template
+You can run the following command in a terminal to create a project from one of the templates
 
 ```
 dotnet new alchyrsts2mod --ModAuthor !YourName -o !ModName
