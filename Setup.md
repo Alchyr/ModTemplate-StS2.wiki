@@ -7,7 +7,7 @@ These steps will get you started with a project built on top of [BaseLib](https:
 We recommend installing [Rider](https://www.jetbrains.com/rider/) because this tutorial uses Rider for its examples and screenshots. If you have experience writing C# and prefer another IDE, feel free to use that instead (If you do use another IDE, note that Godot requires a `.sln` file, not `.slnx`).
 
 ## 2. Download Dependencies
-- Download the latest version of [MegaDot](https://megadot.megacrit.com/) (Mega Crit's custom version of the Godot game engine)
+- Download and extract the latest version of [MegaDot](https://megadot.megacrit.com/) (Mega Crit's custom version of the Godot game engine)
   - As a fallback, you can also use the version of [Godot .NET](https://godotengine.org/download/archive/) that exactly matches the latest MegaDot version
 - Install [.NET SDK](https://dotnet.microsoft.com/en-us/download) (9.0 or higher)
 - Subscribe to [BaseLib on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3737335127). It will install in a folder in your Steam library, at `Steam/steamapps/workshop/content/2868840/3737335127/BaseLib`.
