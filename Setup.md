@@ -33,10 +33,10 @@ In Rider, go to `File` > `New Solution` to create a solution using one of the 3 
 You can run the following command in a terminal to create a project from one of the templates
 
 ```
-dotnet new alchyrsts2mod --ModAuthor !YourName -o !ModName
+dotnet new alchyrsts2mod --ModAuthor YourName -o ModName
 ```
 
-Replace `!YourName` with your name and `!ModName` with the name of your mod (don't include the `!`). Don't use spaces or underscores in your mod name. Replace `alchyrsts2mod` with `alchyrsts2charmod` for a character mod, or `alchyrsts2contentmod` for a content mod. To see all available options, run `dotnet new alchyrsts2mod --help`.
+Replace `YourName` with your name and `ModName` with the name of your mod. Don't use spaces or underscores in your mod name. Replace `alchyrsts2mod` with `alchyrsts2charmod` for a character mod, or `alchyrsts2contentmod` for a content mod. To see all available options, run `dotnet new alchyrsts2mod --help`.
 <hr/>
 </details>
 
@@ -48,6 +48,8 @@ When creating a solution:
 - The project name should not contain any spaces
 - The format must be `.sln`
 - Expand `Advanced Settings` (in Rider) to adjust author and some other options. 
+
+If you do not enable `Put solution and project in same directory`, you will have to add `project/solution_directory="../"` to the `[dotnet]` section of the `project.godot` file in the resulting project.
 
 ## 5. Edit `Directory.Build.props`
 Open the `Directory.Build.props` file. Find the `<GodotPath>` property. Change it to where you installed MegaDot/Godot. Make sure it points to an executable file (on Windows, it will end in `.exe`). Do not put quotes around it. 
