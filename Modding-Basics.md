@@ -34,6 +34,13 @@ The guides for adding content cover some areas, but StS 2 has far too much to ex
 
 If you're trying to make something with Godot, the [Godot docs](https://docs.godotengine.org/en/stable/) or other Godot guides are a good place to go.
 
+# Accessing private code from the base game
+Often, new functionality requires accessing data that the base game marks as [`private`](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/private). For modding in particular, needing to do this is routine and normal, so the standard template includes a **Publicizer** (specifically, the [Krafs Publicizer](https://github.com/krafs/Publicizer)).
+
+To turn on the publicizer, first open your `.csproj` file (you can right-click it in the Explorer window, Edit -> Edit YourModName.csproj). In it, find the line that starts with `<Publicize>`, and change the value there from false to true (the line should end up as `<Publicize>true</Publicize>`). If you do not see this line, you may be using an old version of the template; look for other mentions of `Publicize` in your csproj that you need to change from false to true.
+
+After making this change, you may need to do a clean build for it to take effect (Build -> Clean Solution, then build again normally).
+
 # Turning mods on and off
 Mods can be turned on and off by going to Settings -> Mod Settings. If you disable all mods, you'll be back to playing unmodded. You can also play without mods by launching the game with the `-nomods` flag (with Steam, right-click the game, select Properties, and under General there's Launch Options).
 
