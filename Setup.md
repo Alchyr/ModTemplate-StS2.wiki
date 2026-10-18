@@ -47,7 +47,8 @@ When creating a solution:
 - **Check the box for `Put solution and project in same directory`**
 - The project name should not contain any spaces
 - The format must be `.sln`
-- Expand `Advanced Settings` (in Rider) to adjust author and some other options. 
+- Under Advanced Settings, you can adjust the displayed author name
+- Also under Advanced Settings, you may want to check the `PublicizeSts` box, which will let you access `private` data from the base game, which is often needed for more complex modded functionality (this can be changed later; see [here](https://github.com/Alchyr/ModTemplate-StS2/wiki/Modding-Basics#accessing-private-code-from-the-base-game))
 
 If you do not enable `Put solution and project in same directory`, you will have to add `project/solution_directory="../"` to the `[dotnet]` section of the `project.godot` file in the resulting project.
 
