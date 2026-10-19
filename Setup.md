@@ -91,6 +91,10 @@ For your mod's text, images, and any other non-code changes to work, you must pu
 
 In Rider, choose `Local folder`. Publish options can be left as default. 
 
+Then, open the dropdown in the upper right part of Rider's menu bar and select the publish option you just created. You can now publish by clicking the green arrow next to it. 
+
+<img width="496" height="163" alt="image" src="https://github.com/user-attachments/assets/733d596e-b789-4b83-b72a-0197512bd496" />
+
 Publishing will compile your mod's `.dll`, generate a `.pck` with your mod's assets, and copy the mod's files (`.dll`, `.pck`, and `.json`) to Slay the Spire 2's mods folder so that the game loads it. If Godot's path is not set correctly in `Directory.Build.props` attempting to publish will give you an error (see step 5).
 
 Publishing is slightly slower than building due to the additional process of generating the `.pck` through Godot. If you modify only `.cs` code files, you can `Build` instead by clicking the hammer button on the top bar. This will only compile the `.dll` containing your code and copy it to the mods folder. If you make any changes to other files, you must publish for them to show up.
