@@ -1,4 +1,4 @@
-Decompiling the game to look at its source code is an essential part of developing mods. Checking how the game implements cards/powers/relics/etc. is often the best way to learn how to implement something similar. Decompilation is also needed when writing patches.
+Decompiling the game to look at its source code is an essential part of developing mods. Checking how the game implements cards/powers/relics/etc. is often the [best way to learn how to implement something similar](https://github.com/Alchyr/ModTemplate-StS2/wiki/Modding-Basics#learning-how-to-make-things). Decompilation is also needed when writing patches.
 
 Effectively using decompiled code requires understanding basic C# syntax and concepts. If you're struggling with that, taking a quick C# course may be beneficial (we often recommend Codeacademy for interactive courses or [Essential C#](https://essentialcsharp.com/home) for a text guide).
 
@@ -7,7 +7,6 @@ If you're looking to get the assets and text the game uses, see [Extracting Asse
 # Decompiling in Rider
 <img width="674" height="333" alt="image" src="https://github.com/user-attachments/assets/29993375-5540-4658-bf3d-638a9afc21c6" align="right" />
 The simplest and most convenient way to decompile the game is within Rider. Rider can flexibly look through the base game's code and libraries like BaseLib too.
-
 
 <br/>
 <br/>
@@ -18,6 +17,8 @@ With your project open in Rider:
 * When looking at code that uses anything from StS 2/BaseLib, Ctrl+Click on a type/method/etc. to jump to the decompiled code for it (and keep Ctrl+Clicking through as you explore)
 
 When looking at decompiled code, you can use Rider functionality like Find Usages (in the right-click menu for types/methods/etc.) to see where things are used.
+
+Decompiling is one of the best ways to learn how to make things; see [Modding Basics#Learning how to make things](https://github.com/Alchyr/ModTemplate-StS2/wiki/Modding-Basics#learning-how-to-make-things) for more on that.
 
 See the sections below for [other ways to decompile code](https://github.com/Alchyr/ModTemplate-StS2/wiki/Decompiling#decompiling-with-an-external-decompiler) and [searching in decompiled code](https://github.com/Alchyr/ModTemplate-StS2/wiki/Decompiling#searching-with-a-decompiler).
 
