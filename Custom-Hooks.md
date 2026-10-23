@@ -1,6 +1,6 @@
 When you make a new mechanic, you might want to add a hook for it too, like how the base game has all sorts of useful hooks. This page outlines a general technique for making custom hooks.
 
-# The listener interface
+## The listener interface
 The first step is to just define what a listener (sometimes called a subscriber) looks like, usually using an interface.
 
 ```cs
@@ -17,7 +17,7 @@ public interface ICustomHookListener
 
 Implement this interface on any model where you want to receive a callback when something occurs, and define what happens the same way you would a base game hook.
 
-# Notifying the listeners
+## Notifying the listeners
 Then you need to create a function that notifies the hook listeners stuff has happened.
 
 ```cs
@@ -43,5 +43,5 @@ public static class YourCustomHooks
 
 Then you call `YourCustomHooks.OnCustomHook` whenever the thing occurs in your code.
 
-# Adding custom hooks for base game functionality
+## Adding custom hooks for base game functionality
 You can follow a nearly identical process for adding a custom hook for something that occurs in the base game, with the exception that you will need to patch the base game to call your notifier function instead of calling it yourself directly in your code base
