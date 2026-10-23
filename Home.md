@@ -19,6 +19,7 @@ This guide in a work in progress; given how new StS 2 modding is, we're actively
 
 # More Modding
 * [Shaders](https://github.com/Alchyr/ModTemplate-StS2/wiki/Shaders)
+* [Custom Hooks](https://github.com/Alchyr/ModTemplate-StS2/wiki/Custom-Hooks)
 * [Replacing Base Game Text and Images](https://github.com/Alchyr/ModTemplate-StS2/wiki/Replacing-Base-Game-Text-&-Images)
 * [Animating StS2 models with Blender](https://github.com/r2Nexus/The-Engineer/wiki/Animating-StS2-models-with-Blender-%E2%80%90-Introduction)
 
