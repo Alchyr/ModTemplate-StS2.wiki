@@ -25,7 +25,7 @@ To implement a specific action (e.g. apply 3 Weak, heal when entering a room):
 
 If you're wondering how to implement a type of Model (e.g. card, relic, ancient):
 * Check for a guide on this wiki
-* Check if BaseLib has a `Custom*Model` class (e.g. CustomRelicModel) and look at its documentation
+* Check if BaseLib has a `Custom*Model` class (e.g. CustomRelicModel) and any documentation for it on [BaseLib's wiki](https://alchyr.github.io/BaseLib-Wiki/)
   * Generally you want to make a class that inherits the Custom*Model and override various properties
   * If you're using the Character mod template or the Content mod template, you should inherit the classes named after your mod instead (for example, if your mod is called `FoobarMod` and you're making a card, you should inherit `FoobarModCard`)
 * Check how the base game does it (see [Decompiling](https://github.com/Alchyr/ModTemplate-StS2/wiki/Decompiling))
