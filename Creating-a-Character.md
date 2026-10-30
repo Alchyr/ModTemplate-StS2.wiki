@@ -191,7 +191,7 @@ As one of the last steps of setting up your project, you should have [generated 
 
 To see what the base game characters do for this, follow the instructions at [Extracting Assets and Text](https://github.com/Alchyr/ModTemplate-StS2/wiki/Extracting-Assets-and-Text) and open the files of the same name from the base game.
 
-For character text in `characters.json`, msot of the entries are self-explanatory. For the ones that aren't:
+For character text in `characters.json`, most of the entries are self-explanatory. For the ones that aren't:
 * `aromaPrinciple`: the text that will show up in the [Aroma of Chaos](https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Aroma_of_Chaos) event
 
 ### Ancient text
