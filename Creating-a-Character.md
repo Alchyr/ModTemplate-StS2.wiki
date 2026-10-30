@@ -191,6 +191,11 @@ Potion images are 256x256 and go in `YourMod/images/potions`. Potions are expect
 ## Visuals
 > [!NOTE]
 > We're still working on good documentation for character visuals. Check back later for more.
+### Character visuals
+
+### Energy icon
+
+### Multiplayer hand
 
 ### Enabling Godot scripts
 If you want to use scripts defined in your mod for Godot scenes, you need to go to your `MainFile` class and uncomment the line there with `Godot.Bridge.ScriptManagerBridge.LookupScriptsInAssembly(assembly);`.
