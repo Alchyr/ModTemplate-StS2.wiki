@@ -70,7 +70,7 @@ public class StrikeYourCharacter() : YourModCard(1, CardType.Attack, CardRarity.
         await DamageCmd.Attack(this.DynamicVars.Damage.BaseValue)
 			.FromCard(this, cardPlay)
 			.Targeting(cardPlay.Target)
-			.WithHitFx("vfx/vfx_attack_slash")
+			.WithHitFx(VfxCmd.slashPath)
 			.Execute(choiceContext);
     }
 }
