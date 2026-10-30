@@ -156,12 +156,12 @@ See [Ancient Upgrades on BaseLib's wiki](https://alchyr.github.io/BaseLib-Wiki/d
 ### Character-specific relics
 Characters typically have a number of character-specific relics.
 * A starter relic
-* A starter relic upgrade (from [Touch of Orobas](https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Touch_of_Orobas)
-* 1 common, 2 uncommon, 3 rare, and 1 shop relics
+* A starter relic upgrade (from [Touch of Orobas](https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Touch_of_Orobas))
+* 1 shop, 1 common, 2 uncommon, and 3 rare relics
 
 These relics can be implemented like any other relic. As long as you extend your base relic class (`YourModRelic`), they will be put in your character's relic pool. Make sure to set the correct rarity for each relic (including `Ancient` rarity for the starter relic upgrade).
 
-The one thing you need to set up is the link between your starter relic and its upgrade. To do this, add the following code to your starter relic: `public override RelicModel GetUpgradeReplacement() => ModelDb.Relic<BetterStarter>();` (per [Ancient Upgrades on BaseLib's wiki](https://alchyr.github.io/BaseLib-Wiki/docs/utilities/ancient-upgrades.html).
+The one thing you need to set up is the link between your starter relic and its upgrade. To do this, add the following code to your starter relic: `public override RelicModel GetUpgradeReplacement() => ModelDb.Relic<BetterStarter>();` (per [Ancient Upgrades on BaseLib's wiki](https://alchyr.github.io/BaseLib-Wiki/docs/utilities/ancient-upgrades.html)).
 
 After you make your starter relic, make sure to go back and update the `StartingRelics` property in your character class (see the section on defining the details of your character above).
 
