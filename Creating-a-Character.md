@@ -80,9 +80,16 @@ If you've done it correctly, everything will look good except for the class name
 
 To include this in your starting deck, go back to your character class file and replace all the `StrikeIronclad` entries in `StartingDeck` with the card you created.
 
+### Testing your starter strike
+
 Now you have a starter strike card of your own. [Publish](https://github.com/Alchyr/ModTemplate-StS2/wiki/Setup#8-get-your-new-text-to-show-up) your mod, start a new run with your character, and the new strike and its text should show up. It will have a placeholder image; changing that is the next step.
 
-If you run into in-game errors trying to do this, [check the logs to work out what's wrong](https://github.com/Alchyr/ModTemplate-StS2/wiki/Testing-and-Debugging).
+If any of the following happen when you start up the game with your mod active, it means you've run into an error:
+* The mod details being colored red in the bottom right on the main menu (caused by your mod failing to load)
+* Cards staying in the middle of the screen and not moving after you play them (caused by your card's hitting an error)
+* All the cards being stuck in the top left of the compendium (caused by your cards localization or upgrade logic being broken)
+
+The first you should do for any errors like this is [check the logs to work out what's wrong](https://github.com/Alchyr/ModTemplate-StS2/wiki/Testing-and-Debugging).
 
 ### Adding an image for your starter strike
 Normal card art is expected to be 1000x760 or 500x380 (smaller art will be scaled) and to be in PNG format.
