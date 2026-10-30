@@ -107,7 +107,9 @@ Publishing is slightly slower than building due to the additional process of gen
 After publishing, you should be able to run the game and see your mod in the mod list (under Settings -> Mod Settings).
 
 ## Next steps
-You will need more information to develop a mod. Here's what you should start with.
+If you are making a character mod, the guide for [Creating a Character](https://github.com/Alchyr/ModTemplate-StS2/wiki/Creating-a-Character) picks up from where the instructions above end.
+
+For any mod development (character or otherwise), other pages on this wiki have key information that you will need. You don't need to go through them all now, but you should at least note them down to come back to when you need the information they cover.
 * Note all the generally useful information in [Modding Basics](https://github.com/Alchyr/ModTemplate-StS2/wiki/Modding-Basics) (especially [learning how to make things](https://github.com/Alchyr/ModTemplate-StS2/wiki/Modding-Basics#learning-how-to-make-things))
 * Learn how to [decompile the game](https://github.com/Alchyr/ModTemplate-StS2/wiki/Decompiling) and [extract game assets and text](https://github.com/Alchyr/ModTemplate-StS2/wiki/Extracting-Assets-and-Text); seeing how the base game does things is one of the best ways to learn
 * Understand how [testing and debugging](https://github.com/Alchyr/ModTemplate-StS2/wiki/Testing-and-Debugging) works so you can check if your code works, understand errors, and fix things
