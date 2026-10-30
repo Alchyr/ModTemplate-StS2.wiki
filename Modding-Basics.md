@@ -18,17 +18,18 @@ Most models have an inheriting class in BaseLib (e.g. `CustomCardModel`) with ex
 
 To implement a specific action (e.g. apply 3 Weak, heal when entering a room):
 1. Think about what base game content does something similar; something almost always exists. 
-   1. It may help to look through a list of of the game's cards/relics/etc. or search through the game's text files.
-   1. Think creatively about base game code that might be like what you want
-2. Check the code the base game uses for it (see [Decompiling](https://github.com/Alchyr/ModTemplate-StS2/wiki/Decompiling)) and adapt that code for your own purposes (e.g. if you wanted to add strength gain for a card, you'd look for a card that gives strength and find out what commands that card calls).
-   1. Alternatively, check if another mod has done something similar, or if BaseLib has built-in support for what you want to do.
+   * It may help to look through a list of of the game's cards/relics/etc. or search through the game's text files.
+   * Think creatively about base game code that might be like what you want
+2. Check the code the base game uses for it (see [Decompiling](https://github.com/Alchyr/ModTemplate-StS2/wiki/Decompiling)/[Extracting Assets and Text](https://github.com/Alchyr/ModTemplate-StS2/wiki/Extracting-Assets-and-Text)) and adapt that code for your own purposes
+   * For example, if you wanted to add strength gain for a card, you'd look for a card that gives strength and find out what commands that card calls and what text it uses)
+   * Alternatively, check if another mod has done something similar, or if BaseLib has built-in support for what you want to do
 
 If you're wondering how to implement a type of Model (e.g. card, relic, ancient):
 * Check for a guide on this wiki
 * Check if BaseLib has a `Custom*Model` class (e.g. CustomRelicModel) and any documentation for it on [BaseLib's wiki](https://alchyr.github.io/BaseLib-Wiki/)
   * Generally you want to make a class that inherits the Custom*Model and override various properties
   * If you're using the Character mod template or the Content mod template, you should inherit the classes named after your mod instead (for example, if your mod is called `FoobarMod` and you're making a card, you should inherit `FoobarModCard`)
-* Check how the base game does it (see [Decompiling](https://github.com/Alchyr/ModTemplate-StS2/wiki/Decompiling))
+* Check how the base game does it (see [Decompiling](https://github.com/Alchyr/ModTemplate-StS2/wiki/Decompiling)/[Extracting Assets and Text](https://github.com/Alchyr/ModTemplate-StS2/wiki/Extracting-Assets-and-Text))
 
 The guides for adding content cover some areas, but StS 2 has far too much to explain how to do everything. Creating a successful mod requires ongoing learning and adaptation.
 
