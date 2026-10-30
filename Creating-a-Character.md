@@ -130,7 +130,7 @@ Other pages on this wiki may also be helpful, depending on what you're doing. Se
 As you're making cards, don't forget to [check logs when you encounter errors](https://github.com/Alchyr/ModTemplate-StS2/wiki/Testing-and-Debugging) so you can effectively debug your code.
 
 ### General advice
-Don't be afraid to ask for help. The Discord's #sts2-modding channel is active and people are happy to answer questions; everyone understands that it can be a steep learning curve to make your own cards if you don't have previous programming/modding experience.
+Don't be afraid to ask for help. The Discord's [#sts2-modding channel](https://discord.com/channels/309399445785673728/1478917653551906947) is active and people are happy to answer questions; everyone understands that it can be a steep learning curve to make your own cards if you don't have previous programming/modding experience.
 
 Don't be afraid to learn either. Sometimes, the response you get to a question might be a link to documentation or a recommendation to strengthen your knowledge of C#. In the moment, these might seem like distractions from making a mod, but taking some time to learn will make the whole process faster; it pays back very quickly.
 
