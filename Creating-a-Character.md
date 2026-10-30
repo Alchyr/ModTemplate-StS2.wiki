@@ -165,7 +165,7 @@ The one thing you need to set up is the link between your starter relic and its 
 
 After you make your starter relic, make sure to go back and update the `StartingRelics` property in your character class (see the section on defining the details of your character above).
 
-Relic images go in `YourMod/relics`. You're expected to have three images:
+Relic images go in `YourMod/images/relics`. You're expected to have three images:
 * A big image (256x256)
 * A normal image (94x94)
 * An outline (94x94)
@@ -186,7 +186,7 @@ Characters typically have three character-specific potions, one each of common/u
 
 These potions can be implemented like any other potion. As long as you extend your base potion class (`YourModPotion`), they will be put in your character's potion pool.
 
-The template doesn't define default image paths for potions right now. You can add overrides for the `CustomPackedImagePath`, `CustomPackedOutlinePath`, and `CustomLargeImagePath` properties to `YourModPotion` to define a consistent path for your potion images (it would look similar to `YourModRelic`, you just have to set it up yourself).
+Potion images are 256x256 and go in `YourMod/images/potions`. Potions are expected to have an outline image, also 256x256, in `YourMod/images/potions/outline`.
 
 ## Visuals
 > [!NOTE]
