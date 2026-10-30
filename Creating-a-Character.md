@@ -186,7 +186,7 @@ Characters typically have three character-specific potions, one each of common/u
 
 These potions can be implemented like any other potion. As long as you extend your base potion class (`YourModPotion`), they will be put in your character's potion pool.
 
-The template doesn't define default image paths for potions right now. You can adds override for the `CustomPackedImagePath`, `CustomPackedOutlinePath`, and `CustomLargeImagePath` properties to `YourModPotion` to define a consistent path for your potion images (it would look similar to `YourModRelic`, you just have to set it up yourself).
+The template doesn't define default image paths for potions right now. You can add overrides for the `CustomPackedImagePath`, `CustomPackedOutlinePath`, and `CustomLargeImagePath` properties to `YourModPotion` to define a consistent path for your potion images (it would look similar to `YourModRelic`, you just have to set it up yourself).
 
 ## Visuals
 > [!NOTE]
