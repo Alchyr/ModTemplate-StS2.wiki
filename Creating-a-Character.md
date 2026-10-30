@@ -186,7 +186,16 @@ Characters typically have three character-specific potions, one each of common/u
 
 These potions can be implemented like any other potion. As long as you extend your base potion class (`YourModPotion`), they will be put in your character's potion pool.
 
-Potion images are 256x256 and go in `YourMod/images/potions`. Potions are expected to have an outline image, also 256x256, in `YourMod/images/potions/outline`.
+Potion images are 256x256 and go in `YourMod/images/potions`. Potions are expected to have an outline image, also 256x256, in `YourMod/images/potions/outline`. File naming works the same as other and both images use the same name (the game is able to tell them apart because they're in different directories).
+
+### Powers
+Many things you naturally want to do with cards, relics, and other game mechanics will be implemented as powers. Everything that shows up as an icon under a player or monster health bar is a power. Examples include Strength, Weak, Poison, temporary strength reduction from Piercing Wail, and effects from power cards like Echo Form. Powers you create should extend your base power class (`YourModPower`).
+
+Like all the other types of content, the standard guidance applies here as well. You can learn from what the base game does, e.g. starting with an existing card or relic that applies a power similar to what you want. That will let you see the code for apply the power (usually simple) and the code for the power itself (which can be complex, depending on what the power does).
+
+Powers are most often created as part of getting other content to work, rather than being something you set out to create like cards, relics, or potions.
+
+Power images go in `YourMod/images/powers`. You're expected to have a 64x64 image there and a larger 256x256 image in `YourMod/images/powers/big`. File naming works the standard way and both images use the same name.
 
 ## Visuals
 > [!NOTE]
