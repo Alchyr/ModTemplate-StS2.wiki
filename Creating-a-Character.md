@@ -172,6 +172,15 @@ Relic images go in `YourMod/relics`. You're expected to have three images:
 
 File naming works just like cards: take the class name for the card, then convert it to all lowercase with a `_` between each word. The outline image adds `_outline`.
 
+### Yummy Cookie relic image
+[Yummy Cookie](https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Yummy_Cookie) has a custom image for every character. To set up one for your character, go to your character class, and add the code:
+```cs
+    public override RelicIconData CustomYummyCookie =>
+        new("yummy_cookie.png".BigRelicImagePath(), "yummy_cookie.png".RelicImagePath(), "yummy_cookie_outline.png".RelicImagePath());
+```
+
+This will look for your Yummy Cookie images in the same place as your other relic images.
+
 ### Character-specific potions
 Characters typically have three character-specific potions, one each of common/uncommon/rare.
 
