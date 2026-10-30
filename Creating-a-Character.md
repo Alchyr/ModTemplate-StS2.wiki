@@ -215,5 +215,5 @@ For examples to learn from, look at the base game entries or check out how other
 ### Sea Glass
 To define a custom name for [Sea Glass](https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Sea_Glass) for your character, add `SEA_GLASS.YOURMOD-YOURCHARACTER.title: "Whatever Glass"` to your `relics.json`, replacing `YOURMOD-YOURCHARACTER` appropriately (with the same string you can see in all the other JSON entries you're making).
 
-### Colorful Philosopherss
+### Colorful Philosophers
 Adding your character to the [Colorful Philosophers](https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Colorful_Philosophers) event is not yet supported by BaseLib.
