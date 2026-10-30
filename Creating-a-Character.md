@@ -150,7 +150,7 @@ See [Ancient Upgrades on BaseLib's wiki](https://alchyr.github.io/BaseLib-Wiki/d
 Characters typically have a number of character-specific relics.
 * A starter relic
 * A starter relic upgrade (from [Touch of Orobas](https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Touch_of_Orobas)
-* 1 common, 2 uncommon, and 3 rare relics
+* 1 common, 2 uncommon, 3 rare, and 1 shop relics
 
 These relics can be implemented like any other relic. As long as you extend your base relic class (`YourModRelic`), they will be put in your character's relic pool. Make sure to set the correct rarity for each relic (including `Ancient` rarity for the starter relic upgrade).
 
