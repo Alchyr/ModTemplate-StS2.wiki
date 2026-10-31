@@ -8,13 +8,13 @@ There will be a lot of coding involved. If you get stuck on writing or understan
 This guide is about how to implement a character, but it's worth saying a few things about character design first.
 
 ### Standard character content
-If you want to make a character that matches the base game characters, you want to have the following card distribution:
+If you want to make a character that matches the base game characters, you will want the following card distribution:
 * Your starting deck: usually 4 Strikes, 4 Defends, and two unique starters (sometimes varies, e.g. for Ironclad/Silent)
 * Standard card pool: 20 common, 35 uncommon, and 25 rare
 * Ancient cards: one for [Archaic Tooth](https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Archaic_Tooth) and one for [Dusty Tome](https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Dusty_Tome)
 * Multiplayer cards: 3 uncommon, 2 rare
 
-You can design your cards at the same time as you're implementing everything, but many people find it more effective to design cards ahead of time, e.g. building up a spreadsheet of cards so that you can easily track and sort by rarity, cost, etc.
+You can design your cards at the same time as you're implementing everything, but many people find it more effective to design cards ahead of time, e.g. building up a spreadsheet of cards so that you can easily track and sort by rarity, cost, type, and so on. This also helps with planning out your core mechanics and archetypes.
 
 Card design is the bulk of the work involved in a character. Characters also have character-specific relics and potions, but those are often easier to come up with as you go. The sections for each content type under implementing content below have further details.
 
@@ -28,7 +28,7 @@ The Slay the Spire Discord has a good overview of [common pitfalls in character 
 Before anything else, it's good to define your character's details and make your starter strike and defend.
 
 ### Defining the details of your character
-The template automatically creates a class for your character, named the same as your character. Open up that class, so you can define some basic information about your character.
+The template automatically creates a class for your character, named the same as your character. Open up that class. It has a bunch of defaults that define the basic information about your character.
 
 You will probably want to change the following properties:
 * `Color`: the color used for your character's name in the Statistics screen
@@ -37,7 +37,7 @@ You will probably want to change the following properties:
 * `StartingRelics`: your character's starting relics (usually only one); once you've made your starter relic, set it here
 * `StartingDeck`: your character's starting deck; once you've made your Strike, Defend, and unique starting cards, set them here
 
-You do not need to change any of the other properties right now.
+You do not need to change anything else right now.
 * The three pool properties define your cards/relics/potions; you shouldn't change these
 * The various icon-related properties will be covered below in the section about character visuals
 
@@ -48,7 +48,7 @@ Start by going to the `YourModCode/Cards` folder. This is where you should put a
 
 Now you should use the sample code below; make sure to change `StrikeYourCharacter` and `YourModCard` to the right class names for your project. After making those changes, replace the code in the file you just created (everything below the line that says `namespace`) with your edited sample. Rider will complain about missing references; follow Rider's suggestions to import them (pressing Alt+Enter should also do the trick). You can read over the comments to understand what the code is doing.
 ```cs
-// Extending YourModCard (which will be named based on your mod's name) means  the card will automatically
+// Extending YourModCard (which will be named based on your mod's name) means the card will automatically
 // be added to your character's card pool and will look for images in the right place. You can take a quick
 // look at the YourModCard class to see what it does if you're curious.
 public class StrikeYourCharacter() : YourModCard(1, CardType.Attack, CardRarity.Basic, TargetType.AnyEnemy)
@@ -78,10 +78,9 @@ public class StrikeYourCharacter() : YourModCard(1, CardType.Attack, CardRarity.
 
 If you've done it correctly, everything will look good except for the class name `StrikeYourCharacter` having a squiggly red underline. With your cursor on Strike, press Alt+Enter to use the menu to generate localization, then move that text to your `cards.json` file ([like what you did for your character during setup](https://github.com/Alchyr/ModTemplate-StS2/wiki/Setup#7-generate-character-localization)). Set the description to be `"Deal {Damage:diff()} damage."` and the title to `"Strike"`. If you've done it right, when you switch back to the `StrikeYourCharacter` code, the red underline will disappear after a few moments.
 
-To include this in your starting deck, go back to your character class file and replace all the `StrikeIronclad` entries in `StartingDeck` with the card you created.
+To include this in your starting deck, go back to your character class and replace all the `StrikeIronclad` entries in `StartingDeck` with the card you created.
 
 ### Testing your starter strike
-
 Now you have a starter strike card of your own. [Publish](https://github.com/Alchyr/ModTemplate-StS2/wiki/Setup#8-get-your-new-text-to-show-up) your mod, start a new run with your character, and the new strike and its text should show up. It will have a placeholder image; changing that is the next step.
 
 If any of the following happen when you start up the game with your mod active, it means you've run into an error:
@@ -117,7 +116,7 @@ public class DefendYourCharacter() : YourModCard(1, CardType.Skill, CardRarity.B
     }
 }
 ```
-The description should be `"Gain {Block:diff()} [gold]Block[/gold]."` 
+The description should be `"Gain {Block:diff()} [gold]Block[/gold]."` Don't forget to change your starting deck to use it too.
 
 ## Implementing content
 ### Creating more cards
@@ -151,6 +150,8 @@ public class StarterCard : MyModCard, ITranscendenceCard
 
 If you have a standard setup with two ancient cards in your card pool, one of which is given by Archaic Tooth, the other will automatically be given by Dusty Tome.
 
+Ancient card art is expected to be 606x852.
+
 See [Ancient Upgrades on BaseLib's wiki](https://alchyr.github.io/BaseLib-Wiki/docs/utilities/ancient-upgrades.html) for further documentation.
 
 ### Character-specific relics
@@ -165,10 +166,9 @@ The one thing you need to set up is the link between your starter relic and its 
 
 After you make your starter relic, make sure to go back and update the `StartingRelics` property in your character class (see the section on defining the details of your character above).
 
-Relic images go in `YourMod/images/relics`. You're expected to have three images:
-* A big image (256x256)
-* A normal image (94x94)
-* An outline (94x94)
+Relics are expected to have have three images:
+* A normal image and outline (both 94x94) that go in `YourMod/images/relics`
+* A big image (256x256) that goes in `YourMod/images/relics/big`
 
 File naming works just like cards: take the class name for the card, then convert it to all lowercase with a `_` between each word. The outline image adds `_outline`.
 
@@ -191,7 +191,7 @@ Potion images are 256x256 and go in `YourMod/images/potions`. Potions are expect
 ### Powers
 Many things you naturally want to do with cards, relics, and other game mechanics will be implemented as powers. Everything that shows up as an icon under a player or monster health bar is a power. Examples include Strength, Weak, Poison, temporary strength reduction from Piercing Wail, and effects from power cards like Echo Form. Powers you create should extend your base power class (`YourModPower`).
 
-Like all the other types of content, the standard guidance applies here as well. You can learn from what the base game does, e.g. starting with an existing card or relic that applies a power similar to what you want. That will let you see the code for apply the power (usually simple) and the code for the power itself (which can be complex, depending on what the power does).
+Like the other types of content, the standard guidance applies here. You can learn from what the base game does, e.g. starting with an existing card or relic that applies a power similar to what you want. That will let you see the code for apply the power (usually simple) and the code for the power itself (which can be complex, depending on what the power does).
 
 Powers are most often created as part of getting other content to work, rather than being something you set out to create like cards, relics, or potions.
 
