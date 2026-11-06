@@ -63,7 +63,7 @@ for ($i = 0; $i -le $NumClients; $i++) {
 
 ### Linux/Mac
 
-Save the following as a `.sh` file, adjusting `ExePath` and `TotalPlayers` if necessary.  The default `ExePath` works when the script is placed in the same folder as the `SlayTheSpire` executable. Open a terminal in the same folder and run `chmod +x <filename>` to make it executable. Run it from a terminal: `./<filename>`.
+Save the following as a `.sh` file, adjusting `ExePath` and `TotalPlayers` if necessary.  The default `ExePath` works when the script is run from the directory containing the `SlayTheSpire` executable. Open a terminal in the same folder and run `chmod +x <filename>` to make it executable. Run it from a terminal: `./<filename>`.
 
 For example, if you named the file `sts2mp.sh`, you would run `./sts2mp.sh` from a terminal in the same folder to run it
 ```bash
