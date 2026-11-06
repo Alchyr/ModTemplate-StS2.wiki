@@ -46,7 +46,7 @@ Below are example scripts for running multiple instances of the game.
 
 ### Windows
 
-Save the following as a `.ps1` file, adjusting `ExePath` and `TotalPlayers` if necessary. Run it by double clicking in file explorer or from a powershell command line.
+Save the following as a `.ps1` file, adjusting `ExePath` and `TotalPlayers` if necessary. The default `ExePath` works when the script is placed in the same folder as `SlayTheSpire2.exe`. Run it by double clicking in file explorer or from a powershell command line.
 ```pwsh
 $ExePath = "SlayTheSpire2.exe"
 $TotalPlayers = 4
@@ -63,7 +63,7 @@ for ($i = 0; $i -le $NumClients; $i++) {
 
 ### Linux/Mac
 
-Save the following as a `.sh` file, adjusting `ExePath` and `TotalPlayers` if necessary. Open a terminal in the same folder and run `chmod +x <filename>` to make it executable. Run it from a terminal: `./<filename>`.
+Save the following as a `.sh` file, adjusting `ExePath` and `TotalPlayers` if necessary.  The default `ExePath` works when the script is placed in the same folder as the `SlayTheSpire` executable. Open a terminal in the same folder and run `chmod +x <filename>` to make it executable. Run it from a terminal: `./<filename>`.
 
 For example, if you named the file `sts2mp.sh`, you would run `./sts2mp.sh` from a terminal in the same folder to run it
 ```bash
