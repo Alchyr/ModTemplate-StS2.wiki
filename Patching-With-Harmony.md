@@ -2,7 +2,7 @@ Sometimes a mod only needs to add new content to the game, but often a mod will 
 
 *Disclaimer: Harmony is a very flexible library, and there are sometimes multiple ways to achieve the same patch. This guide will usually only cover one or two of them for the sake of brevity, but more complete information can be found in the [Harmony Docs](https://harmony.pardeike.net/v2/articles/intro.html).*
 
-# Simple Case: Postfixing
+## Simple Case: Postfixing
 
 A postfix is just a method (also known as a function) that executes after another method executes. Here's a relatively simple example.
 
@@ -35,7 +35,7 @@ Your mod's initializer should include code like this, which will instruct harmon
     }
 ```
 
-## Modifying the Return Value
+### Modifying the Return Value
 
 Sometimes we want to modify the value returned by a method instead of just executing additional code. This just requires changing the return type of the patch method to match the return type of the original method.
 
@@ -53,7 +53,7 @@ internal static class GetTypeForAmountPatches
 
 Here, we are patching `PowerMode.GetTypeForAmount` to treat all powers as debuffs, regardless of their amount. We do this by returning a `PowerType` instead of returning `void`, and supplying a new return value.
 
-## Reading the Original Return Value
+### Reading the Original Return Value
 
 Sometimes, we want to know what the method was trying to return and use that to modify the logic of our patch. We do this with parameter injection.
 
@@ -78,7 +78,7 @@ internal static class GetTypeForAmountPatches
 
 Naming an argument `__result` will result in Harmony passing in the current return value as a parameter, which will let us use that value in our logic. In this case, we are checking the value so we can return the opposite of what we were going to return.
 
-## Checking the Parent Instance and Method Arguments
+### Checking the Parent Instance and Method Arguments
 
 Sometimes, we want to know more information about the object we are patching. While inverting every power in the game is novel, perhaps we only want to invert Thorns to be considered a debuff when they are negative. We can do this by injecting more parameters.
 
@@ -107,9 +107,9 @@ The first one is `PowerModel __instance`, which represents the object we are inv
 
 The second one is `Decimal customAmount`, which is one of the original method arguments. By matching the argument's name and type exactly, Harmony will provide them for us, and we can use them in our logic.
 
-## Dealing With Methods That Return a Task
+### Dealing With Methods That Return a Task
 
-Many methods in Slay the Spire are async methods that return a Task. Tasks in C# represent work that may or may not be complete yet. If we postfix a method that returns a Task, that Task might not be finished by the time our method is called.
+Many methods in Slay the Spire are async methods that return a Task. Tasks in C## represent work that may or may not be complete yet. If we postfix a method that returns a Task, that Task might not be finished by the time our method is called.
 
 There's a very simple work around to this, we just replace the return value with a different task that waits for the original to execute before executing our logic.
 
@@ -127,7 +127,7 @@ internal static class BurningBloodGivesMoneyPatches
 ```
 This patch gives us 30 gold after Burning Blood heals us. The most important part of this function is the initial `await __result`. Without that line, our method will not wait for Burning Blood to finish healing up before giving us gold. In order to avoid State Divergence in multiplayer, functions must always execute in the same order, so we need to always await the task before executing any additional logic.
 
-## Dealing With Methods That Return a Task&lt;T&gt;
+### Dealing With Methods That Return a Task&lt;T&gt;
 
 Methods that return a Task containing a value are nearly identical to functions that return pure Tasks, with the exception we need to be careful about keeping track of that return value.
 
@@ -152,9 +152,9 @@ This patch gives us gold when we spend energy on a card. Like before, we are alw
 
 Of course, there is nothing stopping us from modify the return values in our patch if we want to. We could have just as easily returned `(0, 0)` instead of the original value, or made any other modifications we wanted to.  As long as we make sure to `await __result;`, patching a Task is no different than patching any other method.
 
-## Patching Properties
+### Patching Properties
 
-Properties are a C# language feature that make encapsulation (the process of ensuring all values are modified via a get method and a set method) easier. Since they are just fancy method calls, there's nothing stopping us from patching them the same way we would any other method.
+Properties are a C## language feature that make encapsulation (the process of ensuring all values are modified via a get method and a set method) easier. Since they are just fancy method calls, there's nothing stopping us from patching them the same way we would any other method.
 
 ```cs
 [HarmonyPatch(typeof(CardModel), nameof(CardModel.IsUpgradable), MethodType.Getter)]
@@ -170,7 +170,7 @@ internal static class CanAlwaysUpgradePatches
 
 This patch makes it so the game believes we can always upgrade a card. Since `CardModel.IsUpgradable` is a property, we need to specify whether we are patching the getter or the setter. In this case, we are just patching the getter to always return true, so we add `MethodType.Getter` to our patch annotation.
 
-## Dealing with Overloaded Methods
+### Dealing with Overloaded Methods
 
 Sometimes a method name isn't enough to differentiate which method needs patched. `CardCmd.Discard` has two overloads, one that accepts a single `CardModel`, and one that accepts an `IEnumerable<CardModel>`. Harmony allows us to specify the types of the arguments in our patch annotation to differentiate between these.
 
@@ -189,7 +189,7 @@ internal static class AfterDiscardPatches
 
 There are other ways to specify the exact method to patch, which are explained further in Harmony's Documentation under [Annotations](https://harmony.pardeike.net/v2/articles/annotations.html).
 
-## Dealing with Abstract and Virtual Members
+### Dealing with Abstract and Virtual Members
 
 Patches by default only target one method. This is a problem when other classes override that method.
 
@@ -198,8 +198,8 @@ Consider `CardModel.OnPlay`. A postfix for `CardModel.OnPlay` will only execute 
 Typically, each override will need its own patch class, but harmony does include ways to patch multiple methods with the exact same postfix using Reflection. An explanation of this can be found in Harmony's Documentation under [Patching multiple methods](https://harmony.pardeike.net/v2/articles/annotations.html#patching-multiple-methods).
 
 
-# Prefixes
+## Prefixes
 //Coming soon
 
-# Transpilers
+## Transpilers
 //Coming later
