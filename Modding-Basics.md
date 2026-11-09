@@ -35,6 +35,8 @@ The guides for adding content cover some areas, but StS 2 has far too much to ex
 
 If you're trying to make something with Godot, the [Godot docs](https://docs.godotengine.org/en/stable/) or other Godot guides are a good place to go.
 
+If you're trying to change how the base game works, see [Patching with Harmony](https://github.com/Alchyr/ModTemplate-StS2/wiki/Patching-With-Harmony).
+
 # Accessing private code from the base game
 Often, new functionality requires accessing data that the base game marks as [`private`](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/private). For modding in particular, needing to do this is routine and normal, so the standard template includes a **Publicizer** (specifically, the [Krafs Publicizer](https://github.com/krafs/Publicizer)).
 
