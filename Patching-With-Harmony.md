@@ -177,6 +177,7 @@ Sometimes a method name isn't enough to differentiate which method needs patched
 [HarmonyPatch(typeof(CardCmd), nameof(CardCmd.Discard), typeof(PlayerChoiceContext), typeof(IEnumerable<CardModel>))]
 internal static class AfterDiscardPatches
 {
+    [HarmonyPostfix]
     internal static async Task AfterCardsDiscarded(Task __result, PlayerChoiceContext choiceContext, IEnumerable<CardModel> cards)
     {
         await __result;
