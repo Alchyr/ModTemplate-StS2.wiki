@@ -117,6 +117,7 @@ There's a very simple work around to this, we just replace the return value with
 [HarmonyPatch(typeof(BurningBlood), nameof(BurningBlood.AfterCombatVictory))]
 internal static class BurningBloodGivesMoneyPatches
 {
+    [HarmonyPostfix]
     internal static async Task AfterBurningBloodHeals(Task __result, BurningBlood __instance)
     {
         await __result; //We must wait for the original Task to finish, otherwise this isn't really a postfix as much as it is a whenever-fix
