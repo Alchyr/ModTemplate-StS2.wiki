@@ -9,7 +9,7 @@ This guide is about how to implement a character, but it's worth saying a few th
 
 ### Standard character content
 If you want to make a character that matches the base game characters, you will want the following card distribution:
-* Your starting deck: usually 4 Strikes, 4 Defends, and two unique starters (sometimes varies, e.g. for Ironclad/Silent)
+* Your starting deck: usually 4 Strikes, 4 Defends, and two unique starters (sometimes varies, e.g. for Ironclad/Silent/Fool)
 * Standard card pool: 20 common, 35 uncommon, and 25 rare
 * Ancient cards: one for [Archaic Tooth](https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Archaic_Tooth) and one for [Dusty Tome](https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Dusty_Tome)
 * Multiplayer cards: 3 uncommon, 2 rare
@@ -33,7 +33,7 @@ The template automatically creates a class for your character, named the same as
 You will probably want to change the following properties:
 * `Color`: the color used for your character's name in the Statistics screen
 * `Gender`: your character's gender
-* `StartingHp`: your character's starting HP (base game values: 80/70/75/66/75 for Ironclad/Silent/Regent/Necrobinder/Defect)
+* `StartingHp`: your character's starting HP (base game values: 80/70/75/66/75/77 for Ironclad/Silent/Regent/Necrobinder/Defect/Fool)
 * `StartingRelics`: your character's starting relics (usually only one); once you've made your starter relic, set it here
 * `StartingDeck`: your character's starting deck; once you've made your Strike, Defend, and unique starting cards, set them here
 
