@@ -217,7 +217,7 @@ To see what the base game characters do for this, follow the instructions at [Ex
 For character text in `characters.json`, most of the entries are self-explanatory. For the ones that aren't:
 * `aromaPrinciple`: the text that will show up in the [Aroma of Chaos](https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Aroma_of_Chaos) event
 
-As of beta 113 (released November 12, 2026), characters are expected to have a new entry for `shortTitle` in `characters.json`, used for packs of cards from that character in Blitz mod. The text for this entry should be the character's name without articles (e.g. "Defect" instead of "The Defect"). This will get added to the automatically created entries at some point, but for now you'll need to add it manually.
+As of beta 113 (released November 12, 2026), characters are expected to have a new entry for `shortTitle` in `characters.json`, used for packs of cards from that character in Blitz mode. The text for this entry should be the character's name without articles (e.g. "Defect" instead of "The Defect"). This will get added to the automatically created entries at some point, but for now you'll need to add it manually.
 
 ### Ancient text
 For ancient conversations (in `ancients.json`), most base game characters have several conversations with each ancient and the Architect, but the template only sets up a single basic Architect conversation. If you want your character to feel as "alive" as the base game characters, you will want to add conversations with the Architect, Neow, and the 7 ancients that appear across the acts.
