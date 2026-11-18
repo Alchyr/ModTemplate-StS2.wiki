@@ -24,7 +24,7 @@ Our patch method is marked as a postfix using the `[HarmonyPostfix]` annotation.
 
 Our Postfix is static, and this is a hard requirement of all patch methods, they *must* be static or patching will fail. It is recommended to make the class itself static as well to ensure the compiler throws an error if the Postfix isn't static, but this is not a requirement.
 
-*Postfixes will always execute after the original, not matter what other modders have done via patching.* It is recommended to use a Postfix whenever it is feasible, since they have the highest level of compatibility with other mods and have fewer pain points when working with async methods (more on this later).
+*Postfixes will always execute after the original, no matter what other modders have done via patching.* It is recommended to use a Postfix whenever it is feasible, since they have the highest level of compatibility with other mods and have fewer pain points when working with async methods (more on this later).
 
 Your mod's initializer should include code like this, which will instruct harmony to perform any patches you write automatically. If you are missing this call, you can add it yourself.
 ```cs
@@ -109,7 +109,7 @@ The second one is `Decimal customAmount`, which is one of the original method ar
 
 ### Dealing With Methods That Return a Task
 
-Many methods in Slay the Spire are async methods that return a Task. Tasks in C## represent work that may or may not be complete yet. If we postfix a method that returns a Task, that Task might not be finished by the time our method is called.
+Many methods in Slay the Spire are async methods that return a Task. Tasks in C# represent work that may or may not be complete yet. If we postfix a method that returns a Task, that Task might not be finished by the time our method is called.
 
 There's a very simple work around to this, we just replace the return value with a different task that waits for the original to execute before executing our logic.
 
@@ -154,7 +154,7 @@ Of course, there is nothing stopping us from modify the return values in our pat
 
 ### Patching Properties
 
-Properties are a C## language feature that make encapsulation (the process of ensuring all values are modified via a get method and a set method) easier. Since they are just fancy method calls, there's nothing stopping us from patching them the same way we would any other method.
+Properties are a C# language feature that make encapsulation (the process of ensuring all values are modified via a get method and a set method) easier. Since they are just fancy method calls, there's nothing stopping us from patching them the same way we would any other method.
 
 ```cs
 [HarmonyPatch(typeof(CardModel), nameof(CardModel.IsUpgradable), MethodType.Getter)]
