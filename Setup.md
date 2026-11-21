@@ -9,7 +9,7 @@ We recommend installing [Rider](https://www.jetbrains.com/rider/) because this t
 ## 2. Download Dependencies
 - Download and extract the latest version of [MegaDot](https://megadot.megacrit.com/) (Mega Crit's custom version of the Godot game engine)
   - As a fallback, you can also use the version of [Godot .NET](https://godotengine.org/download/archive/) that exactly matches the latest MegaDot version
-- Install [.NET SDK](https://dotnet.microsoft.com/en-us/download) (9.0 or higher)
+- Install [.NET SDK](https://dotnet.microsoft.com/en-us/download/dotnet) (9.0/10.0 recommended)
 - Subscribe to [BaseLib on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3737335127). It will install in a folder in your Steam library, at `Steam/steamapps/workshop/content/2868840/3737335127/BaseLib`.
   - If for some reason that doesn't work, you can [download the latest release of BaseLib from GitHub](https://github.com/Alchyr/BaseLib-StS2/releases/) and put it in your Slay the Spire 2 mods folder. (If you're not sure where that is, consult [this page](https://github.com/Alchyr/ModTemplate-StS2/wiki/Modding-Basics#mod-files-and-where-they-go).) You can download the `.zip` and extract the files or download the `.dll`, `.pck`, and `.json` individually. (This is more complex to set up and means BaseLib won't automatically update.)
 
