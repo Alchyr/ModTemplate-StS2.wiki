@@ -1,5 +1,5 @@
 > [!NOTE]
-> Before following any guide on this page, create a template by following the steps in [Setup](https://github.com/Alchyr/ModTemplate-StS2/wiki/Setup) first. If you _only_ want to replace assets, use the `Empty Slay the Spire 2 Mod` template. Make sure to follow the section about [publishing](https://github.com/Alchyr/ModTemplate-StS2/wiki/Setup#publishbuild).
+> Before following any guide on this page, create a template by following the steps in [Setup](https://github.com/Alchyr/ModTemplate-StS2/wiki/Setup) first. If you _only_ want to replace assets, use the `Empty Slay the Spire 2 Mod` template. Make sure to follow the section about [publishing](https://github.com/Alchyr/ModTemplate-StS2/wiki/Setup#8-get-your-new-text-to-show-up).
 
 
 # Folder Layout
@@ -73,7 +73,7 @@ Next, place your image at the exact same filepath as the one you want to replace
 
 <img hspace="40" width="270" height="320" src="https://github.com/user-attachments/assets/2992745c-e36e-4a30-9d6e-bc4bb12304e4" />
 
-If you [publish](https://github.com/Alchyr/ModTemplate-StS2/wiki/Setup#publishbuild) your project now, the image will show up in-game:
+If you [publish](https://github.com/Alchyr/ModTemplate-StS2/wiki/Setup#8-get-your-new-text-to-show-up) your project now, the image will show up in-game:
 
 <img hspace="40" height="400" alt="image" src="https://github.com/user-attachments/assets/96051c06-00e6-4a27-b685-ab37ffcd2cac" />
 
@@ -101,7 +101,7 @@ Next, at the exact same filepath as the image you want to replace, right click >
 
 Finally, double click on the resource (`.tres` file) you created in the previous step, and paste the path you copied earlier into its `Load Path` field
 
-If you [publish](https://github.com/Alchyr/ModTemplate-StS2/wiki/Setup#publishbuild) your project now, the small image will show up in-game:
+If you [publish](https://github.com/Alchyr/ModTemplate-StS2/wiki/Setup#8-get-your-new-text-to-show-up) your project now, the small image will show up in-game:
 
 <img width="247" height="141" alt="image" src="https://github.com/user-attachments/assets/0d69d144-da5f-44c1-b71f-c1c8dc9bfb19" />
 
@@ -159,19 +159,74 @@ For example, creating a file at `ModName/localization/eng/cards.json` with the f
     "STRIKE_IRONCLAD.description": "Electric Boogaloo"
 }
 ```
-Make sure to [publish](https://github.com/Alchyr/ModTemplate-StS2/wiki/Setup#publishbuild) so that your changes show up in-game.
+Make sure to [publish](https://github.com/Alchyr/ModTemplate-StS2/wiki/Setup#8-get-your-new-text-to-show-up) so that your changes show up in-game.
 
 This pattern can be used to change any text in the base-game, look at [Extracting Assets and Text](https://github.com/Alchyr/ModTemplate-StS2/wiki/Extracting-Assets-and-Text) to be able to view all base game localization.
 
-# A Note About Spine
+# Replacing Base Game Models (Characters and Enemies)
+
 StS2 uses Spine for Character, Enemy, and a couple of other animations. The full version of Spine costs [~$400](https://en.esotericsoftware.com/spine-purchase), so editing animations directly in Spine is too expensive for most modders. You do have other options, though. 
 
-For recolors/reskins of existing models, You can edit pieces of the atlas. For Example, you could replace the file at `animations/characters/silent/silent.png` with this:
+For recolors/reskins of existing models, You can edit the spine atlas directly. This doesn't allow much freedom for changing the shape of each piece, and will break if a game update changes the atlas. For example, you could replace the file at `animations/characters/silent/silent.png` with this:
 
-<img width="400" alt="translent" src="https://github.com/user-attachments/assets/1e10d393-24f5-49cc-8bbb-e9f5d10b0ead" />
+<img width="300" alt="translent" src="https://github.com/user-attachments/assets/1e10d393-24f5-49cc-8bbb-e9f5d10b0ead" />
 
-This doesn't allow much freedom for changing the shape of each piece, though. 
 
 If you want to create your own animation, as long as you can load it in the godot editor, you can load it in-game. You can look up godot tutorials for 2d skeleton animation, or even use a 3d model and use a viewport to render it in 2d. r2Nexus has a guide on [Animating StS2 models with Blender](https://github.com/r2Nexus/The-Engineer/wiki/Animating-StS2-models-with-Blender-%E2%80%90-Introduction).
 
-For replacing existing models, you'll likely have to [Harmony Patch](https://harmony.pardeike.net/articles/patching.html) to get the game to load your animation. For creating your own character, look at the [Baselib Wiki](https://alchyr.github.io/BaseLib-Wiki/docs/scenes/creature-visuals.html).
+To get your animation to appear in-game, you will need to replace its godot scene with your own. Replacing the scene itself is easy, as all you need is to match the file path in your mod. This step is pretty much identical to replacing static images.
+For example, to replace the Defects in-combat model, create and save a scene at `scenes/creature_visuals/defect.tscn`.
+
+### Registering scenes for conversion
+Simply replacing the scene is not enough. For it to work properly, the scene needs to have the correct scripts attached. The easiest way is to use BaseLib's scene conversion system (Baselib docs [here](https://alchyr.github.io/BaseLib-Wiki/docs/scenes/)).
+
+BaseLib supports conversion for the following types:
+- `NCreatureVisuals` - Characters and Enemies
+- `NRestSiteCharacter` - Rest site character
+- `NMerchantCharacter` - Merchant character
+- `NEnergyCounter` - Energy Counter
+- `NCustomTreasureRoomChest` - Treasure room chest
+
+In our case, we will use `NCreatureVisuals`. To register the scene, place the following code either in your `MainFile.Initialize()` or some helper function that gets called from there.
+```csharp
+NodeFactory.RegisterSceneType<NCreatureVisuals>(
+"res://scenes/creature_visuals/defect.tscn"
+);
+```
+Now whenever the scene is instantiated, BaseLib will automatically convert it to the correct type.
+
+If this causes any errors, it's most likely because your scene is missing some required nodes. See https://alchyr.github.io/BaseLib-Wiki/docs/scenes/creature-visuals.html#scene-setup for more details
+
+### Patching Spine Initialization
+If you want to replace characters’ merchant model, and aren't using Spine, you will most likely need to patch `NMerchantCharacter._Ready()` to skip spine initialization.
+This is pretty straightforward, but we will need to make a small change to our scene.
+
+Because we want to change it for only our model, we need to add a way to identify it. The most straightforward way is to add a node with a name unique to your mod. So anywhere in your scene create a new `Control` node and name it something unique.
+
+Now for the actual patch. Simply add the following patch to your mod and make sure to change the name it will be searching for:
+```csharp
+[HarmonyPatch(typeof(NMerchantCharacter), nameof(NMerchantCharacter._Ready))]
+public static class MerchantReadyPatch
+{
+    [HarmonyPrefix]
+    public static bool Prefix(NMerchantCharacter __instance)
+    {
+        var model = __instance.FindChild(
+            "MyCustomMerchant", // <-- change this
+            recursive: true,
+            owned: false
+        );
+
+        if (model == null) return true;
+
+        MainFile.Logger.Info(
+            "Skipping NMerchantCharacter Spine initialization."
+        );
+
+        return false;
+    }
+}
+```
+Returning `false` skips the rest of the entire `_Ready()` method, while returning `true` lets it run normally. 
+
+You now the model should show up in-game. You can remove the logging if you want to.
