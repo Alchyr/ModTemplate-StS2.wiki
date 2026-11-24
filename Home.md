@@ -31,6 +31,7 @@ This guide in a work in progress; given how new StS 2 modding is, we're actively
 * [Reading a stack trace](https://stackoverflow.com/questions/3988788/what-is-a-stack-trace-and-how-can-i-use-it-to-debug-my-application-errors)
 * [Godot BBCode documentation](https://docs.godotengine.org/en/4.5/tutorials/ui/bbcode_in_richtextlabel.html) (used for localization)
 * [SmartFormat documentation](https://github.com/axuno/SmartFormat/wiki) (used for variables and conditions in localization)
+* [FMOD Bank Tools](https://github.com/Wouldubeinta/Fmod-Bank-Tools) (to extract audio files)
 
 # Rider Plugins
 * [Localization Plugin](https://github.com/lamali292/STS2-Rider-Localization-Plugin)
