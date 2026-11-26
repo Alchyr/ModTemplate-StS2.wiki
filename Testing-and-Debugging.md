@@ -28,7 +28,7 @@ If you want your mod to add information to the log file, you can do this using t
 # Testing Multiplayer Locally
 
 ## Initial Setup
-Create a file named `steam_appid.txt` in your sts2 directory with the contents `2868840`. This allows launching the game executable without using the Steam UI (Steam still needs to be running).
+Create a file named `steam_appid.txt` in your sts2 directory with the contents `2868840` (same directory as the sts2 executable). This allows launching the game executable without using the Steam UI (Steam still needs to be running).
 
 ## Launching Instances
 
