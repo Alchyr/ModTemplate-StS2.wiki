@@ -47,7 +47,7 @@ Then files inside of `localization` or `images` will replace those from the base
 # Replacing Static Images
 Most images in Slay the Spire 2 are stored in 1 of 2 ways - either as individual pngs, or in an atlas. Some images have large and small variants, and some images have separate outline variants. 
 
-In this guide, I will cover replacing relic images, as this encompasses all of those variants. Other static images (cards, potions, enchantments) can be replaced using the same steps. Characters, Enemies, and a couple other things are animated with [Spine](https://github.com/Alchyr/ModTemplate-StS2/wiki/Replacing-Base-Game-Text-%26-Images/#a-note-about-spine) and can't be replaced as easily.
+In this guide, I will cover replacing relic images, as this encompasses all of those variants. Other static images (cards, potions, enchantments) can be replaced using the same steps. Characters, Enemies, and a couple other things are animated with [Spine](https://github.com/Alchyr/ModTemplate-StS2/wiki/Replacing-Base-Game-Text-%26-Images/#a-note-about-spine) and can't be replaced as easily (More on that at the bottom of this page).
 
 The first step is to find where in the game files the relic images are located. You can do this by looking through the game's extracted assets (obtained by following the steps on the [Extracting Assets and Text](https://github.com/Alchyr/ModTemplate-StS2/wiki/Extracting-Assets-and-Text) page). 
 
