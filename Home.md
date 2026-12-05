@@ -19,7 +19,7 @@ This guide in a work in progress; given how new StS 2 modding is, we're actively
 * Check BaseLib for anything not listed here ([docs](https://alchyr.github.io/BaseLib-Wiki/docs/models/), [code](https://github.com/Alchyr/BaseLib-StS2/tree/master/Abstracts))
 
 # More Modding
-* [Patching with Harmony](https://github.com/Alchyr/ModTemplate-StS2/wiki/Patching-With-Harmony) (for changing how the base game works)
+* [Patching with Harmony](https://github.com/Alchyr/ModTemplate-StS2/wiki/Patching-With-Harmony)
 * [BaseLib documentation](https://alchyr.github.io/BaseLib-Wiki/)
 * [Custom Hooks](https://github.com/Alchyr/ModTemplate-StS2/wiki/Custom-Hooks)
 * [Replacing Base Game Text and Images](https://github.com/Alchyr/ModTemplate-StS2/wiki/Replacing-Base-Game-Text-&-Images)
