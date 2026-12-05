@@ -19,16 +19,16 @@ This guide in a work in progress; given how new StS 2 modding is, we're actively
 * Check BaseLib for anything not listed here ([docs](https://alchyr.github.io/BaseLib-Wiki/docs/models/), [code](https://github.com/Alchyr/BaseLib-StS2/tree/master/Abstracts))
 
 # More Modding
-* [Shaders](https://github.com/Alchyr/ModTemplate-StS2/wiki/Shaders)
+* [Patching with Harmony](https://github.com/Alchyr/ModTemplate-StS2/wiki/Patching-With-Harmony) (for changing how the base game works)
+* [BaseLib documentation](https://alchyr.github.io/BaseLib-Wiki/)
 * [Custom Hooks](https://github.com/Alchyr/ModTemplate-StS2/wiki/Custom-Hooks)
 * [Replacing Base Game Text and Images](https://github.com/Alchyr/ModTemplate-StS2/wiki/Replacing-Base-Game-Text-&-Images)
 * [Animating StS2 models with Blender](https://github.com/r2Nexus/The-Engineer/wiki/Animating-StS2-models-with-Blender-%E2%80%90-Introduction)
+* [Shaders](https://github.com/Alchyr/ModTemplate-StS2/wiki/Shaders)
 
 # Other Resources
-* [BaseLib documentation](https://alchyr.github.io/BaseLib-Wiki/)
-* [Patching with Harmony](https://github.com/Alchyr/ModTemplate-StS2/wiki/Patching-With-Harmony) (for changing how the base game works)
-* [Godot getting started guide](https://docs.godotengine.org/en/stable/getting_started/step_by_step/index.html) (the GDScript stuff isn't as relevant but the overview of concepts is good)
 * [Reading a stack trace](https://stackoverflow.com/questions/3988788/what-is-a-stack-trace-and-how-can-i-use-it-to-debug-my-application-errors)
+* [Godot getting started guide](https://docs.godotengine.org/en/stable/getting_started/step_by_step/index.html) (the GDScript stuff isn't as relevant but the overview of concepts is good)
 * [Godot BBCode documentation](https://docs.godotengine.org/en/4.5/tutorials/ui/bbcode_in_richtextlabel.html) (used for localization)
 * [SmartFormat documentation](https://github.com/axuno/SmartFormat/wiki) (used for variables and conditions in localization)
 * [FMOD Bank Tools](https://github.com/Wouldubeinta/Fmod-Bank-Tools) (to extract audio files)
