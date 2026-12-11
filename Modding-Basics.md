@@ -102,7 +102,9 @@ Each update has a version number, but right now, there's no automatic way of che
 # Uploading and sharing your mod
 The [Slay the Spire 2 Steam workshop](https://steamcommunity.com/app/2868840/workshop/) is the place to share and find mods.
 
-For uploading mods, Megacrit have provided a [mod uploader on GitHub.](https://github.com/megacrit/sts2-mod-uploader). See the instructions there.
+For uploading mods, Mega Crit have provided a [mod uploader on GitHub.](https://github.com/megacrit/sts2-mod-uploader). See the instructions there.
+
+Mods must abide by Mega Crit's [modding rules](https://megacrit.com/sts2-mod-rules/) to be uploaded to the Steam workshop.
 
 Previously, people used the following places to share mods:
 * The [Repository of early StS2 mods](https://discord.com/channels/309399445785673728/1480486428843446383/1480486428843446383) on the StS Discord
