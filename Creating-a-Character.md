@@ -135,6 +135,9 @@ Don't be afraid to learn either. Sometimes, the response you get to a question m
 
 All the advice so far applies to the remaining types of content, so the sections below are focused on specific details around each piece of content.
 
+### Keywords and hovertips
+See [Custom Enums (+Keywords)](https://alchyr.github.io/BaseLib-Wiki/docs/utilities/enums.html) for how to create new keywords and hovertips. For implementing the functionality behind keywords, you can use a [CustomSingletonModel](https://alchyr.github.io/BaseLib-Wiki/docs/models/custom-singleton.html) if using the game's built-in hooks is enough, and otherwise you can [use Harmony to write a patch](https://github.com/Alchyr/ModTemplate-StS2/wiki/Patching-With-Harmony).
+
 ### Token/status cards
 For any token/status cards you make, in addition to setting the rarity to `Token`/`Status`, you will need to put `[Pool(typeof(TokenCardPool))]`/`[Pool(typeof(StatusCardPool))]` right above the class name. Doing that marks as tokens/statuses instead of part of your character's normal card pool.
 
