@@ -204,6 +204,9 @@ Power images go in `YourMod/images/powers`. You're expected to have a 64x64 imag
 > [!NOTE]
 > We're still working on good documentation for character visuals. Check back later for more.
 ### Character visuals
+See [Creature Visuals](https://alchyr.github.io/BaseLib-Wiki/docs/scenes/creature-visuals.html) for what BaseLib supports.
+
+See [Animating StS2 models with Blender](https://github.com/r2Nexus/The-Engineer/wiki/Animating-StS2-models-with-Blender-%E2%80%90-Introduction) for a more in-depth guide on one specific approach.
 
 ### Energy icon
 
