@@ -139,7 +139,7 @@ All the advice so far applies to the remaining types of content, so the sections
 See [Custom Enums (+Keywords)](https://alchyr.github.io/BaseLib-Wiki/docs/utilities/enums.html) for how to create new keywords and hovertips. For implementing the functionality behind keywords, you can use a [CustomSingletonModel](https://alchyr.github.io/BaseLib-Wiki/docs/models/custom-singleton.html) if using the game's built-in hooks is enough, and otherwise you can [use Harmony to write a patch](https://github.com/Alchyr/ModTemplate-StS2/wiki/Patching-With-Harmony).
 
 ### Token/status cards
-For any token/status cards you make, in addition to setting the rarity to `Token`/`Status`, you will need to put `[Pool(typeof(TokenCardPool))]`/`[Pool(typeof(StatusCardPool))]` right above the class name. Doing that marks as tokens/statuses instead of part of your character's normal card pool.
+For any token/status cards you make, in addition to setting the rarity to `Token`/`Status`, you will need to put `[Pool(typeof(TokenCardPool))]`/`[Pool(typeof(StatusCardPool))]` right above the class name. That marks them as tokens/statuses instead of being in your character's normal card pool.
 
 ### Ancient cards
 Characters are expected to have two unique ancient cards, one for [Archaic Tooth](https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Archaic_Tooth) and one for [Dusty Tome](https://slaythespire.wiki.gg/wiki/Slay_the_Spire_2:Dusty_Tome).
